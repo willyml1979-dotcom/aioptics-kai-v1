@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 3,
+  "count": 4,
   "vehicles": [
     {
       "pub_id": "signature-mazda-cx06106",
@@ -26,6 +26,30 @@
       "city": "Richmond",
       "province": "BC",
       "dealer_name": "Signature Mazda"
+    },
+    {
+      "pub_id": "auto-west-bmw-3mvdmbcl4nm410195",
+      "year": 2022,
+      "make": "Mazda",
+      "model": "CX-30 for salein Richmond",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "price_cad": 26983.0,
+      "price_note": null,
+      "color": "Black",
+      "dealer_id": "auto-west-bmw",
+      "vin": "3MVDMBCL4NM410195",
+      "stock": "BIN186A",
+      "listing_url": "https://www.autowestbmw.com/used/2022-Mazda-CX_30.html",
+      "dealer_url": "https://www.autowestbmw.com/used/2022-Mazda-CX_30.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T09:10:39",
+      "snapshot": "2026-12-10T09:18:45",
+      "go_url": "https://carwhisper.ca/go/auto-west-bmw-3mvdmbcl4nm410195",
+      "region": "Lower Mainland",
+      "city": "Richmond",
+      "province": "BC",
+      "dealer_name": "Auto West BMW"
     },
     {
       "pub_id": "signature-mazda-c524602",

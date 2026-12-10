@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 2,
+  "count": 3,
   "vehicles": [
     {
       "pub_id": "mclaren-vancouver-wdcyc7ff6gx245881",
@@ -32,6 +32,36 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "McLaren Vancouver"
+    },
+    {
+      "pub_id": "applewood-kia-langley-w1nyc7hj7nx443110",
+      "year": 2022,
+      "make": "Mercedes-Benz",
+      "model": "G-Class",
+      "trim": "AMG G 63 4MATIC SUV SUV",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 35010,
+      "price_cad": 193000.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://media.edealer.ca/w_994,h_708,q_90,c_l,op_bl,ow_100,v2/adjustment/3OCOZ3MGPBCRVGQXDTFNDEL3SI%3Binventory/O2GZBN2FBZF3JKO5IJ6LFL22RE-15476.webp",
+      "dealer_id": "applewood-kia-langley",
+      "vin": "W1NYC7HJ7NX443110",
+      "stock": "SF81509",
+      "listing_url": "https://www.applewoodkialangley.ca/inventory/2022-mercedes-benz-g-class-amg-g-63-5IDJBsQgSh2bkZEFNCyKEgvdp/",
+      "dealer_url": "https://www.applewoodkialangley.ca/inventory/2022-mercedes-benz-g-class-amg-g-63-5IDJBsQgSh2bkZEFNCyKEgvdp/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T09:43:31",
+      "snapshot": "2026-12-10T09:50:34",
+      "go_url": "https://carwhisper.ca/go/applewood-kia-langley-w1nyc7hj7nx443110",
+      "region": "Lower Mainland",
+      "city": "Langley",
+      "province": "BC",
+      "dealer_name": "Applewood Kia - Langley"
     },
     {
       "pub_id": "sherwood-park-chevrolet-wdcyc7df2gx254760",

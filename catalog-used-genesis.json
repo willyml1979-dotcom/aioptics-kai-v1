@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
   "condition": "used",
   "make": "genesis",
   "files": [
@@ -8,12 +8,12 @@
       "make": "genesis",
       "model": "GV70",
       "shard": "part1",
-      "count": 29,
+      "count": 30,
       "file": "inventory/used-genesis-gv70-part1.json",
       "models": [
         {
           "model": "GV70",
-          "count": 29
+          "count": 30
         }
       ]
     },
@@ -22,12 +22,12 @@
       "make": "genesis",
       "model": "GV70",
       "shard": "part2",
-      "count": 29,
+      "count": 30,
       "file": "inventory/used-genesis-gv70-part2.json",
       "models": [
         {
           "model": "GV70",
-          "count": 29
+          "count": 30
         }
       ]
     },
@@ -36,12 +36,40 @@
       "make": "genesis",
       "model": "GV70",
       "shard": "part3",
-      "count": 29,
+      "count": 28,
       "file": "inventory/used-genesis-gv70-part3.json",
       "models": [
         {
           "model": "GV70",
-          "count": 29
+          "count": 28
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "genesis",
+      "model": "G70",
+      "shard": "Lower Mainland",
+      "count": 31,
+      "file": "inventory/used-genesis-g70-lower-mainland.json",
+      "models": [
+        {
+          "model": "G70",
+          "count": 31
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "genesis",
+      "model": "G70",
+      "shard": "sin-region",
+      "count": 6,
+      "file": "inventory/used-genesis-g70-sin-region.json",
+      "models": [
+        {
+          "model": "G70",
+          "count": 6
         }
       ]
     },
@@ -74,34 +102,6 @@
     {
       "condition": "used",
       "make": "genesis",
-      "model": "G70",
-      "shard": "Lower Mainland",
-      "count": 29,
-      "file": "inventory/used-genesis-g70-lower-mainland.json",
-      "models": [
-        {
-          "model": "G70",
-          "count": 29
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "genesis",
-      "model": "G70",
-      "shard": "sin-region",
-      "count": 6,
-      "file": "inventory/used-genesis-g70-sin-region.json",
-      "models": [
-        {
-          "model": "G70",
-          "count": 6
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "genesis",
       "model": "G80 for salein British Columbia",
       "count": 1,
       "file": "inventory/used-genesis-g80-for-salein-british-columbia.json",
@@ -115,13 +115,26 @@
     {
       "condition": "used",
       "make": "genesis",
+      "model": "GV70 for salein Abbotsford",
+      "count": 2,
+      "file": "inventory/used-genesis-gv70-for-salein-abbotsford.json",
+      "models": [
+        {
+          "model": "GV70 for salein Abbotsford",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "genesis",
       "model": "GV60",
-      "count": 6,
+      "count": 11,
       "file": "inventory/used-genesis-gv60.json",
       "models": [
         {
           "model": "GV60",
-          "count": 6
+          "count": 11
         }
       ]
     },
@@ -156,19 +169,6 @@
     {
       "condition": "used",
       "make": "genesis",
-      "model": "G90",
-      "count": 10,
-      "file": "inventory/used-genesis-g90.json",
-      "models": [
-        {
-          "model": "G90",
-          "count": 10
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "genesis",
       "model": "GV70 for salein British Columbia",
       "count": 4,
       "file": "inventory/used-genesis-gv70-for-salein-british-columbia.json",
@@ -182,26 +182,13 @@
     {
       "condition": "used",
       "make": "genesis",
-      "model": "GV70 for salein Abbotsford",
-      "count": 1,
-      "file": "inventory/used-genesis-gv70-for-salein-abbotsford.json",
+      "model": "G90",
+      "count": 5,
+      "file": "inventory/used-genesis-g90.json",
       "models": [
         {
-          "model": "GV70 for salein Abbotsford",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "genesis",
-      "model": "GV70 2.5T Advanced",
-      "count": 10,
-      "file": "inventory/used-genesis-gv70-2-5t-advanced.json",
-      "models": [
-        {
-          "model": "GV70 2.5T Advanced",
-          "count": 10
+          "model": "G90",
+          "count": 5
         }
       ]
     },
@@ -221,6 +208,19 @@
     {
       "condition": "used",
       "make": "genesis",
+      "model": "GV70 2.5T Advanced",
+      "count": 5,
+      "file": "inventory/used-genesis-gv70-2-5t-advanced.json",
+      "models": [
+        {
+          "model": "GV70 2.5T Advanced",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "genesis",
       "model": "GV80 3.5T Prestige AWD 7P",
       "count": 12,
       "file": "inventory/used-genesis-gv80-3-5t-prestige-awd-7p.json",
@@ -228,19 +228,6 @@
         {
           "model": "GV80 3.5T Prestige AWD 7P",
           "count": 12
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "genesis",
-      "model": "GV80 Prestige",
-      "count": 1,
-      "file": "inventory/used-genesis-gv80-prestige.json",
-      "models": [
-        {
-          "model": "GV80 Prestige",
-          "count": 1
         }
       ]
     },

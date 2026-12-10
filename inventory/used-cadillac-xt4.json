@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 9,
+  "count": 10,
   "vehicles": [
     {
       "pub_id": "openroad-toyota-abbotsford-1gyfzdr41lf138994",
@@ -201,6 +201,35 @@
       "city": "Kamloops",
       "province": "BC",
       "dealer_name": "Kamloops Honda Cars"
+    },
+    {
+      "pub_id": "bannister-chevrolet-cadillac-kamloops-ltd-1gyfzdr47rf112425",
+      "year": 2024,
+      "make": "Cadillac",
+      "model": "XT4",
+      "trim": "AWD 4dr Premium Luxury",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 27302,
+      "price_cad": 45988.0,
+      "price_note": null,
+      "photo_url": "https://static.edealer.ca/V4/assets/images/new_vehicles_images_coming.png",
+      "dealer_id": "bannister-chevrolet-cadillac-kamloops-ltd",
+      "vin": "1GYFZDR47RF112425",
+      "stock": "486P657",
+      "listing_url": "https://www.bannisterchevkamloops.com/inventory/2024-cadillac-xt4-awd-premium-luxury-TPJVAezLThi7J0X21PNaVAvdp/",
+      "dealer_url": "https://www.bannisterchevkamloops.com/inventory/2024-cadillac-xt4-awd-premium-luxury-TPJVAezLThi7J0X21PNaVAvdp/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T09:56:04",
+      "snapshot": "2026-12-10T10:01:58",
+      "go_url": "https://carwhisper.ca/go/bannister-chevrolet-cadillac-kamloops-ltd-1gyfzdr47rf112425",
+      "region": "Thompson-Okanagan",
+      "city": "Kamloops",
+      "province": "BC",
+      "dealer_name": "Bannister Chevrolet Cadillac Kamloops Ltd."
     },
     {
       "pub_id": "harris-mazda-1gyfzdr47kf186613",

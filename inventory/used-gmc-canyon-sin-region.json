@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 10,
+  "count": 11,
   "vehicles": [
     {
       "pub_id": "sherwood-park-chevrolet-1gtdt13e088175304",
@@ -222,6 +222,34 @@
       "city": null,
       "province": "AB",
       "dealer_name": "Sherwood Park Chevrolet"
+    },
+    {
+      "pub_id": "go-langley-subaru-1gtp2dek3s1136162",
+      "year": 2025,
+      "make": "GMC",
+      "model": "Canyon",
+      "body_type": "truck",
+      "drivetrain": "4WD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 47550,
+      "price_cad": 53488.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/7dce9132-89f6-4251-b3e7-4e521ecb098b_67365845-ec36-4edd-8790-2ce9af3ddd32.jpg",
+      "dealer_id": "go-langley-subaru",
+      "vin": "1GTP2DEK3S1136162",
+      "stock": "SO276",
+      "listing_url": "https://www.langleysubaru.com/vehicles/2025/gmc/canyon/surrey/bc/ad14128537/?sale_class=used",
+      "dealer_url": "https://www.langleysubaru.com/vehicles/2025/gmc/canyon/surrey/bc/ad14128537/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T05:56:02",
+      "snapshot": "2026-12-10T06:00:00",
+      "go_url": "https://carwhisper.ca/go/go-langley-subaru-1gtp2dek3s1136162",
+      "city": null,
+      "province": "BC",
+      "dealer_name": "Go Langley Subaru"
     },
     {
       "pub_id": "maple-ridge-chevrolet-buick-gmc-1gtp2dek0s1167594",

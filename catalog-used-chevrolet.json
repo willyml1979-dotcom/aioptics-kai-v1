@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
   "condition": "used",
   "make": "chevrolet",
   "files": [
@@ -22,12 +22,12 @@
       "make": "chevrolet",
       "model": "Traverse",
       "shard": "Lower Mainland",
-      "count": 4,
+      "count": 5,
       "file": "inventory/used-chevrolet-traverse-lower-mainland.json",
       "models": [
         {
           "model": "Traverse",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -137,7 +137,7 @@
       "make": "chevrolet",
       "model": "Trailblazer",
       "shard": "Lower Mainland",
-      "count": 22,
+      "count": 18,
       "file": "inventory/used-chevrolet-trailblazer-lower-mainland.json",
       "models": [
         {
@@ -146,7 +146,7 @@
         },
         {
           "model": "Trailblazer",
-          "count": 15
+          "count": 11
         }
       ]
     },
@@ -395,12 +395,12 @@
       "make": "chevrolet",
       "model": "Silverado 1500",
       "shard": "part12",
-      "count": 26,
+      "count": 24,
       "file": "inventory/used-chevrolet-silverado-1500-part12.json",
       "models": [
         {
           "model": "Silverado 1500",
-          "count": 26
+          "count": 24
         }
       ]
     },
@@ -409,12 +409,12 @@
       "make": "chevrolet",
       "model": "Equinox",
       "shard": "part1",
-      "count": 29,
+      "count": 28,
       "file": "inventory/used-chevrolet-equinox-part1.json",
       "models": [
         {
           "model": "Equinox",
-          "count": 29
+          "count": 28
         }
       ]
     },
@@ -423,12 +423,12 @@
       "make": "chevrolet",
       "model": "Equinox",
       "shard": "part2",
-      "count": 29,
+      "count": 28,
       "file": "inventory/used-chevrolet-equinox-part2.json",
       "models": [
         {
           "model": "Equinox",
-          "count": 29
+          "count": 28
         }
       ]
     },
@@ -437,12 +437,12 @@
       "make": "chevrolet",
       "model": "Equinox",
       "shard": "part3",
-      "count": 29,
+      "count": 28,
       "file": "inventory/used-chevrolet-equinox-part3.json",
       "models": [
         {
           "model": "Equinox",
-          "count": 29
+          "count": 28
         }
       ]
     },
@@ -451,12 +451,12 @@
       "make": "chevrolet",
       "model": "Equinox",
       "shard": "part4",
-      "count": 28,
+      "count": 26,
       "file": "inventory/used-chevrolet-equinox-part4.json",
       "models": [
         {
           "model": "Equinox",
-          "count": 28
+          "count": 26
         }
       ]
     },
@@ -464,12 +464,12 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Cruze",
-      "count": 23,
+      "count": 20,
       "file": "inventory/used-chevrolet-cruze.json",
       "models": [
         {
           "model": "Cruze",
-          "count": 23
+          "count": 20
         }
       ]
     },
@@ -477,7 +477,7 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Spark",
-      "count": 29,
+      "count": 25,
       "file": "inventory/used-chevrolet-spark.json",
       "models": [
         {
@@ -486,7 +486,7 @@
         },
         {
           "model": "Spark",
-          "count": 28
+          "count": 24
         }
       ]
     },
@@ -494,25 +494,12 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Sonic",
-      "count": 6,
+      "count": 10,
       "file": "inventory/used-chevrolet-sonic.json",
       "models": [
         {
           "model": "Sonic",
-          "count": 6
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "chevrolet",
-      "model": "Malibu",
-      "count": 32,
-      "file": "inventory/used-chevrolet-malibu.json",
-      "models": [
-        {
-          "model": "Malibu",
-          "count": 32
+          "count": 10
         }
       ]
     },
@@ -521,7 +508,7 @@
       "make": "chevrolet",
       "model": "Trax",
       "shard": "Lower Mainland",
-      "count": 31,
+      "count": 30,
       "file": "inventory/used-chevrolet-trax-lower-mainland.json",
       "models": [
         {
@@ -530,7 +517,7 @@
         },
         {
           "model": "Trax",
-          "count": 30
+          "count": 29
         }
       ]
     },
@@ -553,12 +540,12 @@
       "make": "chevrolet",
       "model": "Trax",
       "shard": "Thompson-Okanagan",
-      "count": 2,
+      "count": 3,
       "file": "inventory/used-chevrolet-trax-thompson-okanagan.json",
       "models": [
         {
           "model": "Trax",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -585,12 +572,25 @@
       "make": "chevrolet",
       "model": "Trax",
       "shard": "sin-region",
-      "count": 9,
+      "count": 11,
       "file": "inventory/used-chevrolet-trax-sin-region.json",
       "models": [
         {
           "model": "Trax",
-          "count": 9
+          "count": 11
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Malibu",
+      "count": 31,
+      "file": "inventory/used-chevrolet-malibu.json",
+      "models": [
+        {
+          "model": "Malibu",
+          "count": 31
         }
       ]
     },
@@ -638,12 +638,12 @@
       "make": "chevrolet",
       "model": "Bolt",
       "shard": "Lower Mainland",
-      "count": 20,
+      "count": 19,
       "file": "inventory/used-chevrolet-bolt-lower-mainland.json",
       "models": [
         {
           "model": "Bolt",
-          "count": 20
+          "count": 19
         }
       ]
     },
@@ -693,12 +693,12 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Bolt EUV",
-      "count": 17,
+      "count": 22,
       "file": "inventory/used-chevrolet-bolt-euv.json",
       "models": [
         {
           "model": "Bolt EUV",
-          "count": 17
+          "count": 22
         }
       ]
     },
@@ -724,19 +724,6 @@
       "models": [
         {
           "model": "Trax for salein British Columbia",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "chevrolet",
-      "model": "Trax for salein Abbotsford",
-      "count": 1,
-      "file": "inventory/used-chevrolet-trax-for-salein-abbotsford.json",
-      "models": [
-        {
-          "model": "Trax for salein Abbotsford",
           "count": 1
         }
       ]
@@ -797,12 +784,12 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Camaro",
-      "count": 17,
+      "count": 16,
       "file": "inventory/used-chevrolet-camaro.json",
       "models": [
         {
           "model": "Camaro",
-          "count": 17
+          "count": 16
         }
       ]
     },
@@ -811,12 +798,12 @@
       "make": "chevrolet",
       "model": "Colorado",
       "shard": "Lower Mainland",
-      "count": 21,
+      "count": 20,
       "file": "inventory/used-chevrolet-colorado-lower-mainland.json",
       "models": [
         {
           "model": "Colorado",
-          "count": 21
+          "count": 20
         }
       ]
     },
@@ -857,12 +844,12 @@
       "make": "chevrolet",
       "model": "Colorado",
       "shard": "Thompson-Okanagan",
-      "count": 8,
+      "count": 11,
       "file": "inventory/used-chevrolet-colorado-thompson-okanagan.json",
       "models": [
         {
           "model": "Colorado",
-          "count": 8
+          "count": 11
         }
       ]
     },
@@ -897,19 +884,6 @@
     {
       "condition": "used",
       "make": "chevrolet",
-      "model": "Equinox EV",
-      "count": 22,
-      "file": "inventory/used-chevrolet-equinox-ev.json",
-      "models": [
-        {
-          "model": "Equinox EV",
-          "count": 22
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "chevrolet",
       "model": "Equinox for salein British Columbia",
       "count": 2,
       "file": "inventory/used-chevrolet-equinox-for-salein-british-columbia.json",
@@ -924,12 +898,25 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Express Cargo",
-      "count": 20,
+      "count": 19,
       "file": "inventory/used-chevrolet-express-cargo.json",
       "models": [
         {
           "model": "Express Cargo",
-          "count": 20
+          "count": 19
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Silverado 1500 for salein Abbotsford",
+      "count": 1,
+      "file": "inventory/used-chevrolet-silverado-1500-for-salein-abbotsford.json",
+      "models": [
+        {
+          "model": "Silverado 1500 for salein Abbotsford",
+          "count": 1
         }
       ]
     },
@@ -937,12 +924,82 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Tahoe",
-      "count": 29,
-      "file": "inventory/used-chevrolet-tahoe.json",
+      "shard": "Lower Mainland",
+      "count": 16,
+      "file": "inventory/used-chevrolet-tahoe-lower-mainland.json",
       "models": [
         {
           "model": "Tahoe",
-          "count": 29
+          "count": 16
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Tahoe",
+      "shard": "Norte/Cariboo",
+      "count": 2,
+      "file": "inventory/used-chevrolet-tahoe-norte-cariboo.json",
+      "models": [
+        {
+          "model": "Tahoe",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Tahoe",
+      "shard": "Okanagan",
+      "count": 2,
+      "file": "inventory/used-chevrolet-tahoe-okanagan.json",
+      "models": [
+        {
+          "model": "Tahoe",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Tahoe",
+      "shard": "Thompson-Okanagan",
+      "count": 3,
+      "file": "inventory/used-chevrolet-tahoe-thompson-okanagan.json",
+      "models": [
+        {
+          "model": "Tahoe",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Tahoe",
+      "shard": "sin-region",
+      "count": 10,
+      "file": "inventory/used-chevrolet-tahoe-sin-region.json",
+      "models": [
+        {
+          "model": "Tahoe",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Equinox EV",
+      "count": 25,
+      "file": "inventory/used-chevrolet-equinox-ev.json",
+      "models": [
+        {
+          "model": "Equinox EV",
+          "count": 25
         }
       ]
     },
@@ -989,12 +1046,12 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Blazer",
-      "count": 16,
+      "count": 15,
       "file": "inventory/used-chevrolet-blazer.json",
       "models": [
         {
           "model": "Blazer",
-          "count": 16
+          "count": 15
         }
       ]
     },
@@ -1029,12 +1086,12 @@
       "make": "chevrolet",
       "model": "Silverado 3500HD",
       "shard": "Lower Mainland",
-      "count": 13,
+      "count": 24,
       "file": "inventory/used-chevrolet-silverado-3500hd-lower-mainland.json",
       "models": [
         {
           "model": "Silverado 3500HD",
-          "count": 13
+          "count": 24
         }
       ]
     },
@@ -1071,12 +1128,12 @@
       "make": "chevrolet",
       "model": "Silverado 3500HD",
       "shard": "Thompson-Okanagan",
-      "count": 6,
+      "count": 8,
       "file": "inventory/used-chevrolet-silverado-3500hd-thompson-okanagan.json",
       "models": [
         {
           "model": "Silverado 3500HD",
-          "count": 6
+          "count": 8
         }
       ]
     },
@@ -1126,12 +1183,12 @@
       "make": "chevrolet",
       "model": "Suburban",
       "shard": "Lower Mainland",
-      "count": 28,
+      "count": 27,
       "file": "inventory/used-chevrolet-suburban-lower-mainland.json",
       "models": [
         {
           "model": "Suburban",
-          "count": 28
+          "count": 27
         }
       ]
     },
@@ -1236,12 +1293,12 @@
       "make": "chevrolet",
       "model": "Corvette",
       "shard": "Lower Mainland",
-      "count": 27,
+      "count": 22,
       "file": "inventory/used-chevrolet-corvette-lower-mainland.json",
       "models": [
         {
           "model": "Corvette",
-          "count": 27
+          "count": 22
         }
       ]
     },
@@ -1309,12 +1366,69 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Silverado 2500HD",
-      "count": 28,
-      "file": "inventory/used-chevrolet-silverado-2500hd.json",
+      "shard": "Lower Mainland",
+      "count": 13,
+      "file": "inventory/used-chevrolet-silverado-2500hd-lower-mainland.json",
       "models": [
         {
           "model": "Silverado 2500HD",
-          "count": 28
+          "count": 13
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Silverado 2500HD",
+      "shard": "Norte/Cariboo",
+      "count": 6,
+      "file": "inventory/used-chevrolet-silverado-2500hd-norte-cariboo.json",
+      "models": [
+        {
+          "model": "Silverado 2500HD",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Silverado 2500HD",
+      "shard": "Okanagan",
+      "count": 1,
+      "file": "inventory/used-chevrolet-silverado-2500hd-okanagan.json",
+      "models": [
+        {
+          "model": "Silverado 2500HD",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Silverado 2500HD",
+      "shard": "Thompson-Okanagan",
+      "count": 5,
+      "file": "inventory/used-chevrolet-silverado-2500hd-thompson-okanagan.json",
+      "models": [
+        {
+          "model": "Silverado 2500HD",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Silverado 2500HD",
+      "shard": "sin-region",
+      "count": 5,
+      "file": "inventory/used-chevrolet-silverado-2500hd-sin-region.json",
+      "models": [
+        {
+          "model": "Silverado 2500HD",
+          "count": 5
         }
       ]
     },
@@ -1386,12 +1500,12 @@
     {
       "condition": "used",
       "make": "chevrolet",
-      "model": "Trax LT",
+      "model": "Cobalt",
       "count": 1,
-      "file": "inventory/used-chevrolet-trax-lt.json",
+      "file": "inventory/used-chevrolet-cobalt.json",
       "models": [
         {
-          "model": "Trax LT",
+          "model": "Cobalt",
           "count": 1
         }
       ]
@@ -1483,19 +1597,6 @@
       "models": [
         {
           "model": "Spark for salein Maple Ridge",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "chevrolet",
-      "model": "Equinox AWD LT",
-      "count": 1,
-      "file": "inventory/used-chevrolet-equinox-awd-lt.json",
-      "models": [
-        {
-          "model": "Equinox AWD LT",
           "count": 1
         }
       ]
@@ -2499,12 +2600,12 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Silverado 3500HD for salein Spruce Grove",
-      "count": 2,
+      "count": 1,
       "file": "inventory/used-chevrolet-silverado-3500hd-for-salein-spruce-grove.json",
       "models": [
         {
           "model": "Silverado 3500HD for salein Spruce Grove",
-          "count": 2
+          "count": 1
         }
       ]
     },
@@ -2551,12 +2652,12 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "TraverseLT Cloth",
-      "count": 2,
+      "count": 1,
       "file": "inventory/used-chevrolet-traverselt-cloth.json",
       "models": [
         {
           "model": "TraverseLT Cloth",
-          "count": 2
+          "count": 1
         }
       ]
     },

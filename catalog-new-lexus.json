@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
   "condition": "new",
   "make": "lexus",
   "files": [
@@ -36,12 +36,12 @@
       "make": "lexus",
       "model": "UX",
       "shard": "part1",
-      "count": 31,
+      "count": 26,
       "file": "inventory/new-lexus-ux-part1.json",
       "models": [
         {
           "model": "UX",
-          "count": 31
+          "count": 26
         }
       ]
     },
@@ -50,12 +50,12 @@
       "make": "lexus",
       "model": "UX",
       "shard": "part2",
-      "count": 31,
+      "count": 26,
       "file": "inventory/new-lexus-ux-part2.json",
       "models": [
         {
           "model": "UX",
-          "count": 31
+          "count": 26
         }
       ]
     },
@@ -64,12 +64,26 @@
       "make": "lexus",
       "model": "UX",
       "shard": "part3",
-      "count": 31,
+      "count": 26,
       "file": "inventory/new-lexus-ux-part3.json",
       "models": [
         {
           "model": "UX",
-          "count": 31
+          "count": 26
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "lexus",
+      "model": "UX",
+      "shard": "part4",
+      "count": 25,
+      "file": "inventory/new-lexus-ux-part4.json",
+      "models": [
+        {
+          "model": "UX",
+          "count": 25
         }
       ]
     },
@@ -77,12 +91,12 @@
       "condition": "new",
       "make": "lexus",
       "model": "RZ",
-      "count": 8,
+      "count": 9,
       "file": "inventory/new-lexus-rz.json",
       "models": [
         {
           "model": "RZ",
-          "count": 8
+          "count": 9
         }
       ]
     },
@@ -91,12 +105,12 @@
       "make": "lexus",
       "model": "NX",
       "shard": "part1",
-      "count": 28,
+      "count": 31,
       "file": "inventory/new-lexus-nx-part1.json",
       "models": [
         {
           "model": "NX",
-          "count": 28
+          "count": 31
         }
       ]
     },
@@ -105,12 +119,12 @@
       "make": "lexus",
       "model": "NX",
       "shard": "part2",
-      "count": 28,
+      "count": 31,
       "file": "inventory/new-lexus-nx-part2.json",
       "models": [
         {
           "model": "NX",
-          "count": 28
+          "count": 31
         }
       ]
     },
@@ -119,12 +133,12 @@
       "make": "lexus",
       "model": "NX",
       "shard": "part3",
-      "count": 28,
+      "count": 31,
       "file": "inventory/new-lexus-nx-part3.json",
       "models": [
         {
           "model": "NX",
-          "count": 28
+          "count": 31
         }
       ]
     },
@@ -133,12 +147,12 @@
       "make": "lexus",
       "model": "NX",
       "shard": "part4",
-      "count": 28,
+      "count": 31,
       "file": "inventory/new-lexus-nx-part4.json",
       "models": [
         {
           "model": "NX",
-          "count": 28
+          "count": 31
         }
       ]
     },
@@ -147,12 +161,12 @@
       "make": "lexus",
       "model": "NX",
       "shard": "part5",
-      "count": 27,
+      "count": 28,
       "file": "inventory/new-lexus-nx-part5.json",
       "models": [
         {
           "model": "NX",
-          "count": 27
+          "count": 28
         }
       ]
     },
@@ -186,12 +200,12 @@
       "condition": "new",
       "make": "lexus",
       "model": "ES",
-      "count": 8,
+      "count": 10,
       "file": "inventory/new-lexus-es.json",
       "models": [
         {
           "model": "ES",
-          "count": 8
+          "count": 10
         }
       ]
     },
@@ -236,12 +250,12 @@
       "make": "lexus",
       "model": "RX",
       "shard": "part1",
-      "count": 24,
+      "count": 25,
       "file": "inventory/new-lexus-rx-part1.json",
       "models": [
         {
           "model": "RX",
-          "count": 24
+          "count": 25
         }
       ]
     },
@@ -250,8 +264,22 @@
       "make": "lexus",
       "model": "RX",
       "shard": "part2",
-      "count": 24,
+      "count": 25,
       "file": "inventory/new-lexus-rx-part2.json",
+      "models": [
+        {
+          "model": "RX",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "lexus",
+      "model": "RX",
+      "shard": "part3",
+      "count": 24,
+      "file": "inventory/new-lexus-rx-part3.json",
       "models": [
         {
           "model": "RX",
@@ -412,12 +440,12 @@
       "condition": "new",
       "make": "lexus",
       "model": "LX",
-      "count": 6,
+      "count": 9,
       "file": "inventory/new-lexus-lx.json",
       "models": [
         {
           "model": "LX",
-          "count": 6
+          "count": 9
         }
       ]
     },

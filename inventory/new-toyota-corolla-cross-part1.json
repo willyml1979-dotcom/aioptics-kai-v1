@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 24,
   "vehicles": [
@@ -500,6 +500,34 @@
       "dealer_name": "Jim Pattison Toyota - Surrey"
     },
     {
+      "pub_id": "openroad-toyota-port-moody-7muaaabg4tv217639",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "trim": "COROLLA CROSS L",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 25,
+      "price_cad": 33950.5,
+      "price_note": null,
+      "color": "Wind Chill Pearl",
+      "dealer_id": "openroad-toyota-port-moody",
+      "vin": "7MUAAABG4TV217639",
+      "stock": "2CCGT17639",
+      "listing_url": "https://openroadtoyotaportmoody.com/new/2026-toyota-corolla-cross-corolla-cross-l/7MUAAABG4TV217639",
+      "dealer_url": "https://openroadtoyotaportmoody.com/new/2026-toyota-corolla-cross-corolla-cross-l/7MUAAABG4TV217639?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T06:16:17",
+      "snapshot": "2026-12-10T06:21:16",
+      "go_url": "https://carwhisper.ca/go/openroad-toyota-port-moody-7muaaabg4tv217639",
+      "region": "Lower Mainland",
+      "city": "Port Moody",
+      "province": "BC",
+      "dealer_name": "OpenRoad Toyota - Port Moody"
+    },
+    {
       "pub_id": "regency-toyota-17315900000000000",
       "year": 2026,
       "make": "Toyota",
@@ -636,33 +664,6 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Regency Toyota"
-    },
-    {
-      "pub_id": "destination-toyota-burnaby-7mucaabg0tvv704s2",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "drivetrain": "AWD",
-      "propulsion": "gas",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "new",
-      "odometer_km": 90,
-      "price_cad": 35285.0,
-      "price_note": null,
-      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/e522149d-19bc-4f89-b4f7-2311f1f73d1a_fb3e7697-2b20-4e64-81c9-9b5dc44c2372.jpg?promo=f95d6b80-cc0a-4636-810f-260d24ab1ce7_10&overlay-type=tadv",
-      "dealer_id": "destination-toyota-burnaby",
-      "vin": "7MUCAABG0TVV704S2",
-      "stock": "V70452T",
-      "listing_url": "https://www.destinationtoyota.ca/vehicles/2026/toyota/corolla-cross/burnaby/bc/ad13922209/?sale_class=new",
-      "dealer_url": "https://www.destinationtoyota.ca/vehicles/2026/toyota/corolla-cross/burnaby/bc/ad13922209/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-17T02:12:55",
-      "snapshot": "2026-11-18T22:11:57",
-      "go_url": "https://carwhisper.ca/go/destination-toyota-burnaby-7mucaabg0tvv704s2",
-      "region": "Lower Mainland",
-      "city": "Burnaby",
-      "province": "BC",
-      "dealer_name": "Destination Toyota Burnaby"
     }
   ]
 }

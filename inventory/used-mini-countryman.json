@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 16,
+  "count": 17,
   "vehicles": [
     {
       "pub_id": "go-richmond-chrysler-dodge-jeep-ram-wmzyv5c51k3f58906",
@@ -460,6 +460,32 @@
       "city": "Victoria",
       "province": "BC",
       "dealer_name": "BMW Victoria/MINI Victoria (1791388 Ontario Limited)"
+    },
+    {
+      "pub_id": "go-richmond-subaru-wmzyu7c55k3f94726",
+      "year": 2019,
+      "make": "MINI",
+      "model": "Countryman",
+      "propulsion": "hybrid",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 126695,
+      "price_cad": 19995.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/cd2327a6-01ad-4f05-bad5-1129bae95181_429a322f-d171-4d9d-a35f-ebeddcca4668.jpg",
+      "dealer_id": "go-richmond-subaru",
+      "vin": "WMZYU7C55K3F94726",
+      "stock": "PC0170A",
+      "listing_url": "https://www.gorichmondsubaru.ca/vehicles/2019/mini/countryman/richmond/bc/ad14149026/?sale_class=used",
+      "dealer_url": "https://www.gorichmondsubaru.ca/vehicles/2019/mini/countryman/richmond/bc/ad14149026/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T05:33:55",
+      "snapshot": "2026-12-10T05:42:21",
+      "go_url": "https://carwhisper.ca/go/go-richmond-subaru-wmzyu7c55k3f94726",
+      "city": null,
+      "province": "BC",
+      "dealer_name": "Go Richmond Subaru"
     }
   ]
 }

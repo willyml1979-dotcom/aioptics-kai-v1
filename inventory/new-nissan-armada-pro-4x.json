@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 11,
+  "count": 13,
   "vehicles": [
     {
       "pub_id": "north-vancouver-nissan-infiniti-north-vancouver-jn8ay3de3v9460555",
@@ -257,6 +257,50 @@
       "city": "Prince George",
       "province": "BC",
       "dealer_name": "Northland Nissan"
+    },
+    {
+      "pub_id": "red-deer-nissan-jn8ay3de7v9460672",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Armada PRO-4X",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "new",
+      "price_cad": null,
+      "price_note": "precio no publicado en la fuente",
+      "dealer_id": "red-deer-nissan",
+      "vin": "JN8AY3DE7V9460672",
+      "stock": "RDN4606",
+      "listing_url": "https://www.reddeernissan.com/vehicles/2027/nissan/armada/red-deer/ab/ad14188574/?sale_class=new",
+      "dealer_url": "https://www.reddeernissan.com/vehicles/2027/nissan/armada/red-deer/ab/ad14188574/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T06:34:41",
+      "snapshot": "2026-12-10T06:40:43",
+      "go_url": "https://carwhisper.ca/go/red-deer-nissan-jn8ay3de7v9460672",
+      "city": null,
+      "province": "AB",
+      "dealer_name": "Red Deer Nissan"
+    },
+    {
+      "pub_id": "red-deer-nissan-jn8ay3de0v9460075",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Armada PRO-4X",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "new",
+      "price_cad": null,
+      "price_note": "precio no publicado en la fuente",
+      "dealer_id": "red-deer-nissan",
+      "vin": "JN8AY3DE0V9460075",
+      "stock": "DT46007",
+      "listing_url": "https://www.reddeernissan.com/vehicles/2027/nissan/armada/red-deer/ab/ad14191483/?sale_class=new",
+      "dealer_url": "https://www.reddeernissan.com/vehicles/2027/nissan/armada/red-deer/ab/ad14191483/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T06:34:51",
+      "snapshot": "2026-12-10T06:40:43",
+      "go_url": "https://carwhisper.ca/go/red-deer-nissan-jn8ay3de0v9460075",
+      "city": null,
+      "province": "AB",
+      "dealer_name": "Red Deer Nissan"
     }
   ]
 }

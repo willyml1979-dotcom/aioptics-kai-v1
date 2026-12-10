@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 12,
+  "count": 13,
   "vehicles": [
     {
       "pub_id": "openroad-lexus-richmond-jm3kkchaxr1132263",
@@ -315,6 +315,34 @@
       "city": "Nanaimo",
       "province": "BC",
       "dealer_name": "Harris Mazda"
+    },
+    {
+      "pub_id": "jim-pattison-subaru-victoria-jm3kkcha4r1171382",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-90 PHEV",
+      "body_type": "suv",
+      "propulsion": "plug-in hybrid",
+      "propulsion_source": "model_trim_name",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 22833,
+      "price_cad": 39595.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/facd46b9-96bb-4c81-8903-4e9e211bad53_bb5573b0-09ed-49bd-8b65-44956cd29717.jpg?promo=796dfe1e-e8d0-4836-8577-83dec2e04250_1&overlay-type=tadv",
+      "dealer_id": "jim-pattison-subaru-victoria",
+      "vin": "JM3KKCHA4R1171382",
+      "stock": "26FT870",
+      "listing_url": "https://www.jpsubaruvictoria.com/vehicles/2024/mazda/cx-90-phev/victoria/bc/ad14134511/?sale_class=used",
+      "dealer_url": "https://www.jpsubaruvictoria.com/vehicles/2024/mazda/cx-90-phev/victoria/bc/ad14134511/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T07:35:35",
+      "snapshot": "2026-12-10T07:38:42",
+      "go_url": "https://carwhisper.ca/go/jim-pattison-subaru-victoria-jm3kkcha4r1171382",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "Jim Pattison Subaru Victoria"
     },
     {
       "pub_id": "harris-mazda-jm3kkdha8t1409988",

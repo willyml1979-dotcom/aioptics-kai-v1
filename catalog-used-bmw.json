@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
   "condition": "used",
   "make": "bmw",
   "files": [
@@ -77,12 +77,12 @@
       "make": "bmw",
       "model": "X3",
       "shard": "part5",
-      "count": 27,
+      "count": 28,
       "file": "inventory/used-bmw-x3-part5.json",
       "models": [
         {
           "model": "X3",
-          "count": 27
+          "count": 28
         }
       ]
     },
@@ -91,12 +91,12 @@
       "make": "bmw",
       "model": "3 Series",
       "shard": "part1",
-      "count": 20,
+      "count": 21,
       "file": "inventory/used-bmw-3-series-part1.json",
       "models": [
         {
           "model": "3 Series",
-          "count": 20
+          "count": 21
         }
       ]
     },
@@ -105,7 +105,7 @@
       "make": "bmw",
       "model": "3 Series",
       "shard": "part2",
-      "count": 20,
+      "count": 21,
       "file": "inventory/used-bmw-3-series-part2.json",
       "models": [
         {
@@ -114,7 +114,7 @@
         },
         {
           "model": "3 Series",
-          "count": 19
+          "count": 20
         }
       ]
     },
@@ -136,12 +136,12 @@
       "make": "bmw",
       "model": "X1",
       "shard": "part1",
-      "count": 28,
+      "count": 29,
       "file": "inventory/used-bmw-x1-part1.json",
       "models": [
         {
           "model": "X1",
-          "count": 28
+          "count": 29
         }
       ]
     },
@@ -150,12 +150,12 @@
       "make": "bmw",
       "model": "X1",
       "shard": "part2",
-      "count": 28,
+      "count": 29,
       "file": "inventory/used-bmw-x1-part2.json",
       "models": [
         {
           "model": "X1",
-          "count": 28
+          "count": 29
         }
       ]
     },
@@ -164,12 +164,12 @@
       "make": "bmw",
       "model": "X1",
       "shard": "part3",
-      "count": 28,
+      "count": 29,
       "file": "inventory/used-bmw-x1-part3.json",
       "models": [
         {
           "model": "X1",
-          "count": 28
+          "count": 29
         }
       ]
     },
@@ -178,12 +178,12 @@
       "make": "bmw",
       "model": "X1",
       "shard": "part4",
-      "count": 25,
+      "count": 28,
       "file": "inventory/used-bmw-x1-part4.json",
       "models": [
         {
           "model": "X1",
-          "count": 25
+          "count": 28
         }
       ]
     },
@@ -210,19 +210,6 @@
         {
           "model": "3 Series Convertible",
           "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "bmw",
-      "model": "3 Series Gran Turismo",
-      "count": 1,
-      "file": "inventory/used-bmw-3-series-gran-turismo.json",
-      "models": [
-        {
-          "model": "3 Series Gran Turismo",
-          "count": 1
         }
       ]
     },
@@ -257,12 +244,12 @@
       "make": "bmw",
       "model": "X5",
       "shard": "part1",
-      "count": 29,
+      "count": 25,
       "file": "inventory/used-bmw-x5-part1.json",
       "models": [
         {
           "model": "X5",
-          "count": 29
+          "count": 25
         }
       ]
     },
@@ -271,12 +258,12 @@
       "make": "bmw",
       "model": "X5",
       "shard": "part2",
-      "count": 29,
+      "count": 25,
       "file": "inventory/used-bmw-x5-part2.json",
       "models": [
         {
           "model": "X5",
-          "count": 29
+          "count": 25
         }
       ]
     },
@@ -285,12 +272,26 @@
       "make": "bmw",
       "model": "X5",
       "shard": "part3",
-      "count": 28,
+      "count": 25,
       "file": "inventory/used-bmw-x5-part3.json",
       "models": [
         {
           "model": "X5",
-          "count": 28
+          "count": 25
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
+      "model": "X5",
+      "shard": "part4",
+      "count": 22,
+      "file": "inventory/used-bmw-x5-part4.json",
+      "models": [
+        {
+          "model": "X5",
+          "count": 22
         }
       ]
     },
@@ -311,7 +312,7 @@
       "condition": "used",
       "make": "bmw",
       "model": "2 Series",
-      "count": 13,
+      "count": 12,
       "file": "inventory/used-bmw-2-series.json",
       "models": [
         {
@@ -320,7 +321,7 @@
         },
         {
           "model": "2 Series",
-          "count": 12
+          "count": 11
         }
       ]
     },
@@ -354,12 +355,12 @@
       "condition": "used",
       "make": "bmw",
       "model": "X2xDrive28i",
-      "count": 2,
+      "count": 1,
       "file": "inventory/used-bmw-x2xdrive28i.json",
       "models": [
         {
           "model": "X2xDrive28i",
-          "count": 2
+          "count": 1
         }
       ]
     },
@@ -380,12 +381,12 @@
       "condition": "used",
       "make": "bmw",
       "model": "X6",
-      "count": 30,
+      "count": 25,
       "file": "inventory/used-bmw-x6.json",
       "models": [
         {
           "model": "X6",
-          "count": 30
+          "count": 25
         }
       ]
     },
@@ -432,13 +433,13 @@
       "condition": "used",
       "make": "bmw",
       "model": "330i",
-      "shard": "Lower Mainland",
-      "count": 31,
-      "file": "inventory/used-bmw-330i-lower-mainland.json",
+      "shard": "part1",
+      "count": 21,
+      "file": "inventory/used-bmw-330i-part1.json",
       "models": [
         {
           "model": "330i",
-          "count": 31
+          "count": 21
         }
       ]
     },
@@ -446,27 +447,13 @@
       "condition": "used",
       "make": "bmw",
       "model": "330i",
-      "shard": "Vancouver Island",
-      "count": 2,
-      "file": "inventory/used-bmw-330i-vancouver-island.json",
+      "shard": "part2",
+      "count": 20,
+      "file": "inventory/used-bmw-330i-part2.json",
       "models": [
         {
           "model": "330i",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "bmw",
-      "model": "330i",
-      "shard": "sin-region",
-      "count": 3,
-      "file": "inventory/used-bmw-330i-sin-region.json",
-      "models": [
-        {
-          "model": "330i",
-          "count": 3
+          "count": 20
         }
       ]
     },
@@ -487,12 +474,12 @@
       "condition": "used",
       "make": "bmw",
       "model": "4 Series",
-      "count": 10,
+      "count": 11,
       "file": "inventory/used-bmw-4-series.json",
       "models": [
         {
           "model": "4 Series",
-          "count": 10
+          "count": 11
         }
       ]
     },
@@ -500,12 +487,12 @@
       "condition": "used",
       "make": "bmw",
       "model": "640i",
-      "count": 10,
+      "count": 5,
       "file": "inventory/used-bmw-640i.json",
       "models": [
         {
           "model": "640i",
-          "count": 10
+          "count": 5
         }
       ]
     },
@@ -513,12 +500,12 @@
       "condition": "used",
       "make": "bmw",
       "model": "X4",
-      "count": 21,
+      "count": 16,
       "file": "inventory/used-bmw-x4.json",
       "models": [
         {
           "model": "X4",
-          "count": 21
+          "count": 16
         }
       ]
     },
@@ -618,12 +605,12 @@
       "make": "bmw",
       "model": "i4",
       "shard": "part1",
-      "count": 27,
+      "count": 26,
       "file": "inventory/used-bmw-i4-part1.json",
       "models": [
         {
           "model": "i4",
-          "count": 27
+          "count": 26
         }
       ]
     },
@@ -632,12 +619,12 @@
       "make": "bmw",
       "model": "i4",
       "shard": "part2",
-      "count": 27,
+      "count": 26,
       "file": "inventory/used-bmw-i4-part2.json",
       "models": [
         {
           "model": "i4",
-          "count": 27
+          "count": 26
         }
       ]
     },
@@ -646,12 +633,26 @@
       "make": "bmw",
       "model": "i4",
       "shard": "part3",
-      "count": 27,
+      "count": 26,
       "file": "inventory/used-bmw-i4-part3.json",
       "models": [
         {
           "model": "i4",
-          "count": 27
+          "count": 26
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
+      "model": "i4",
+      "shard": "part4",
+      "count": 24,
+      "file": "inventory/used-bmw-i4-part4.json",
+      "models": [
+        {
+          "model": "i4",
+          "count": 24
         }
       ]
     },
@@ -659,12 +660,12 @@
       "condition": "used",
       "make": "bmw",
       "model": "330e",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-bmw-330e.json",
       "models": [
         {
           "model": "330e",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -724,12 +725,12 @@
       "condition": "used",
       "make": "bmw",
       "model": "Z4",
-      "count": 17,
+      "count": 22,
       "file": "inventory/used-bmw-z4.json",
       "models": [
         {
           "model": "Z4",
-          "count": 17
+          "count": 22
         }
       ]
     },
@@ -738,12 +739,12 @@
       "make": "bmw",
       "model": "iX",
       "shard": "part1",
-      "count": 30,
+      "count": 28,
       "file": "inventory/used-bmw-ix-part1.json",
       "models": [
         {
           "model": "iX",
-          "count": 30
+          "count": 28
         }
       ]
     },
@@ -752,12 +753,12 @@
       "make": "bmw",
       "model": "iX",
       "shard": "part2",
-      "count": 30,
+      "count": 28,
       "file": "inventory/used-bmw-ix-part2.json",
       "models": [
         {
           "model": "iX",
-          "count": 30
+          "count": 28
         }
       ]
     },
@@ -766,12 +767,26 @@
       "make": "bmw",
       "model": "iX",
       "shard": "part3",
-      "count": 29,
+      "count": 28,
       "file": "inventory/used-bmw-ix-part3.json",
       "models": [
         {
           "model": "iX",
-          "count": 29
+          "count": 28
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
+      "model": "iX",
+      "shard": "part4",
+      "count": 26,
+      "file": "inventory/used-bmw-ix-part4.json",
+      "models": [
+        {
+          "model": "iX",
+          "count": 26
         }
       ]
     },
@@ -805,27 +820,12 @@
       "condition": "used",
       "make": "bmw",
       "model": "530i",
-      "shard": "part1",
-      "count": 17,
-      "file": "inventory/used-bmw-530i-part1.json",
+      "count": 24,
+      "file": "inventory/used-bmw-530i.json",
       "models": [
         {
           "model": "530i",
-          "count": 17
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "bmw",
-      "model": "530i",
-      "shard": "part2",
-      "count": 16,
-      "file": "inventory/used-bmw-530i-part2.json",
-      "models": [
-        {
-          "model": "530i",
-          "count": 16
+          "count": 24
         }
       ]
     },
@@ -839,19 +839,6 @@
         {
           "model": "M440i",
           "count": 13
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "bmw",
-      "model": "530i xDrive",
-      "count": 14,
-      "file": "inventory/used-bmw-530i-xdrive.json",
-      "models": [
-        {
-          "model": "530i xDrive",
-          "count": 14
         }
       ]
     },
@@ -886,6 +873,19 @@
     {
       "condition": "used",
       "make": "bmw",
+      "model": "530i xDrive",
+      "count": 14,
+      "file": "inventory/used-bmw-530i-xdrive.json",
+      "models": [
+        {
+          "model": "530i xDrive",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
       "model": "8 Series Convertible",
       "count": 2,
       "file": "inventory/used-bmw-8-series-convertible.json",
@@ -912,14 +912,26 @@
     {
       "condition": "used",
       "make": "bmw",
-      "model": "M2",
-      "shard": "part1",
-      "count": 23,
-      "file": "inventory/used-bmw-m2-part1.json",
+      "model": "i4 for salein Richmond",
+      "count": 1,
+      "file": "inventory/used-bmw-i4-for-salein-richmond.json",
       "models": [
         {
-          "model": "M2",
-          "count": 23
+          "model": "i4 for salein Richmond",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
+      "model": "iX for salein Richmond",
+      "count": 1,
+      "file": "inventory/used-bmw-ix-for-salein-richmond.json",
+      "models": [
+        {
+          "model": "iX for salein Richmond",
+          "count": 1
         }
       ]
     },
@@ -927,13 +939,25 @@
       "condition": "used",
       "make": "bmw",
       "model": "M2",
-      "shard": "part2",
-      "count": 23,
-      "file": "inventory/used-bmw-m2-part2.json",
+      "count": 31,
+      "file": "inventory/used-bmw-m2.json",
       "models": [
         {
           "model": "M2",
-          "count": 23
+          "count": 31
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
+      "model": "M2 for salein Richmond",
+      "count": 1,
+      "file": "inventory/used-bmw-m2-for-salein-richmond.json",
+      "models": [
+        {
+          "model": "M2 for salein Richmond",
+          "count": 1
         }
       ]
     },
@@ -941,12 +965,12 @@
       "condition": "used",
       "make": "bmw",
       "model": "i5",
-      "count": 6,
+      "count": 11,
       "file": "inventory/used-bmw-i5.json",
       "models": [
         {
           "model": "i5",
-          "count": 6
+          "count": 11
         }
       ]
     },
@@ -1150,19 +1174,6 @@
     {
       "condition": "used",
       "make": "bmw",
-      "model": "X7 xDrive40i",
-      "count": 20,
-      "file": "inventory/used-bmw-x7-xdrive40i.json",
-      "models": [
-        {
-          "model": "X7 xDrive40i",
-          "count": 20
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "bmw",
       "model": "M3 Competition",
       "count": 7,
       "file": "inventory/used-bmw-m3-competition.json",
@@ -1189,13 +1200,13 @@
     {
       "condition": "used",
       "make": "bmw",
-      "model": "X5 xDrive40i",
-      "count": 10,
-      "file": "inventory/used-bmw-x5-xdrive40i.json",
+      "model": "330e xDrive",
+      "count": 9,
+      "file": "inventory/used-bmw-330e-xdrive.json",
       "models": [
         {
-          "model": "X5 xDrive40i",
-          "count": 10
+          "model": "330e xDrive",
+          "count": 9
         }
       ]
     },
@@ -1280,6 +1291,32 @@
     {
       "condition": "used",
       "make": "bmw",
+      "model": "X7 xDrive40i",
+      "count": 10,
+      "file": "inventory/used-bmw-x7-xdrive40i.json",
+      "models": [
+        {
+          "model": "X7 xDrive40i",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
+      "model": "X5 xDrive40i",
+      "count": 5,
+      "file": "inventory/used-bmw-x5-xdrive40i.json",
+      "models": [
+        {
+          "model": "X5 xDrive40i",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
       "model": "M42dr Rear-Wheel Drive",
       "count": 1,
       "file": "inventory/used-bmw-m42dr-rear-wheel-drive.json",
@@ -1326,19 +1363,6 @@
         {
           "model": "440i xDrive",
           "count": 5
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "bmw",
-      "model": "330e xDrive",
-      "count": 4,
-      "file": "inventory/used-bmw-330e-xdrive.json",
-      "models": [
-        {
-          "model": "330e xDrive",
-          "count": 4
         }
       ]
     },
@@ -1540,12 +1564,51 @@
     {
       "condition": "used",
       "make": "bmw",
+      "model": "530i for salein Nanaimo",
+      "count": 1,
+      "file": "inventory/used-bmw-530i-for-salein-nanaimo.json",
+      "models": [
+        {
+          "model": "530i for salein Nanaimo",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
       "model": "430i for salein Victoria",
       "count": 1,
       "file": "inventory/used-bmw-430i-for-salein-victoria.json",
       "models": [
         {
           "model": "430i for salein Victoria",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
+      "model": "M240i",
+      "count": 1,
+      "file": "inventory/used-bmw-m240i.json",
+      "models": [
+        {
+          "model": "M240i",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
+      "model": "M240i for salein Nanaimo",
+      "count": 1,
+      "file": "inventory/used-bmw-m240i-for-salein-nanaimo.json",
+      "models": [
+        {
+          "model": "M240i for salein Nanaimo",
           "count": 1
         }
       ]
@@ -1611,6 +1674,19 @@
       "models": [
         {
           "model": "i3",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bmw",
+      "model": "2 Series for salein Edmonton",
+      "count": 1,
+      "file": "inventory/used-bmw-2-series-for-salein-edmonton.json",
+      "models": [
+        {
+          "model": "2 Series for salein Edmonton",
           "count": 1
         }
       ]

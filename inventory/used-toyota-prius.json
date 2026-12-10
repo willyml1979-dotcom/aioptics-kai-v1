@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 12,
+  "count": 13,
   "vehicles": [
     {
       "pub_id": "openroad-toyota-port-moody-jtdkdtb36k1630110",
@@ -173,6 +173,36 @@
       "city": "Abbotsford",
       "province": "BC",
       "dealer_name": "OpenRoad Toyota Abbotsford"
+    },
+    {
+      "pub_id": "applewood-kia-langley-jtdkn3du9a0017499",
+      "year": 2010,
+      "make": "Toyota",
+      "model": "Prius",
+      "trim": "5dr HB",
+      "body_type": "hatchback",
+      "drivetrain": "FWD",
+      "propulsion": "hybrid",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 219853,
+      "price_cad": null,
+      "price_note": "precio no publicado en la fuente",
+      "color": "Gray",
+      "photo_url": "https://media.edealer.ca/w_994,h_708,q_90,c_l,op_bl,ow_100,v2/adjustment/3OCOZ3MGPBCRVGQXDTFNDEL3SI%3Binventory/WHNBQHPMFRHA3L6ZPAPOXTBRBU-15476.webp",
+      "dealer_id": "applewood-kia-langley",
+      "vin": "JTDKN3DU9A0017499",
+      "stock": "KL7U7578A",
+      "listing_url": "https://www.applewoodkialangley.ca/inventory/2010-toyota-prius-mzfR8jPFSKKN4nEpnOK3Wgvdp/",
+      "dealer_url": "https://www.applewoodkialangley.ca/inventory/2010-toyota-prius-mzfR8jPFSKKN4nEpnOK3Wgvdp/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T09:37:52",
+      "snapshot": "2026-12-10T09:50:34",
+      "go_url": "https://carwhisper.ca/go/applewood-kia-langley-jtdkn3du9a0017499",
+      "region": "Lower Mainland",
+      "city": "Langley",
+      "province": "BC",
+      "dealer_name": "Applewood Kia - Langley"
     },
     {
       "pub_id": "bannister-kia-penticton-jtdadabu9r3013260",

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 3,
   "vehicles": [
     {
       "pub_id": "sullivan-motor-products-nelson-ltd-2c3cdbck5rr202138",
@@ -82,32 +82,6 @@
       "city": "Victoria",
       "province": "BC",
       "dealer_name": "Jim Pattison Toyota Victoria"
-    },
-    {
-      "pub_id": "go-auto-brampton-chrysler-2c3cdbckxrr205875",
-      "year": 2024,
-      "make": "Dodge",
-      "model": "Charger Daytona",
-      "propulsion": "electric",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "used",
-      "odometer_km": 27101,
-      "price_cad": 49888.0,
-      "price_note": null,
-      "color": "Red",
-      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/002cdf8d-aab0-4f0e-8119-6499c1a5799c_db0eb590-828e-4412-b85b-c77d1ac24ae4.jpg",
-      "dealer_id": "go-auto-brampton-chrysler",
-      "vin": "2C3CDBCKXRR205875",
-      "stock": "P27RA42",
-      "listing_url": "https://www.bramptonchrysler.ca/vehicles/2024/dodge/charger-daytona/brampton/on/71444356/?sale_class=used",
-      "dealer_url": "https://www.bramptonchrysler.ca/vehicles/2024/dodge/charger-daytona/brampton/on/71444356/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-17T22:28:32",
-      "snapshot": "2026-11-18T16:33:25",
-      "go_url": "https://carwhisper.ca/go/go-auto-brampton-chrysler-2c3cdbckxrr205875",
-      "city": null,
-      "province": "ON",
-      "dealer_name": "Go Auto Brampton Chrysler"
     }
   ]
 }

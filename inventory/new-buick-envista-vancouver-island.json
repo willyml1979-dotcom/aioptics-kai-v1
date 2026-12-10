@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 19,
+  "count": 20,
   "vehicles": [
     {
       "pub_id": "duncan-hyundai-kl47lae24sb209071",
@@ -360,6 +360,32 @@
       "city": "Parksville",
       "province": "BC",
       "dealer_name": "Harris Oceanside Chevrolet Buick GMC Ltd."
+    },
+    {
+      "pub_id": "island-chevrolet-buick-gmc-kl47lbe27tb184237",
+      "year": 2026,
+      "make": "Buick",
+      "model": "Envista",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 15,
+      "price_cad": 35984.0,
+      "price_note": null,
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/4152c3c0-6e23-4ba8-8442-e7264fa4eaa1_7498e2fa-2175-49aa-bb3f-eb66adef124e.jpg",
+      "dealer_id": "island-chevrolet-buick-gmc",
+      "vin": "KL47LBE27TB184237",
+      "stock": "N184237",
+      "listing_url": "https://www.islandgm.com/vehicles/2026/buick/envista/duncan/bc/ad14087170/?sale_class=new",
+      "dealer_url": "https://www.islandgm.com/vehicles/2026/buick/envista/duncan/bc/ad14087170/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T09:03:23",
+      "snapshot": "2026-12-10T09:08:20",
+      "go_url": "https://carwhisper.ca/go/island-chevrolet-buick-gmc-kl47lbe27tb184237",
+      "region": "Vancouver Island",
+      "city": "Duncan",
+      "province": "BC",
+      "dealer_name": "Island Chevrolet Buick GMC"
     },
     {
       "pub_id": "laird-wheaton-gm-kl47lbe27tb282345",

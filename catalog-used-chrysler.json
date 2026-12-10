@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
   "condition": "used",
   "make": "chrysler",
   "files": [
@@ -78,12 +78,12 @@
       "make": "chrysler",
       "model": "GRAND CARAVAN",
       "shard": "sin-region",
-      "count": 11,
+      "count": 10,
       "file": "inventory/used-chrysler-grand-caravan-sin-region.json",
       "models": [
         {
           "model": "Grand Caravan",
-          "count": 11
+          "count": 10
         }
       ]
     },
@@ -92,30 +92,12 @@
       "make": "chrysler",
       "model": "Pacifica",
       "shard": "part1",
-      "count": 27,
+      "count": 26,
       "file": "inventory/used-chrysler-pacifica-part1.json",
       "models": [
         {
           "model": "PACIFICA",
           "count": 1
-        },
-        {
-          "model": "Pacifica",
-          "count": 26
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "chrysler",
-      "model": "Pacifica",
-      "shard": "part2",
-      "count": 27,
-      "file": "inventory/used-chrysler-pacifica-part2.json",
-      "models": [
-        {
-          "model": "PACIFICA",
-          "count": 2
         },
         {
           "model": "Pacifica",
@@ -127,13 +109,31 @@
       "condition": "used",
       "make": "chrysler",
       "model": "Pacifica",
-      "shard": "part3",
+      "shard": "part2",
       "count": 26,
+      "file": "inventory/used-chrysler-pacifica-part2.json",
+      "models": [
+        {
+          "model": "PACIFICA",
+          "count": 3
+        },
+        {
+          "model": "Pacifica",
+          "count": 23
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chrysler",
+      "model": "Pacifica",
+      "shard": "part3",
+      "count": 24,
       "file": "inventory/used-chrysler-pacifica-part3.json",
       "models": [
         {
           "model": "Pacifica",
-          "count": 26
+          "count": 24
         }
       ]
     },
@@ -180,12 +180,12 @@
       "condition": "used",
       "make": "chrysler",
       "model": "Pacifica for salein Abbotsford",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-chrysler-pacifica-for-salein-abbotsford.json",
       "models": [
         {
           "model": "Pacifica for salein Abbotsford",
-          "count": 1
+          "count": 2
         }
       ]
     },

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 27,
+  "count": 28,
   "vehicles": [
     {
       "pub_id": "glacier-honda-67198-483346",
@@ -608,7 +608,7 @@
       "listing_url": "https://openroadhonda.ca/used/2025-honda-accord-sedan-se-cvt/1HGCY1F46SA800743",
       "dealer_url": "https://openroadhonda.ca/used/2025-honda-accord-sedan-se-cvt/1HGCY1F46SA800743?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-17T16:15:49",
-      "snapshot": "2026-11-18T16:21:17",
+      "snapshot": "2026-12-10T06:21:24",
       "go_url": "https://carwhisper.ca/go/openroad-honda-burnaby-1hgcy1f46sa800743",
       "region": "Lower Mainland",
       "city": "Burnaby",
@@ -748,6 +748,34 @@
       "city": "Abbotsford",
       "province": "BC",
       "dealer_name": "The Honda Way - Abbotsford"
+    },
+    {
+      "pub_id": "jonker-honda-1hgcy1f43ta800037",
+      "year": 2026,
+      "make": "Honda",
+      "model": "Accord",
+      "body_type": "sedan",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 10,
+      "price_cad": 42165.0,
+      "price_note": null,
+      "color": "Black",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/146cc63a-fba4-494c-bc30-853ec5ee2a5e_8ce62890-8211-4c05-b04c-dbbc0c015c09.jpg",
+      "dealer_id": "jonker-honda",
+      "vin": "1HGCY1F43TA800037",
+      "stock": "A2T00E",
+      "listing_url": "https://www.langleyhonda.com/vehicles/2026/honda/accord-sedan/surrey/bc/69238088/?sale_class=new",
+      "dealer_url": "https://www.langleyhonda.com/vehicles/2026/honda/accord-sedan/surrey/bc/69238088/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-11-17T20:27:02",
+      "snapshot": "2026-12-10T01:05:42",
+      "go_url": "https://carwhisper.ca/go/jonker-honda-1hgcy1f43ta800037",
+      "region": "Lower Mainland",
+      "city": "Surrey",
+      "province": "BC",
+      "dealer_name": "Jonker Honda"
     }
   ]
 }

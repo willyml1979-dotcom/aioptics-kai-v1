@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 1,
+  "count": 2,
   "vehicles": [
     {
       "pub_id": "the-bmw-store-1gyc3kml1vz702815",
@@ -31,6 +31,36 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "The BMW Store"
+    },
+    {
+      "pub_id": "bannister-chevrolet-cadillac-kamloops-ltd-1gyc3nml7tz712554",
+      "year": 2026,
+      "make": "Cadillac",
+      "model": "VISTIQ",
+      "trim": "AWD 4dr Sport",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "propulsion": "electric",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 16254,
+      "price_cad": 79988.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://media.edealer.ca/w_994,h_708,q_90,c_l,v1/trim/R437JJRLOFC7DKAB3SYASQDWR4.webp",
+      "dealer_id": "bannister-chevrolet-cadillac-kamloops-ltd",
+      "vin": "1GYC3NML7TZ712554",
+      "stock": "486P646",
+      "listing_url": "https://www.bannisterchevkamloops.com/inventory/2026-cadillac-vistiq-sport-t5v19VibR2ujG1NwPYn4ygvdp/",
+      "dealer_url": "https://www.bannisterchevkamloops.com/inventory/2026-cadillac-vistiq-sport-t5v19VibR2ujG1NwPYn4ygvdp/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T09:59:08",
+      "snapshot": "2026-12-10T10:01:58",
+      "go_url": "https://carwhisper.ca/go/bannister-chevrolet-cadillac-kamloops-ltd-1gyc3nml7tz712554",
+      "region": "Thompson-Okanagan",
+      "city": "Kamloops",
+      "province": "BC",
+      "dealer_name": "Bannister Chevrolet Cadillac Kamloops Ltd."
     }
   ]
 }

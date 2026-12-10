@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 7,
+  "count": 6,
   "vehicles": [
     {
       "pub_id": "mainland-ford-ltd-4jgff5ke0la123810",
@@ -172,32 +172,6 @@
       "city": "Kamloops",
       "province": "BC",
       "dealer_name": "Volkswagen of Kamloops"
-    },
-    {
-      "pub_id": "go-richmond-subaru-4jgdf6eexha971077",
-      "year": 2017,
-      "make": "Mercedes-Benz",
-      "model": "GLS",
-      "propulsion": "gas",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "used",
-      "odometer_km": 96099,
-      "price_cad": 29495.0,
-      "price_note": null,
-      "color": "White",
-      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/a102cf6c-e98b-4179-81b6-e1824cb2da19_51f3f82e-eacd-4097-a514-51726afc703c.jpg",
-      "dealer_id": "go-richmond-subaru",
-      "vin": "4JGDF6EEXHA971077",
-      "stock": "PC0154A",
-      "listing_url": "https://www.gorichmondsubaru.ca/vehicles/2017/mercedes-benz/gls/richmond/bc/ad13255036/?sale_class=used",
-      "dealer_url": "https://www.gorichmondsubaru.ca/vehicles/2017/mercedes-benz/gls/richmond/bc/ad13255036/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-10-25T01:11:37",
-      "snapshot": "2026-11-18T16:10:24",
-      "go_url": "https://carwhisper.ca/go/go-richmond-subaru-4jgdf6eexha971077",
-      "city": null,
-      "province": "BC",
-      "dealer_name": "Go Richmond Subaru"
     }
   ]
 }

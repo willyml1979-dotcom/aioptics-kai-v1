@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 1,
+  "count": 3,
   "vehicles": [
+    {
+      "pub_id": "abbotsford-volkswagen-7saygdef7nf567353",
+      "year": 2022,
+      "make": "Tesla",
+      "model": "Model Y for salein Abbotsford",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "price_cad": 42890.0,
+      "price_note": null,
+      "color": "White",
+      "dealer_id": "abbotsford-volkswagen",
+      "vin": "7SAYGDEF7NF567353",
+      "stock": "NUMBER",
+      "listing_url": "https://www.abbotsfordvw.ca/used/2022-Tesla-Model_Y.html",
+      "dealer_url": "https://www.abbotsfordvw.ca/used/2022-Tesla-Model_Y.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T10:38:50",
+      "snapshot": "2026-12-10T10:46:45",
+      "go_url": "https://carwhisper.ca/go/abbotsford-volkswagen-7saygdef7nf567353",
+      "region": "Lower Mainland",
+      "city": "Abbotsford",
+      "province": "BC",
+      "dealer_name": "Abbotsford Volkswagen"
+    },
     {
       "pub_id": "the-honda-way-abbotsford-7saygdef3nf327703",
       "year": 2022,
@@ -27,6 +51,29 @@
       "city": "Abbotsford",
       "province": "BC",
       "dealer_name": "The Honda Way - Abbotsford"
+    },
+    {
+      "pub_id": "abbotsford-volkswagen-7saygdee0sf295439",
+      "year": 2025,
+      "make": "Tesla",
+      "model": "Model Y for salein Abbotsford",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "price_cad": 54890.0,
+      "price_note": null,
+      "dealer_id": "abbotsford-volkswagen",
+      "vin": "7SAYGDEE0SF295439",
+      "stock": "NUMBER",
+      "listing_url": "https://www.abbotsfordvw.ca/used/2025-Tesla-Model_Y.html",
+      "dealer_url": "https://www.abbotsfordvw.ca/used/2025-Tesla-Model_Y.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T10:42:33",
+      "snapshot": "2026-12-10T10:46:45",
+      "go_url": "https://carwhisper.ca/go/abbotsford-volkswagen-7saygdee0sf295439",
+      "region": "Lower Mainland",
+      "city": "Abbotsford",
+      "province": "BC",
+      "dealer_name": "Abbotsford Volkswagen"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 1,
+  "count": 2,
   "vehicles": [
     {
       "pub_id": "go-kia-west-kndeccd18v7092698",
@@ -26,6 +26,30 @@
       "city": "Coquitlam",
       "province": "BC",
       "dealer_name": "Go Kia West"
+    },
+    {
+      "pub_id": "go-richmond-kia-kndeb3d10v7090432",
+      "year": 2027,
+      "make": "Kia",
+      "drivetrain": "FWD",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "new",
+      "odometer_km": 10,
+      "price_cad": 250.0,
+      "price_note": null,
+      "photo_url": "https://www.gorichmondkia.ca/wp-content/themes/convertus-achilles/achilles/assets/images/srp-placeholder/PV.jpg",
+      "dealer_id": "go-richmond-kia",
+      "vin": "KNDEB3D10V7090432",
+      "stock": "7090432",
+      "listing_url": "https://www.gorichmondkia.ca/vehicles/2027/kia/-/richmond/bc/ad14203557/?sale_class=new",
+      "dealer_url": "https://www.gorichmondkia.ca/vehicles/2027/kia/-/richmond/bc/ad14203557/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T07:21:12",
+      "snapshot": "2026-12-10T07:30:00",
+      "go_url": "https://carwhisper.ca/go/go-richmond-kia-kndeb3d10v7090432",
+      "city": null,
+      "province": "BC",
+      "dealer_name": "Go Richmond Kia"
     }
   ]
 }

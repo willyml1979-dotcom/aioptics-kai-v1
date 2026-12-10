@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 31,
+  "count": 30,
   "vehicles": [
     {
       "pub_id": "denham-ford-bc-ltd-5nmjbcde5sh485342",
@@ -25,7 +25,7 @@
       "listing_url": "https://www.denhamfordbc.com/inventory/Used-2025-Hyundai-Tucson/1465963",
       "dealer_url": "https://www.denhamfordbc.com/inventory/Used-2025-Hyundai-Tucson/1465963?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-17T17:38:27",
-      "snapshot": "2026-11-17T17:38:32",
+      "snapshot": "2026-12-10T10:21:27",
       "go_url": "https://carwhisper.ca/go/denham-ford-bc-ltd-5nmjbcde5sh485342",
       "region": "Kootenays",
       "city": "Cranbrook",
@@ -842,33 +842,6 @@
       "city": "Maple Ridge",
       "province": "BC",
       "dealer_name": "Maple Ridge Hyundai"
-    },
-    {
-      "pub_id": "openroad-mazda-port-moody-km8j33a42ku900212",
-      "year": 2019,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "trim": "Preferred FWD",
-      "drivetrain": "FWD",
-      "propulsion": "gas",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "used",
-      "odometer_km": 71001,
-      "price_cad": 18491.0,
-      "price_note": null,
-      "dealer_id": "openroad-mazda-port-moody",
-      "vin": "KM8J33A42KU900212",
-      "stock": "10UTNA00212",
-      "listing_url": "https://openroadmazda.ca/used/2019-hyundai-tucson-preferred-fwd/KM8J33A42KU900212",
-      "dealer_url": "https://openroadmazda.ca/used/2019-hyundai-tucson-preferred-fwd/KM8J33A42KU900212?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-12-10T03:19:51",
-      "snapshot": "2026-12-10T03:25:31",
-      "go_url": "https://carwhisper.ca/go/openroad-mazda-port-moody-km8j33a42ku900212",
-      "region": "Lower Mainland",
-      "city": "Port Moody",
-      "province": "BC",
-      "dealer_name": "OpenRoad Mazda - Port Moody"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
   "condition": "used",
   "make": "mitsubishi",
   "files": [
@@ -22,12 +22,12 @@
       "make": "mitsubishi",
       "model": "Mirage",
       "shard": "Lower Mainland",
-      "count": 28,
+      "count": 31,
       "file": "inventory/used-mitsubishi-mirage-lower-mainland.json",
       "models": [
         {
           "model": "Mirage",
-          "count": 28
+          "count": 31
         }
       ]
     },
@@ -64,12 +64,12 @@
       "make": "mitsubishi",
       "model": "Mirage",
       "shard": "sin-region",
-      "count": 3,
+      "count": 2,
       "file": "inventory/used-mitsubishi-mirage-sin-region.json",
       "models": [
         {
           "model": "Mirage",
-          "count": 3
+          "count": 2
         }
       ]
     },
@@ -78,12 +78,12 @@
       "make": "mitsubishi",
       "model": "Outlander",
       "shard": "part1",
-      "count": 29,
+      "count": 27,
       "file": "inventory/used-mitsubishi-outlander-part1.json",
       "models": [
         {
           "model": "Outlander",
-          "count": 29
+          "count": 27
         }
       ]
     },
@@ -92,12 +92,12 @@
       "make": "mitsubishi",
       "model": "Outlander",
       "shard": "part2",
-      "count": 29,
+      "count": 27,
       "file": "inventory/used-mitsubishi-outlander-part2.json",
       "models": [
         {
           "model": "Outlander",
-          "count": 29
+          "count": 27
         }
       ]
     },
@@ -106,7 +106,7 @@
       "make": "mitsubishi",
       "model": "Outlander",
       "shard": "part3",
-      "count": 28,
+      "count": 27,
       "file": "inventory/used-mitsubishi-outlander-part3.json",
       "models": [
         {
@@ -115,7 +115,7 @@
         },
         {
           "model": "Outlander",
-          "count": 20
+          "count": 19
         }
       ]
     },
@@ -124,7 +124,7 @@
       "make": "mitsubishi",
       "model": "OUTLANDER PLUG-IN HYBRID",
       "shard": "part1",
-      "count": 30,
+      "count": 26,
       "file": "inventory/used-mitsubishi-outlander-plug-in-hybrid-part1.json",
       "models": [
         {
@@ -133,7 +133,7 @@
         },
         {
           "model": "Outlander Plug-In Hybrid",
-          "count": 29
+          "count": 25
         }
       ]
     },
@@ -142,7 +142,7 @@
       "make": "mitsubishi",
       "model": "OUTLANDER PLUG-IN HYBRID",
       "shard": "part2",
-      "count": 29,
+      "count": 25,
       "file": "inventory/used-mitsubishi-outlander-plug-in-hybrid-part2.json",
       "models": [
         {
@@ -151,7 +151,7 @@
         },
         {
           "model": "Outlander Plug-In Hybrid",
-          "count": 27
+          "count": 23
         }
       ]
     },
@@ -159,12 +159,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Lancer",
-      "count": 12,
+      "count": 8,
       "file": "inventory/used-mitsubishi-lancer.json",
       "models": [
         {
           "model": "Lancer",
-          "count": 12
+          "count": 8
         }
       ]
     },
@@ -201,12 +201,12 @@
       "make": "mitsubishi",
       "model": "RVR",
       "shard": "part3",
-      "count": 28,
+      "count": 26,
       "file": "inventory/used-mitsubishi-rvr-part3.json",
       "models": [
         {
           "model": "RVR",
-          "count": 28
+          "count": 26
         }
       ]
     },
@@ -227,12 +227,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Eclipse Cross",
-      "count": 27,
+      "count": 24,
       "file": "inventory/used-mitsubishi-eclipse-cross.json",
       "models": [
         {
           "model": "Eclipse Cross",
-          "count": 27
+          "count": 24
         }
       ]
     },
@@ -280,12 +280,12 @@
       "make": "mitsubishi",
       "model": "Outlander PHEV",
       "shard": "Lower Mainland",
-      "count": 21,
+      "count": 23,
       "file": "inventory/used-mitsubishi-outlander-phev-lower-mainland.json",
       "models": [
         {
           "model": "Outlander PHEV",
-          "count": 21
+          "count": 23
         }
       ]
     },
@@ -340,12 +340,12 @@
       "make": "mitsubishi",
       "model": "Outlander PHEV",
       "shard": "sin-region",
-      "count": 6,
+      "count": 5,
       "file": "inventory/used-mitsubishi-outlander-phev-sin-region.json",
       "models": [
         {
           "model": "Outlander PHEV",
-          "count": 6
+          "count": 5
         }
       ]
     },
@@ -371,6 +371,19 @@
       "models": [
         {
           "model": "Outlander PHEV for salein Coquitlam",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mitsubishi",
+      "model": "Outlander for salein Abbotsford",
+      "count": 1,
+      "file": "inventory/used-mitsubishi-outlander-for-salein-abbotsford.json",
+      "models": [
+        {
+          "model": "Outlander for salein Abbotsford",
           "count": 1
         }
       ]
@@ -430,32 +443,6 @@
     {
       "condition": "used",
       "make": "mitsubishi",
-      "model": "Outlander Plug-In HybridLE",
-      "count": 1,
-      "file": "inventory/used-mitsubishi-outlander-plug-in-hybridle.json",
-      "models": [
-        {
-          "model": "Outlander Plug-In HybridLE",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mitsubishi",
-      "model": "Outlander ES",
-      "count": 2,
-      "file": "inventory/used-mitsubishi-outlander-es.json",
-      "models": [
-        {
-          "model": "Outlander ES",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mitsubishi",
       "model": "Outlander PHEV LE",
       "count": 2,
       "file": "inventory/used-mitsubishi-outlander-phev-le.json",
@@ -475,19 +462,6 @@
       "models": [
         {
           "model": "Outlander PHEV GT",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mitsubishi",
-      "model": "Eclipse Cross SE",
-      "count": 1,
-      "file": "inventory/used-mitsubishi-eclipse-cross-se.json",
-      "models": [
-        {
-          "model": "Eclipse Cross SE",
           "count": 1
         }
       ]
@@ -748,6 +722,19 @@
       "models": [
         {
           "model": "OUTLANDERES",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mitsubishi",
+      "model": "Outlander ES",
+      "count": 1,
+      "file": "inventory/used-mitsubishi-outlander-es.json",
+      "models": [
+        {
+          "model": "Outlander ES",
           "count": 1
         }
       ]

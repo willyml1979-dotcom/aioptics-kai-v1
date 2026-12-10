@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 10,
+  "count": 11,
   "vehicles": [
     {
       "pub_id": "openroad-lexus-port-moody-wba4z3c59kef31140",
@@ -89,6 +89,33 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Brian Jessel BMW"
+    },
+    {
+      "pub_id": "auto-west-bmw-wba43at02pcl66297",
+      "year": 2023,
+      "make": "BMW",
+      "model": "4 Series",
+      "trim": "430i Xdrive",
+      "drivetrain": "FWD",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "odometer_km": 26941,
+      "price_cad": 52095.0,
+      "price_note": null,
+      "color": "White",
+      "dealer_id": "auto-west-bmw",
+      "vin": "WBA43AT02PCL66297",
+      "stock": "14706413",
+      "listing_url": "https://www.autowestbmw.com/used/2023-BMW-4_Series-id14706413.html",
+      "dealer_url": "https://www.autowestbmw.com/used/2023-BMW-4_Series-id14706413.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T09:11:26",
+      "snapshot": "2026-12-10T09:18:45",
+      "go_url": "https://carwhisper.ca/go/auto-west-bmw-wba43at02pcl66297",
+      "region": "Lower Mainland",
+      "city": "Richmond",
+      "province": "BC",
+      "dealer_name": "Auto West BMW"
     },
     {
       "pub_id": "brian-jessel-bmw-wba73ap01pcl41981",

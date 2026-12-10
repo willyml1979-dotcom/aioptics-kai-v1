@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 29,
+  "count": 30,
   "vehicles": [
     {
       "pub_id": "north-vancouver-nissan-infiniti-north-vancouver-5n1az3bs7sc108087",
@@ -821,6 +821,36 @@
       "city": "Surrey",
       "province": "BC",
       "dealer_name": "Applewood Nissan"
+    },
+    {
+      "pub_id": "bannister-nissan-chilliwack-5n1az3cs4vc107269",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Murano",
+      "trim": "Dark Armor AWD",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 0,
+      "price_cad": 59075.0,
+      "price_note": null,
+      "color": "Red",
+      "photo_url": "https://media.edealer.ca/w_994,h_708,q_90,c_l,op_mc,ow_100,v1/adjustment/V6RE7A52INBM7FKGWXUW6T6XWE%3Btrim/J7XP4QTKYJHI5D2RTP3EHZEACA.webp",
+      "dealer_id": "bannister-nissan-chilliwack",
+      "vin": "5N1AZ3CS4VC107269",
+      "stock": "N274-7269",
+      "listing_url": "https://www.bannisternissan.ca/inventory/2027-nissan-murano-dark-armor-qf4e9HcSSGesirOkRvrYTAvdp",
+      "dealer_url": "https://www.bannisternissan.ca/inventory/2027-nissan-murano-dark-armor-qf4e9HcSSGesirOkRvrYTAvdp?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-10-20T22:14:01",
+      "snapshot": "2026-10-20T22:16:35",
+      "go_url": "https://carwhisper.ca/go/bannister-nissan-chilliwack-5n1az3cs4vc107269",
+      "region": "Lower Mainland",
+      "city": "Chilliwack",
+      "province": "BC",
+      "dealer_name": "Bannister Nissan Chilliwack"
     }
   ]
 }

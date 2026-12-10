@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 26,
   "vehicles": [
@@ -167,36 +167,6 @@
       "city": "Abbotsford",
       "province": "BC",
       "dealer_name": "Murray Kia Abbotsford"
-    },
-    {
-      "pub_id": "applewood-kia-surrey-3kmda3db2ve002534",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV3",
-      "trim": "Light FWD",
-      "body_type": "suv",
-      "drivetrain": "FWD",
-      "propulsion": "electric",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "new",
-      "odometer_km": 45,
-      "price_cad": 40567.0,
-      "price_note": null,
-      "color": "Blue",
-      "photo_url": "https://media.edealer.ca/w_994,h_708,q_90,c_l,v1/inventory/EUQSZVIQORCSHLVZ5CON7OUICE.webp",
-      "dealer_id": "applewood-kia-surrey",
-      "vin": "3KMDA3DB2VE002534",
-      "stock": "KS7U2534",
-      "listing_url": "https://www.applewoodkiasurrey.ca/inventory/2027-kia-ev3-light-2UGiaMTJTIuEjhEahmNY5gvdp",
-      "dealer_url": "https://www.applewoodkiasurrey.ca/inventory/2027-kia-ev3-light-2UGiaMTJTIuEjhEahmNY5gvdp?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-09-26T19:13:48",
-      "snapshot": "2026-11-18T17:34:54",
-      "go_url": "https://carwhisper.ca/go/applewood-kia-surrey-3kmda3db2ve002534",
-      "region": "Lower Mainland",
-      "city": "Surrey",
-      "province": "BC",
-      "dealer_name": "Applewood Kia - Surrey"
     },
     {
       "pub_id": "go-kia-west-3kmdbddc3ve008175",
@@ -704,6 +674,31 @@
       "city": null,
       "province": "BC",
       "dealer_name": "Go Downtown Kia"
+    },
+    {
+      "pub_id": "go-richmond-kia-3kmdcddc5ve007283",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV3",
+      "propulsion": "electric",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 17,
+      "price_cad": 48430.0,
+      "price_note": null,
+      "photo_url": "https://www.gorichmondkia.ca/wp-content/themes/convertus-achilles/achilles/assets/images/srp-placeholder/PV.jpg",
+      "dealer_id": "go-richmond-kia",
+      "vin": "3KMDCDDC5VE007283",
+      "stock": "E007283",
+      "listing_url": "https://www.gorichmondkia.ca/vehicles/2027/kia/ev3/richmond/bc/ad14169956/?sale_class=new",
+      "dealer_url": "https://www.gorichmondkia.ca/vehicles/2027/kia/ev3/richmond/bc/ad14169956/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T07:21:56",
+      "snapshot": "2026-12-10T07:30:00",
+      "go_url": "https://carwhisper.ca/go/go-richmond-kia-3kmdcddc5ve007283",
+      "city": null,
+      "province": "BC",
+      "dealer_name": "Go Richmond Kia"
     }
   ]
 }

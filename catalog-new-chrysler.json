@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
   "condition": "new",
   "make": "chrysler",
   "files": [
@@ -7,13 +7,9 @@
       "condition": "new",
       "make": "chrysler",
       "model": "Grand Caravan",
-      "count": 13,
+      "count": 12,
       "file": "inventory/new-chrysler-grand-caravan.json",
       "models": [
-        {
-          "model": "GRAND CARAVAN",
-          "count": 1
-        },
         {
           "model": "Grand Caravan",
           "count": 12
@@ -24,37 +20,9 @@
       "condition": "new",
       "make": "chrysler",
       "model": "Pacifica",
-      "shard": "Kootenays",
-      "count": 4,
-      "file": "inventory/new-chrysler-pacifica-kootenays.json",
-      "models": [
-        {
-          "model": "Pacifica",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "chrysler",
-      "model": "Pacifica",
-      "shard": "Lower Mainland",
-      "count": 14,
-      "file": "inventory/new-chrysler-pacifica-lower-mainland.json",
-      "models": [
-        {
-          "model": "Pacifica",
-          "count": 14
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "chrysler",
-      "model": "Pacifica",
-      "shard": "Norte/Cariboo",
-      "count": 3,
-      "file": "inventory/new-chrysler-pacifica-norte-cariboo.json",
+      "shard": "part1",
+      "count": 25,
+      "file": "inventory/new-chrysler-pacifica-part1.json",
       "models": [
         {
           "model": "PACIFICA",
@@ -62,7 +30,7 @@
         },
         {
           "model": "Pacifica",
-          "count": 2
+          "count": 24
         }
       ]
     },
@@ -70,13 +38,13 @@
       "condition": "new",
       "make": "chrysler",
       "model": "Pacifica",
-      "shard": "Okanagan",
-      "count": 2,
-      "file": "inventory/new-chrysler-pacifica-okanagan.json",
+      "shard": "part2",
+      "count": 25,
+      "file": "inventory/new-chrysler-pacifica-part2.json",
       "models": [
         {
           "model": "Pacifica",
-          "count": 2
+          "count": 25
         }
       ]
     },
@@ -84,37 +52,9 @@
       "condition": "new",
       "make": "chrysler",
       "model": "Pacifica",
-      "shard": "Thompson-Okanagan",
-      "count": 7,
-      "file": "inventory/new-chrysler-pacifica-thompson-okanagan.json",
-      "models": [
-        {
-          "model": "Pacifica",
-          "count": 7
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "chrysler",
-      "model": "Pacifica",
-      "shard": "Vancouver Island",
-      "count": 2,
-      "file": "inventory/new-chrysler-pacifica-vancouver-island.json",
-      "models": [
-        {
-          "model": "Pacifica",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "chrysler",
-      "model": "Pacifica",
-      "shard": "sin-region",
-      "count": 31,
-      "file": "inventory/new-chrysler-pacifica-sin-region.json",
+      "shard": "part3",
+      "count": 24,
+      "file": "inventory/new-chrysler-pacifica-part3.json",
       "models": [
         {
           "model": "PACIFICA",
@@ -122,7 +62,7 @@
         },
         {
           "model": "Pacifica",
-          "count": 30
+          "count": 23
         }
       ]
     },

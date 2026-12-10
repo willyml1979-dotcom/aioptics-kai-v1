@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 31,
   "vehicles": [
@@ -63,31 +63,6 @@
       "city": "North Vancouver",
       "province": "BC",
       "dealer_name": "North Shore Kia"
-    },
-    {
-      "pub_id": "go-langley-mitsubishi-2t3r1rfv0nc261063",
-      "year": 2022,
-      "make": "Toyota",
-      "model": "RAV4",
-      "propulsion": "unknown",
-      "propulsion_source": null,
-      "condition": "used",
-      "odometer_km": 88115,
-      "price_cad": null,
-      "price_note": "precio no publicado en la fuente",
-      "color": "Black",
-      "dealer_id": "go-langley-mitsubishi",
-      "vin": "2T3R1RFV0NC261063",
-      "stock": "26PH355",
-      "listing_url": "https://www.langleymitsubishi.com/vehicles/2022/toyota/rav4/surrey/bc/ad13441438/?sale_class=used",
-      "dealer_url": "https://www.langleymitsubishi.com/vehicles/2022/toyota/rav4/surrey/bc/ad13441438/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-10-26T05:46:02",
-      "snapshot": "2026-11-18T16:05:07",
-      "go_url": "https://carwhisper.ca/go/go-langley-mitsubishi-2t3r1rfv0nc261063",
-      "region": "Lower Mainland",
-      "city": "Surrey",
-      "province": "BC",
-      "dealer_name": "Go Langley Mitsubishi"
     },
     {
       "pub_id": "jim-pattison-toyota-surrey-2t3r1rfv8sw534633",
@@ -818,6 +793,35 @@
       "city": "Kelowna",
       "province": "BC",
       "dealer_name": "Kelowna Toyota Ltd."
+    },
+    {
+      "pub_id": "penticton-hyundai-2t3r1rfv1mw140250",
+      "year": 2021,
+      "make": "Toyota",
+      "model": "RAV4",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 71659,
+      "price_cad": 34495.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/21f642f8-71ff-410b-aecb-272acf5ff08c_14ea664f-0580-4821-9bdb-beb321ad15a1.jpg",
+      "dealer_id": "penticton-hyundai",
+      "vin": "2T3R1RFV1MW140250",
+      "stock": "EP4208",
+      "listing_url": "https://www.pentictonhyundai.com/vehicles/2021/toyota/rav4/penticton/bc/71290177/?sale_class=used",
+      "dealer_url": "https://www.pentictonhyundai.com/vehicles/2021/toyota/rav4/penticton/bc/71290177/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-11-18T21:37:43",
+      "snapshot": "2026-11-18T21:40:42",
+      "go_url": "https://carwhisper.ca/go/penticton-hyundai-2t3r1rfv1mw140250",
+      "region": "Okanagan",
+      "city": "Penticton",
+      "province": "BC",
+      "dealer_name": "Penticton Hyundai"
     }
   ]
 }

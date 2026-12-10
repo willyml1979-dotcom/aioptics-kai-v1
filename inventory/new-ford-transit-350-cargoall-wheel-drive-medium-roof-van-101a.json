@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T12:09:58+00:00",
-  "snapshot": "2026-12-10T12:09:58+00:00",
+  "generated_at": "2026-12-10T18:10:00+00:00",
+  "snapshot": "2026-12-10T18:10:00+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 6,
   "vehicles": [
     {
       "pub_id": "dearborn-motors-ltd-1ftbw2cgxtka84493",
@@ -103,6 +103,52 @@
       "city": "Kamloops",
       "province": "BC",
       "dealer_name": "Kamloops Ford Lincoln Ltd."
+    },
+    {
+      "pub_id": "kokanee-ford-sales-ltd-1ftbw2cg3vka60975",
+      "year": 2027,
+      "make": "Ford",
+      "model": "TRANSIT-350 CARGOALL-WHEEL DRIVE MEDIUM ROOF VAN (101A)",
+      "body_type": "van",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "new",
+      "price_cad": 82060.0,
+      "price_note": null,
+      "dealer_id": "kokanee-ford-sales-ltd",
+      "vin": "1FTBW2CG3VKA60975",
+      "stock": "27T086",
+      "listing_url": "https://www.kokaneeford.com/new/vehicle/2027-ford-transit-350-cargo-base-id15547987.htm",
+      "dealer_url": "https://www.kokaneeford.com/new/vehicle/2027-ford-transit-350-cargo-base-id15547987.htm?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T10:18:50",
+      "snapshot": "2026-12-10T10:21:11",
+      "go_url": "https://carwhisper.ca/go/kokanee-ford-sales-ltd-1ftbw2cg3vka60975",
+      "city": "Creston",
+      "province": "BC",
+      "dealer_name": "Kokanee Ford Sales Ltd."
+    },
+    {
+      "pub_id": "kokanee-ford-sales-ltd-1ftbw2cg5vka54112",
+      "year": 2027,
+      "make": "Ford",
+      "model": "TRANSIT-350 CARGOALL-WHEEL DRIVE MEDIUM ROOF VAN (101A)",
+      "body_type": "van",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "new",
+      "price_cad": 85005.0,
+      "price_note": null,
+      "dealer_id": "kokanee-ford-sales-ltd",
+      "vin": "1FTBW2CG5VKA54112",
+      "stock": "27T085",
+      "listing_url": "https://www.kokaneeford.com/new/vehicle/2027-ford-transit-350-cargo-base-id15547986.htm",
+      "dealer_url": "https://www.kokaneeford.com/new/vehicle/2027-ford-transit-350-cargo-base-id15547986.htm?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T10:18:40",
+      "snapshot": "2026-12-10T10:21:11",
+      "go_url": "https://carwhisper.ca/go/kokanee-ford-sales-ltd-1ftbw2cg5vka54112",
+      "city": "Creston",
+      "province": "BC",
+      "dealer_name": "Kokanee Ford Sales Ltd."
     }
   ]
 }
