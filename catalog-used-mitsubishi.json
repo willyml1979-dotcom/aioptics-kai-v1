@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
   "condition": "used",
   "make": "mitsubishi",
   "files": [
@@ -22,12 +22,12 @@
       "make": "mitsubishi",
       "model": "Mirage",
       "shard": "Lower Mainland",
-      "count": 25,
+      "count": 28,
       "file": "inventory/used-mitsubishi-mirage-lower-mainland.json",
       "models": [
         {
           "model": "Mirage",
-          "count": 25
+          "count": 28
         }
       ]
     },
@@ -106,7 +106,7 @@
       "make": "mitsubishi",
       "model": "Outlander",
       "shard": "part3",
-      "count": 27,
+      "count": 28,
       "file": "inventory/used-mitsubishi-outlander-part3.json",
       "models": [
         {
@@ -115,38 +115,6 @@
         },
         {
           "model": "Outlander",
-          "count": 19
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mitsubishi",
-      "model": "OUTLANDER PLUG-IN HYBRID",
-      "shard": "part1",
-      "count": 20,
-      "file": "inventory/used-mitsubishi-outlander-plug-in-hybrid-part1.json",
-      "models": [
-        {
-          "model": "OUTLANDER PLUG-IN HYBRID",
-          "count": 1
-        },
-        {
-          "model": "Outlander Plug-In Hybrid",
-          "count": 19
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mitsubishi",
-      "model": "OUTLANDER PLUG-IN HYBRID",
-      "shard": "part2",
-      "count": 20,
-      "file": "inventory/used-mitsubishi-outlander-plug-in-hybrid-part2.json",
-      "models": [
-        {
-          "model": "Outlander Plug-In Hybrid",
           "count": 20
         }
       ]
@@ -155,9 +123,27 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "OUTLANDER PLUG-IN HYBRID",
-      "shard": "part3",
-      "count": 20,
-      "file": "inventory/used-mitsubishi-outlander-plug-in-hybrid-part3.json",
+      "shard": "part1",
+      "count": 30,
+      "file": "inventory/used-mitsubishi-outlander-plug-in-hybrid-part1.json",
+      "models": [
+        {
+          "model": "OUTLANDER PLUG-IN HYBRID",
+          "count": 1
+        },
+        {
+          "model": "Outlander Plug-In Hybrid",
+          "count": 29
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mitsubishi",
+      "model": "OUTLANDER PLUG-IN HYBRID",
+      "shard": "part2",
+      "count": 29,
+      "file": "inventory/used-mitsubishi-outlander-plug-in-hybrid-part2.json",
       "models": [
         {
           "model": "OUTLANDER PLUG-IN HYBRID",
@@ -165,7 +151,7 @@
         },
         {
           "model": "Outlander Plug-In Hybrid",
-          "count": 18
+          "count": 27
         }
       ]
     },
@@ -173,12 +159,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Lancer",
-      "count": 13,
+      "count": 12,
       "file": "inventory/used-mitsubishi-lancer.json",
       "models": [
         {
           "model": "Lancer",
-          "count": 13
+          "count": 12
         }
       ]
     },
@@ -241,12 +227,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Eclipse Cross",
-      "count": 31,
+      "count": 27,
       "file": "inventory/used-mitsubishi-eclipse-cross.json",
       "models": [
         {
           "model": "Eclipse Cross",
-          "count": 31
+          "count": 27
         }
       ]
     },
@@ -254,12 +240,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Eclipse Cross for salein British Columbia",
-      "count": 4,
+      "count": 3,
       "file": "inventory/used-mitsubishi-eclipse-cross-for-salein-british-columbia.json",
       "models": [
         {
           "model": "Eclipse Cross for salein British Columbia",
-          "count": 4
+          "count": 3
         }
       ]
     },
@@ -279,14 +265,27 @@
     {
       "condition": "used",
       "make": "mitsubishi",
+      "model": "Outlander PHEV for salein British Columbia",
+      "count": 6,
+      "file": "inventory/used-mitsubishi-outlander-phev-for-salein-british-columbia.json",
+      "models": [
+        {
+          "model": "Outlander PHEV for salein British Columbia",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mitsubishi",
       "model": "Outlander PHEV",
       "shard": "Lower Mainland",
-      "count": 20,
+      "count": 21,
       "file": "inventory/used-mitsubishi-outlander-phev-lower-mainland.json",
       "models": [
         {
           "model": "Outlander PHEV",
-          "count": 20
+          "count": 21
         }
       ]
     },
@@ -295,12 +294,12 @@
       "make": "mitsubishi",
       "model": "Outlander PHEV",
       "shard": "Okanagan",
-      "count": 5,
+      "count": 4,
       "file": "inventory/used-mitsubishi-outlander-phev-okanagan.json",
       "models": [
         {
           "model": "Outlander PHEV",
-          "count": 5
+          "count": 4
         }
       ]
     },
@@ -354,12 +353,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "RVR for salein British Columbia",
-      "count": 2,
+      "count": 3,
       "file": "inventory/used-mitsubishi-rvr-for-salein-british-columbia.json",
       "models": [
         {
           "model": "RVR for salein British Columbia",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -379,13 +378,13 @@
     {
       "condition": "used",
       "make": "mitsubishi",
-      "model": "Outlander PHEV for salein British Columbia",
-      "count": 4,
-      "file": "inventory/used-mitsubishi-outlander-phev-for-salein-british-columbia.json",
+      "model": "Outlander for salein British Columbia",
+      "count": 3,
+      "file": "inventory/used-mitsubishi-outlander-for-salein-british-columbia.json",
       "models": [
         {
-          "model": "Outlander PHEV for salein British Columbia",
-          "count": 4
+          "model": "Outlander for salein British Columbia",
+          "count": 3
         }
       ]
     },
@@ -398,19 +397,6 @@
       "models": [
         {
           "model": "Outlander for salein Chilliwack",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mitsubishi",
-      "model": "Outlander for salein British Columbia",
-      "count": 2,
-      "file": "inventory/used-mitsubishi-outlander-for-salein-british-columbia.json",
-      "models": [
-        {
-          "model": "Outlander for salein British Columbia",
           "count": 2
         }
       ]
@@ -458,12 +444,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Outlander ES",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-mitsubishi-outlander-es.json",
       "models": [
         {
           "model": "Outlander ES",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -575,12 +561,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Mirage for salein Kelowna",
-      "count": 3,
+      "count": 4,
       "file": "inventory/used-mitsubishi-mirage-for-salein-kelowna.json",
       "models": [
         {
           "model": "Mirage for salein Kelowna",
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -588,12 +574,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Outlander PHEV for salein Kelowna",
-      "count": 7,
+      "count": 9,
       "file": "inventory/used-mitsubishi-outlander-phev-for-salein-kelowna.json",
       "models": [
         {
           "model": "Outlander PHEV for salein Kelowna",
-          "count": 7
+          "count": 9
         }
       ]
     },
@@ -601,12 +587,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "RVR for salein Kelowna",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-mitsubishi-rvr-for-salein-kelowna.json",
       "models": [
         {
           "model": "RVR for salein Kelowna",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -614,12 +600,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Outlander for salein Kelowna",
-      "count": 3,
+      "count": 4,
       "file": "inventory/used-mitsubishi-outlander-for-salein-kelowna.json",
       "models": [
         {
           "model": "Outlander for salein Kelowna",
-          "count": 3
+          "count": 4
         }
       ]
     },

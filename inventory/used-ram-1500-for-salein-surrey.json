@@ -1,32 +1,9 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 3,
+  "count": 1,
   "vehicles": [
-    {
-      "pub_id": "langley-hyundai-1c6srfft6nn117196",
-      "year": 2022,
-      "make": "Ram",
-      "model": "1500 for salein Surrey",
-      "propulsion": "unknown",
-      "propulsion_source": null,
-      "condition": "used",
-      "price_cad": 36998.0,
-      "price_note": null,
-      "dealer_id": "langley-hyundai",
-      "vin": "1C6SRFFT6NN117196",
-      "stock": "5623UVI",
-      "listing_url": "https://www.langleyhyundai.com/used/2022-RAM-1500.html",
-      "dealer_url": "https://www.langleyhyundai.com/used/2022-RAM-1500.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-17T21:07:28",
-      "snapshot": "2026-11-18T15:12:43",
-      "go_url": "https://carwhisper.ca/go/langley-hyundai-1c6srfft6nn117196",
-      "region": "Lower Mainland",
-      "city": "Surrey",
-      "province": "BC",
-      "dealer_name": "Langley Hyundai"
-    },
     {
       "pub_id": "titanium-ford-1c6srfhm3mn693283",
       "year": 2021,
@@ -50,29 +27,6 @@
       "city": "Surrey",
       "province": "BC",
       "dealer_name": "Titanium Ford"
-    },
-    {
-      "pub_id": "gold-key-langley-volkswagen-1c6rr7lt4ms511109",
-      "year": 2021,
-      "make": "Ram",
-      "model": "1500 for salein Surrey",
-      "propulsion": "unknown",
-      "propulsion_source": null,
-      "condition": "used",
-      "price_cad": null,
-      "price_note": "precio no publicado en la fuente",
-      "dealer_id": "gold-key-langley-volkswagen",
-      "vin": "1C6RR7LT4MS511109",
-      "stock": "NUMBER",
-      "listing_url": "https://www.goldkeyvw.ca/used/2021-RAM-1500.html",
-      "dealer_url": "https://www.goldkeyvw.ca/used/2021-RAM-1500.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-18T07:24:31",
-      "snapshot": "2026-11-18T15:51:53",
-      "go_url": "https://carwhisper.ca/go/gold-key-langley-volkswagen-1c6rr7lt4ms511109",
-      "region": "Lower Mainland",
-      "city": "Langley",
-      "province": "BC",
-      "dealer_name": "Gold Key Langley Volkswagen"
     }
   ]
 }

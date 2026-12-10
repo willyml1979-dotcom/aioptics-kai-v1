@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 9,
+  "count": 10,
   "vehicles": [
     {
       "pub_id": "sherwood-park-chevrolet-1gtdt13e088175304",
@@ -85,6 +85,32 @@
       "city": null,
       "province": "US",
       "dealer_name": "Tacoma Dodge Chrysler Jeep Ram"
+    },
+    {
+      "pub_id": "country-hills-nissan-1gtg6cen3m1160442",
+      "year": 2021,
+      "make": "GMC",
+      "model": "Canyon",
+      "drivetrain": "4WD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 111845,
+      "price_cad": 33498.0,
+      "price_note": null,
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/894b3e82-00d9-42ea-ae5a-c3ee32d5cac1_6bb495a3-d851-43a0-a6b5-0ee9e294f691.jpg",
+      "dealer_id": "country-hills-nissan",
+      "vin": "1GTG6CEN3M1160442",
+      "stock": "OGP0442",
+      "listing_url": "https://www.chnissan.com/vehicles/2021/gmc/canyon/okotoks/ab/ad14173007/?sale_class=used",
+      "dealer_url": "https://www.chnissan.com/vehicles/2021/gmc/canyon/okotoks/ab/ad14173007/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T00:09:04",
+      "snapshot": "2026-12-10T00:42:06",
+      "go_url": "https://carwhisper.ca/go/country-hills-nissan-1gtg6cen3m1160442",
+      "city": null,
+      "province": "AB",
+      "dealer_name": "Country Hills Nissan"
     },
     {
       "pub_id": "applewood-chevrolet-buick-gmc-1gtp6bek5r1318576",

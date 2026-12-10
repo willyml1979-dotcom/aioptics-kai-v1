@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 13,
+  "count": 14,
   "vehicles": [
     {
       "pub_id": "discovery-honda-2gkflxe36f6341193",
@@ -342,12 +342,40 @@
       "listing_url": "https://www.smfl.ca/en/used-inventory/gmc/terrain/2026-gmc-terrain-id39191689",
       "dealer_url": "https://www.smfl.ca/en/used-inventory/gmc/terrain/2026-gmc-terrain-id39191689?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-18T14:41:59",
-      "snapshot": "2026-11-18T14:42:25",
+      "snapshot": "2026-12-10T01:48:27",
       "go_url": "https://carwhisper.ca/go/sunshine-mountain-ford-lincoln-ltd-3gkalyeg3tl174396",
       "region": "Vancouver Island",
       "city": "Nanaimo",
       "province": "BC",
       "dealer_name": "Sunshine Mountain Ford Lincoln Ltd."
+    },
+    {
+      "pub_id": "island-chevrolet-buick-gmc-3gkalyeg3tl174396",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Terrain",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 9394,
+      "price_cad": 49900.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://www.islandgm.com/wp-content/themes/convertus-achilles/achilles/assets/images/srp-placeholder/PV.jpg",
+      "dealer_id": "island-chevrolet-buick-gmc",
+      "vin": "3GKALYEG3TL174396",
+      "stock": "NP17439",
+      "listing_url": "https://www.islandgm.com/vehicles/2026/gmc/terrain/duncan/bc/ad14197532/?sale_class=used",
+      "dealer_url": "https://www.islandgm.com/vehicles/2026/gmc/terrain/duncan/bc/ad14197532/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T23:20:18",
+      "snapshot": "2026-12-09T23:22:36",
+      "go_url": "https://carwhisper.ca/go/island-chevrolet-buick-gmc-3gkalyeg3tl174396",
+      "region": "Vancouver Island",
+      "city": "Duncan",
+      "province": "BC",
+      "dealer_name": "Island Chevrolet Buick GMC"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
   "condition": "used",
   "make": "dodge",
   "files": [
@@ -26,12 +26,12 @@
       "make": "dodge",
       "model": "GRAND CARAVAN",
       "shard": "Lower Mainland",
-      "count": 25,
+      "count": 23,
       "file": "inventory/used-dodge-grand-caravan-lower-mainland.json",
       "models": [
         {
           "model": "Grand Caravan",
-          "count": 25
+          "count": 23
         }
       ]
     },
@@ -139,12 +139,12 @@
       "make": "dodge",
       "model": "Durango",
       "shard": "Lower Mainland",
-      "count": 14,
+      "count": 15,
       "file": "inventory/used-dodge-durango-lower-mainland.json",
       "models": [
         {
           "model": "Durango",
-          "count": 14
+          "count": 15
         }
       ]
     },
@@ -213,7 +213,7 @@
       "make": "dodge",
       "model": "Durango",
       "shard": "sin-region",
-      "count": 25,
+      "count": 23,
       "file": "inventory/used-dodge-durango-sin-region.json",
       "models": [
         {
@@ -222,7 +222,7 @@
         },
         {
           "model": "Durango",
-          "count": 24
+          "count": 22
         }
       ]
     },
@@ -276,14 +276,27 @@
     {
       "condition": "used",
       "make": "dodge",
+      "model": "Grand Caravan Passenger",
+      "count": 14,
+      "file": "inventory/used-dodge-grand-caravan-passenger.json",
+      "models": [
+        {
+          "model": "Grand Caravan Passenger",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "dodge",
       "model": "Charger",
       "shard": "part1",
-      "count": 27,
+      "count": 28,
       "file": "inventory/used-dodge-charger-part1.json",
       "models": [
         {
           "model": "Charger",
-          "count": 27
+          "count": 28
         }
       ]
     },
@@ -292,25 +305,12 @@
       "make": "dodge",
       "model": "Charger",
       "shard": "part2",
-      "count": 27,
+      "count": 28,
       "file": "inventory/used-dodge-charger-part2.json",
       "models": [
         {
           "model": "Charger",
-          "count": 27
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "Grand Caravan Passenger",
-      "count": 12,
-      "file": "inventory/used-dodge-grand-caravan-passenger.json",
-      "models": [
-        {
-          "model": "Grand Caravan Passenger",
-          "count": 12
+          "count": 28
         }
       ]
     },
@@ -389,7 +389,7 @@
       "make": "dodge",
       "model": "Challenger",
       "shard": "sin-region",
-      "count": 6,
+      "count": 5,
       "file": "inventory/used-dodge-challenger-sin-region.json",
       "models": [
         {
@@ -398,7 +398,7 @@
         },
         {
           "model": "Challenger",
-          "count": 5
+          "count": 4
         }
       ]
     },
@@ -406,12 +406,12 @@
       "condition": "used",
       "make": "dodge",
       "model": "Hornet PHEV",
-      "count": 3,
+      "count": 4,
       "file": "inventory/used-dodge-hornet-phev.json",
       "models": [
         {
           "model": "Hornet PHEV",
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -438,6 +438,19 @@
         {
           "model": "Ram 3500",
           "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "dodge",
+      "model": "Durango for salein Surrey",
+      "count": 1,
+      "file": "inventory/used-dodge-durango-for-salein-surrey.json",
+      "models": [
+        {
+          "model": "Durango for salein Surrey",
+          "count": 1
         }
       ]
     },
@@ -515,19 +528,6 @@
       "models": [
         {
           "model": "JourneyCanada Value Pkg",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "Journey for salein Surrey",
-      "count": 1,
-      "file": "inventory/used-dodge-journey-for-salein-surrey.json",
-      "models": [
-        {
-          "model": "Journey for salein Surrey",
           "count": 1
         }
       ]
@@ -652,13 +652,26 @@
     {
       "condition": "used",
       "make": "dodge",
-      "model": "Charger for salein Kelowna",
+      "model": "Durango for salein Kelowna",
       "count": 2,
+      "file": "inventory/used-dodge-durango-for-salein-kelowna.json",
+      "models": [
+        {
+          "model": "Durango for salein Kelowna",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "dodge",
+      "model": "Charger for salein Kelowna",
+      "count": 3,
       "file": "inventory/used-dodge-charger-for-salein-kelowna.json",
       "models": [
         {
           "model": "Charger for salein Kelowna",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -672,19 +685,6 @@
         {
           "model": "Challenger for salein Kelowna",
           "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "Durango for salein Kelowna",
-      "count": 1,
-      "file": "inventory/used-dodge-durango-for-salein-kelowna.json",
-      "models": [
-        {
-          "model": "Durango for salein Kelowna",
-          "count": 1
         }
       ]
     },
@@ -873,12 +873,12 @@
     {
       "condition": "used",
       "make": "dodge",
-      "model": "Grand Caravan Passenger Van SXT",
+      "model": "Dakota SLT",
       "count": 1,
-      "file": "inventory/used-dodge-grand-caravan-passenger-van-sxt.json",
+      "file": "inventory/used-dodge-dakota-slt.json",
       "models": [
         {
-          "model": "Grand Caravan Passenger Van SXT",
+          "model": "Dakota SLT",
           "count": 1
         }
       ]

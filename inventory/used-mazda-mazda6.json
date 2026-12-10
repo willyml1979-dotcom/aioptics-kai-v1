@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 2,
+  "count": 3,
   "vehicles": [
     {
       "pub_id": "applewood-mazda-surrey-jm1gl1vm9k1505572",
@@ -33,6 +33,34 @@
       "city": "Surrey",
       "province": "BC",
       "dealer_name": "Applewood Mazda Surrey"
+    },
+    {
+      "pub_id": "openroad-honda-burnaby-jm1gl1xy3l1522045",
+      "year": 2020,
+      "make": "Mazda",
+      "model": "Mazda6",
+      "trim": "Signature Auto",
+      "drivetrain": "FWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 40687,
+      "price_cad": 28813.0,
+      "price_note": null,
+      "color": "Jet Black Mica",
+      "dealer_id": "openroad-honda-burnaby",
+      "vin": "JM1GL1XY3L1522045",
+      "stock": "4UIAA22045",
+      "listing_url": "https://openroadhonda.ca/used/2020-mazda-mazda6-signature-auto/JM1GL1XY3L1522045",
+      "dealer_url": "https://openroadhonda.ca/used/2020-mazda-mazda6-signature-auto/JM1GL1XY3L1522045?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T02:01:34",
+      "snapshot": "2026-12-10T02:13:20",
+      "go_url": "https://carwhisper.ca/go/openroad-honda-burnaby-jm1gl1xy3l1522045",
+      "region": "Lower Mainland",
+      "city": "Burnaby",
+      "province": "BC",
+      "dealer_name": "OpenRoad Honda Burnaby"
     },
     {
       "pub_id": "sherwood-park-chevrolet-jm1gl1wy1j1314499",

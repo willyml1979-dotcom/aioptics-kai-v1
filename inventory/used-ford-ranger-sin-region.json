@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 5,
+  "count": 6,
   "vehicles": [
     {
       "pub_id": "tacoma-dodge-chrysler-jeep-ram-1ftyr44u38pa15088",
@@ -84,6 +84,33 @@
       "city": null,
       "province": "AB",
       "dealer_name": "Go Mazda"
+    },
+    {
+      "pub_id": "red-deer-nissan-1fter4lrxsle30231",
+      "year": 2025,
+      "make": "Ford",
+      "model": "Ranger",
+      "drivetrain": "4WD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 13121,
+      "price_cad": 71490.0,
+      "price_note": null,
+      "color": "Brown",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/f57822b9-c6d5-4859-b111-230c9d2cf0f6_9a1e6631-1a78-4ef1-a218-2dad14930332.jpg",
+      "dealer_id": "red-deer-nissan",
+      "vin": "1FTER4LRXSLE30231",
+      "stock": "RDN4604",
+      "listing_url": "https://www.reddeernissan.com/vehicles/2025/ford/ranger/red-deer/ab/ad14191256/?sale_class=used",
+      "dealer_url": "https://www.reddeernissan.com/vehicles/2025/ford/ranger/red-deer/ab/ad14191256/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T04:28:00",
+      "snapshot": "2026-12-10T04:31:15",
+      "go_url": "https://carwhisper.ca/go/red-deer-nissan-1fter4lrxsle30231",
+      "city": null,
+      "province": "AB",
+      "dealer_name": "Red Deer Nissan"
     },
     {
       "pub_id": "pacific-honda-1fter4lr7sle00359",

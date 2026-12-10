@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
   "condition": "used",
   "make": "chrysler",
   "files": [
@@ -115,11 +115,11 @@
       "models": [
         {
           "model": "PACIFICA",
-          "count": 1
+          "count": 2
         },
         {
           "model": "Pacifica",
-          "count": 26
+          "count": 25
         }
       ]
     },
@@ -128,16 +128,12 @@
       "make": "chrysler",
       "model": "Pacifica",
       "shard": "part3",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-chrysler-pacifica-part3.json",
       "models": [
         {
-          "model": "PACIFICA",
-          "count": 1
-        },
-        {
           "model": "Pacifica",
-          "count": 24
+          "count": 26
         }
       ]
     },
@@ -171,12 +167,12 @@
       "condition": "used",
       "make": "chrysler",
       "model": "Pacifica Hybrid",
-      "count": 5,
+      "count": 6,
       "file": "inventory/used-chrysler-pacifica-hybrid.json",
       "models": [
         {
           "model": "Pacifica Hybrid",
-          "count": 5
+          "count": 6
         }
       ]
     },
@@ -189,6 +185,19 @@
       "models": [
         {
           "model": "Pacifica for salein Abbotsford",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chrysler",
+      "model": "Grand Caravan for salein British Columbia",
+      "count": 1,
+      "file": "inventory/used-chrysler-grand-caravan-for-salein-british-columbia.json",
+      "models": [
+        {
+          "model": "Grand Caravan for salein British Columbia",
           "count": 1
         }
       ]
@@ -287,6 +296,19 @@
     {
       "condition": "used",
       "make": "chrysler",
+      "model": "Grand Caravan for salein Kelowna",
+      "count": 1,
+      "file": "inventory/used-chrysler-grand-caravan-for-salein-kelowna.json",
+      "models": [
+        {
+          "model": "Grand Caravan for salein Kelowna",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chrysler",
       "model": "Sebring for salein Duncan",
       "count": 1,
       "file": "inventory/used-chrysler-sebring-for-salein-duncan.json",
@@ -332,19 +354,6 @@
       "models": [
         {
           "model": "Pacifica for salein Spruce Grove",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "chrysler",
-      "model": "Pacifica Limited",
-      "count": 1,
-      "file": "inventory/used-chrysler-pacifica-limited.json",
-      "models": [
-        {
-          "model": "Pacifica Limited",
           "count": 1
         }
       ]

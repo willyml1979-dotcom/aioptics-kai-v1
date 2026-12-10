@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
   "condition": "used",
   "make": "volvo",
   "files": [
@@ -19,13 +19,14 @@
     {
       "condition": "used",
       "make": "volvo",
-      "model": "XC90 for salein Coquitlam",
-      "count": 1,
-      "file": "inventory/used-volvo-xc90-for-salein-coquitlam.json",
+      "model": "XC60",
+      "shard": "part1",
+      "count": 25,
+      "file": "inventory/used-volvo-xc60-part1.json",
       "models": [
         {
-          "model": "XC90 for salein Coquitlam",
-          "count": 1
+          "model": "XC60",
+          "count": 25
         }
       ]
     },
@@ -33,69 +34,13 @@
       "condition": "used",
       "make": "volvo",
       "model": "XC60",
-      "shard": "Lower Mainland",
-      "count": 31,
-      "file": "inventory/used-volvo-xc60-lower-mainland.json",
+      "shard": "part2",
+      "count": 25,
+      "file": "inventory/used-volvo-xc60-part2.json",
       "models": [
         {
           "model": "XC60",
-          "count": 31
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "volvo",
-      "model": "XC60",
-      "shard": "Okanagan",
-      "count": 3,
-      "file": "inventory/used-volvo-xc60-okanagan.json",
-      "models": [
-        {
-          "model": "XC60",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "volvo",
-      "model": "XC60",
-      "shard": "Thompson-Okanagan",
-      "count": 1,
-      "file": "inventory/used-volvo-xc60-thompson-okanagan.json",
-      "models": [
-        {
-          "model": "XC60",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "volvo",
-      "model": "XC60",
-      "shard": "Vancouver Island",
-      "count": 2,
-      "file": "inventory/used-volvo-xc60-vancouver-island.json",
-      "models": [
-        {
-          "model": "XC60",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "volvo",
-      "model": "XC60",
-      "shard": "sin-region",
-      "count": 5,
-      "file": "inventory/used-volvo-xc60-sin-region.json",
-      "models": [
-        {
-          "model": "XC60",
-          "count": 5
+          "count": 25
         }
       ]
     },
@@ -104,12 +49,12 @@
       "make": "volvo",
       "model": "XC90",
       "shard": "Lower Mainland",
-      "count": 20,
+      "count": 25,
       "file": "inventory/used-volvo-xc90-lower-mainland.json",
       "models": [
         {
           "model": "XC90",
-          "count": 20
+          "count": 25
         }
       ]
     },
@@ -132,12 +77,12 @@
       "make": "volvo",
       "model": "XC90",
       "shard": "Okanagan",
-      "count": 5,
+      "count": 6,
       "file": "inventory/used-volvo-xc90-okanagan.json",
       "models": [
         {
           "model": "XC90",
-          "count": 5
+          "count": 6
         }
       ]
     },
@@ -212,12 +157,12 @@
       "condition": "used",
       "make": "volvo",
       "model": "XC40",
-      "count": 19,
+      "count": 18,
       "file": "inventory/used-volvo-xc40.json",
       "models": [
         {
           "model": "XC40",
-          "count": 19
+          "count": 18
         }
       ]
     },
@@ -238,12 +183,12 @@
       "condition": "used",
       "make": "volvo",
       "model": "XC90 T6",
-      "count": 11,
+      "count": 10,
       "file": "inventory/used-volvo-xc90-t6.json",
       "models": [
         {
           "model": "XC90 T6",
-          "count": 11
+          "count": 10
         }
       ]
     },
@@ -280,19 +225,6 @@
     {
       "condition": "used",
       "make": "volvo",
-      "model": "EX30",
-      "count": 1,
-      "file": "inventory/used-volvo-ex30.json",
-      "models": [
-        {
-          "model": "EX30",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "volvo",
       "model": "V60 for salein Chilliwack",
       "count": 1,
       "file": "inventory/used-volvo-v60-for-salein-chilliwack.json",
@@ -307,12 +239,12 @@
       "condition": "used",
       "make": "volvo",
       "model": "V60 Cross Country",
-      "count": 15,
+      "count": 16,
       "file": "inventory/used-volvo-v60-cross-country.json",
       "models": [
         {
           "model": "V60 Cross Country",
-          "count": 15
+          "count": 16
         }
       ]
     },
@@ -358,6 +290,23 @@
     {
       "condition": "used",
       "make": "volvo",
+      "model": "XC60 Plug-In Hybrid",
+      "count": 6,
+      "file": "inventory/used-volvo-xc60-plug-in-hybrid.json",
+      "models": [
+        {
+          "model": "XC60 Plug-In Hybrid",
+          "count": 4
+        },
+        {
+          "model": "XC60 Plug-in Hybrid",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "volvo",
       "model": "EX40",
       "count": 15,
       "file": "inventory/used-volvo-ex40.json",
@@ -371,17 +320,13 @@
     {
       "condition": "used",
       "make": "volvo",
-      "model": "XC60 Plug-in Hybrid",
+      "model": "XC60 Recharge",
       "count": 4,
-      "file": "inventory/used-volvo-xc60-plug-in-hybrid.json",
+      "file": "inventory/used-volvo-xc60-recharge.json",
       "models": [
         {
-          "model": "XC60 Plug-In Hybrid",
-          "count": 2
-        },
-        {
-          "model": "XC60 Plug-in Hybrid",
-          "count": 2
+          "model": "XC60 Recharge",
+          "count": 4
         }
       ]
     },
@@ -389,7 +334,7 @@
       "condition": "used",
       "make": "volvo",
       "model": "XC90 Plug-In Hybrid",
-      "count": 13,
+      "count": 17,
       "file": "inventory/used-volvo-xc90-plug-in-hybrid.json",
       "models": [
         {
@@ -398,7 +343,7 @@
         },
         {
           "model": "XC90 Plug-In Hybrid",
-          "count": 6
+          "count": 10
         },
         {
           "model": "XC90 Plug-in Hybrid",
@@ -410,12 +355,12 @@
       "condition": "used",
       "make": "volvo",
       "model": "XC90 T6 AWD Momentum (6-Seat)",
-      "count": 11,
+      "count": 10,
       "file": "inventory/used-volvo-xc90-t6-awd-momentum-6-seat.json",
       "models": [
         {
           "model": "XC90 T6 AWD Momentum (6-Seat)",
-          "count": 11
+          "count": 10
         }
       ]
     },
@@ -435,12 +380,12 @@
     {
       "condition": "used",
       "make": "volvo",
-      "model": "S60",
+      "model": "C30",
       "count": 1,
-      "file": "inventory/used-volvo-s60.json",
+      "file": "inventory/used-volvo-c30.json",
       "models": [
         {
-          "model": "S60",
+          "model": "C30",
           "count": 1
         }
       ]
@@ -448,13 +393,13 @@
     {
       "condition": "used",
       "make": "volvo",
-      "model": "XC60 Recharge",
-      "count": 4,
-      "file": "inventory/used-volvo-xc60-recharge.json",
+      "model": "S60",
+      "count": 1,
+      "file": "inventory/used-volvo-s60.json",
       "models": [
         {
-          "model": "XC60 Recharge",
-          "count": 4
+          "model": "S60",
+          "count": 1
         }
       ]
     },
@@ -480,6 +425,19 @@
       "models": [
         {
           "model": "S60 for salein Edmonton",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "volvo",
+      "model": "XC40 R-Design",
+      "count": 1,
+      "file": "inventory/used-volvo-xc40-r-design.json",
+      "models": [
+        {
+          "model": "XC40 R-Design",
           "count": 1
         }
       ]

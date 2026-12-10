@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "applewood-mazda-surrey-jf1znbe1xn9755204",
@@ -92,6 +92,34 @@
       "city": "Langley",
       "province": "BC",
       "dealer_name": "Applewood Infiniti Langley"
+    },
+    {
+      "pub_id": "openroad-toyota-abbotsford-jf1znbe13s8757359",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "GR86",
+      "trim": "GR86 PREMIUM",
+      "drivetrain": "RWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 2627,
+      "price_cad": 36990.0,
+      "price_note": null,
+      "color": "TRUENO Blue",
+      "dealer_id": "openroad-toyota-abbotsford",
+      "vin": "JF1ZNBE13S8757359",
+      "stock": "23UBNA57359",
+      "listing_url": "https://openroadtoyotaabbotsford.com/used/2025-toyota-gr86-gr86-premium/JF1ZNBE13S8757359",
+      "dealer_url": "https://openroadtoyotaabbotsford.com/used/2025-toyota-gr86-gr86-premium/JF1ZNBE13S8757359?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T02:30:22",
+      "snapshot": "2026-12-10T02:32:44",
+      "go_url": "https://carwhisper.ca/go/openroad-toyota-abbotsford-jf1znbe13s8757359",
+      "region": "Lower Mainland",
+      "city": "Abbotsford",
+      "province": "BC",
+      "dealer_name": "OpenRoad Toyota Abbotsford"
     },
     {
       "pub_id": "langley-toyota-jf1znbe17s8750320",

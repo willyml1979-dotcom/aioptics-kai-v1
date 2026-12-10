@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 1,
+  "count": 2,
   "vehicles": [
     {
       "pub_id": "marine-chrysler-dodge-jeep-ltd-nm0ls7w20k1416889",
@@ -30,6 +30,35 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Marine Chrysler Dodge Jeep Ltd."
+    },
+    {
+      "pub_id": "island-ford-nm0ls7f77e1146592",
+      "year": 2014,
+      "make": "Ford",
+      "model": "Transit Connect Cargo",
+      "body_type": "van",
+      "drivetrain": "FWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 147195,
+      "price_cad": 13999.0,
+      "price_note": null,
+      "color": "Silver",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/c1d85006-6c45-43ee-b3fa-94669b83013b_9a903cdd-ce38-4550-b5cb-bacc34c88ffa.jpg?promo=6d534d3b-7ba8-471d-96be-367320fe2f97_4&overlay-type=tadv",
+      "dealer_id": "island-ford",
+      "vin": "NM0LS7F77E1146592",
+      "stock": "26738AV",
+      "listing_url": "https://www.islandford.ca/vehicles/2014/ford/transit-connect-cargo-van/duncan/bc/ad14126257/?sale_class=used",
+      "dealer_url": "https://www.islandford.ca/vehicles/2014/ford/transit-connect-cargo-van/duncan/bc/ad14126257/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T00:14:43",
+      "snapshot": "2026-12-10T00:23:30",
+      "go_url": "https://carwhisper.ca/go/island-ford-nm0ls7f77e1146592",
+      "region": "Vancouver Island",
+      "city": "Duncan",
+      "province": "BC",
+      "dealer_name": "Island Ford"
     }
   ]
 }

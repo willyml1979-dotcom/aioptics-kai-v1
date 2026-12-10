@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 7,
+  "count": 8,
   "vehicles": [
     {
       "pub_id": "courtenay-mazda-7mubaabgxrv095592",
@@ -82,6 +82,35 @@
       "city": "Parksville",
       "province": "BC",
       "dealer_name": "Harris Oceanside Chevrolet Buick GMC Ltd."
+    },
+    {
+      "pub_id": "island-chevrolet-buick-gmc-7mucaaag3sv140805",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "body_type": "suv",
+      "drivetrain": "FWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 49224,
+      "price_cad": 32888.0,
+      "price_note": null,
+      "color": "Black",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/d5fc73d8-a93c-47d8-b368-1aedcb335840_136f2fe1-9252-4166-9272-9a3fc189616c.jpg",
+      "dealer_id": "island-chevrolet-buick-gmc",
+      "vin": "7MUCAAAG3SV140805",
+      "stock": "NP14080",
+      "listing_url": "https://www.islandgm.com/vehicles/2025/toyota/corolla-cross/duncan/bc/ad14112536/?sale_class=used",
+      "dealer_url": "https://www.islandgm.com/vehicles/2025/toyota/corolla-cross/duncan/bc/ad14112536/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T23:20:08",
+      "snapshot": "2026-12-09T23:22:36",
+      "go_url": "https://carwhisper.ca/go/island-chevrolet-buick-gmc-7mucaaag3sv140805",
+      "region": "Vancouver Island",
+      "city": "Duncan",
+      "province": "BC",
+      "dealer_name": "Island Chevrolet Buick GMC"
     },
     {
       "pub_id": "duncan-hyundai-7mucaabg7sv140949",

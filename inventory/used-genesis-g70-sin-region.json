@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 5,
+  "count": 6,
   "vehicles": [
     {
       "pub_id": "sherwood-park-hyundai-kmtg64la2mu079857",
@@ -84,6 +84,32 @@
       "city": null,
       "province": "AB",
       "dealer_name": "Sherwood Park Hyundai"
+    },
+    {
+      "pub_id": "country-hills-nissan-kmtg54sexsu159279",
+      "year": 2025,
+      "make": "Genesis",
+      "model": "G70",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 0,
+      "price_cad": 39999.0,
+      "price_note": null,
+      "color": "Silver",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/a979324b-e95f-4455-b1bb-6ba0f81681da_3e9ba0d9-6cc5-4eaa-8c43-9073147dbf36.jpg",
+      "dealer_id": "country-hills-nissan",
+      "vin": "KMTG54SEXSU159279",
+      "stock": "CHP1592",
+      "listing_url": "https://www.chnissan.com/vehicles/2025/genesis/g70/calgary/ab/71351042/?sale_class=used",
+      "dealer_url": "https://www.chnissan.com/vehicles/2025/genesis/g70/calgary/ab/71351042/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T00:25:15",
+      "snapshot": "2026-12-10T00:42:06",
+      "go_url": "https://carwhisper.ca/go/country-hills-nissan-kmtg54sexsu159279",
+      "city": null,
+      "province": "AB",
+      "dealer_name": "Country Hills Nissan"
     },
     {
       "pub_id": "pacific-honda-kmtg34sc7tu168124",

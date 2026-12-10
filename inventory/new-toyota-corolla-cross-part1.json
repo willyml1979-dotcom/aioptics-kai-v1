@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 24,
   "vehicles": [
@@ -250,33 +250,6 @@
       "city": "Burnaby",
       "province": "BC",
       "dealer_name": "Destination Toyota Burnaby"
-    },
-    {
-      "pub_id": "jim-pattison-toyota-northshore-7muaaabg3tv206096",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla Cross",
-      "propulsion": "gas",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "new",
-      "odometer_km": 90,
-      "price_cad": 32898.0,
-      "price_note": null,
-      "color": "Jet Black Mica",
-      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/282b2ae1-5c13-4a70-8193-0e8c34772677_37fe52a2-b850-40ad-ae89-85d51ac4178a.jpg",
-      "dealer_id": "jim-pattison-toyota-northshore",
-      "vin": "7MUAAABG3TV206096",
-      "stock": "26CCR60",
-      "listing_url": "https://www.jptoyota-northshore.com/vehicles/2026/toyota/corolla-cross/north-vancouver/bc/71440056/?sale_class=new",
-      "dealer_url": "https://www.jptoyota-northshore.com/vehicles/2026/toyota/corolla-cross/north-vancouver/bc/71440056/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-18T05:52:42",
-      "snapshot": "2026-11-18T14:12:35",
-      "go_url": "https://carwhisper.ca/go/jim-pattison-toyota-northshore-7muaaabg3tv206096",
-      "region": "Lower Mainland",
-      "city": "North Vancouver",
-      "province": "BC",
-      "dealer_name": "Jim Pattison Toyota - Northshore"
     },
     {
       "pub_id": "jim-pattison-toyota-surrey-7muaaabg9tv210217",
@@ -663,6 +636,33 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Regency Toyota"
+    },
+    {
+      "pub_id": "destination-toyota-burnaby-7mucaabg0tvv704s2",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 90,
+      "price_cad": 35285.0,
+      "price_note": null,
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/e522149d-19bc-4f89-b4f7-2311f1f73d1a_fb3e7697-2b20-4e64-81c9-9b5dc44c2372.jpg?promo=f95d6b80-cc0a-4636-810f-260d24ab1ce7_10&overlay-type=tadv",
+      "dealer_id": "destination-toyota-burnaby",
+      "vin": "7MUCAABG0TVV704S2",
+      "stock": "V70452T",
+      "listing_url": "https://www.destinationtoyota.ca/vehicles/2026/toyota/corolla-cross/burnaby/bc/ad13922209/?sale_class=new",
+      "dealer_url": "https://www.destinationtoyota.ca/vehicles/2026/toyota/corolla-cross/burnaby/bc/ad13922209/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-11-17T02:12:55",
+      "snapshot": "2026-11-18T22:11:57",
+      "go_url": "https://carwhisper.ca/go/destination-toyota-burnaby-7mucaabg0tvv704s2",
+      "region": "Lower Mainland",
+      "city": "Burnaby",
+      "province": "BC",
+      "dealer_name": "Destination Toyota Burnaby"
     }
   ]
 }

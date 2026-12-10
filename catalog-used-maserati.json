@@ -1,45 +1,109 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
   "condition": "used",
   "make": "maserati",
   "files": [
     {
       "condition": "used",
       "make": "maserati",
-      "count": 30,
-      "file": "inventory/used-maserati.json",
+      "model": "Quattroporte",
+      "count": 5,
+      "file": "inventory/used-maserati-quattroporte.json",
+      "models": [
+        {
+          "model": "Quattroporte",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "maserati",
+      "model": "Ghibli",
+      "count": 10,
+      "file": "inventory/used-maserati-ghibli.json",
       "models": [
         {
           "model": "Ghibli",
-          "count": 12
-        },
-        {
-          "model": "GranTurismo",
-          "count": 1
-        },
-        {
-          "model": "GranTurismo 4.7",
           "count": 10
-        },
-        {
-          "model": "Granturismo for salein Mission",
-          "count": 1
-        },
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "maserati",
+      "model": "Grecale",
+      "count": 1,
+      "file": "inventory/used-maserati-grecale.json",
+      "models": [
         {
           "model": "Grecale",
           "count": 1
-        },
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "maserati",
+      "model": "Granturismo for salein Mission",
+      "count": 1,
+      "file": "inventory/used-maserati-granturismo-for-salein-mission.json",
+      "models": [
+        {
+          "model": "Granturismo for salein Mission",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "maserati",
+      "model": "GranTurismo",
+      "count": 4,
+      "file": "inventory/used-maserati-granturismo.json",
+      "models": [
+        {
+          "model": "GranTurismo",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "maserati",
+      "model": "GranTurismo 4.7",
+      "count": 9,
+      "file": "inventory/used-maserati-granturismo-4-7.json",
+      "models": [
+        {
+          "model": "GranTurismo 4.7",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "maserati",
+      "model": "Levante S",
+      "count": 5,
+      "file": "inventory/used-maserati-levante-s.json",
+      "models": [
+        {
+          "model": "Levante S",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "maserati",
+      "model": "Levante",
+      "count": 1,
+      "file": "inventory/used-maserati-levante.json",
+      "models": [
         {
           "model": "Levante",
           "count": 1
-        },
-        {
-          "model": "Levante S",
-          "count": 2
-        },
-        {
-          "model": "Quattroporte",
-          "count": 2
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 2,
   "vehicles": [
@@ -32,33 +32,30 @@
       "dealer_name": "Richmond Hyundai"
     },
     {
-      "pub_id": "island-ford-waufgcfl5fa006935",
-      "year": 2015,
+      "pub_id": "red-deer-nissan-wauc4af47na043377",
+      "year": 2022,
       "make": "Audi",
       "model": "S4",
       "body_type": "sedan",
-      "drivetrain": "AWD",
       "propulsion": "gas",
       "propulsion_source": "structured_fuel_type",
       "propulsion_confidence": "high",
       "condition": "used",
-      "odometer_km": 170989,
-      "price_cad": 19999.0,
+      "odometer_km": 82992,
+      "price_cad": 45679.0,
       "price_note": null,
-      "color": "Grey",
-      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/dcc3b957-b943-46b8-b34b-b09b1fe7c13e_5f49c2c9-5f2b-4ee5-90db-31d5bb6f9034.jpg?promo=6d534d3b-7ba8-471d-96be-367320fe2f97_2&overlay-type=tadv",
-      "dealer_id": "island-ford",
-      "vin": "WAUFGCFL5FA006935",
-      "stock": "26606CV",
-      "listing_url": "https://www.islandford.ca/vehicles/2015/audi/s4-sedan/duncan/bc/71174748/?sale_class=used",
-      "dealer_url": "https://www.islandford.ca/vehicles/2015/audi/s4-sedan/duncan/bc/71174748/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-18T14:00:19",
-      "snapshot": "2026-11-18T14:00:49",
-      "go_url": "https://carwhisper.ca/go/island-ford-waufgcfl5fa006935",
-      "region": "Vancouver Island",
-      "city": "Duncan",
-      "province": "BC",
-      "dealer_name": "Island Ford"
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/c1959987-5bd6-4fb7-964a-16e935456244_6be57423-af21-457a-b9ae-92fc2e504347.jpg",
+      "dealer_id": "red-deer-nissan",
+      "vin": "WAUC4AF47NA043377",
+      "stock": "RD43186",
+      "listing_url": "https://www.reddeernissan.com/vehicles/2022/audi/s4-sedan/red-deer/ab/ad14156675/?sale_class=used",
+      "dealer_url": "https://www.reddeernissan.com/vehicles/2022/audi/s4-sedan/red-deer/ab/ad14156675/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T04:26:39",
+      "snapshot": "2026-12-10T04:31:15",
+      "go_url": "https://carwhisper.ca/go/red-deer-nissan-wauc4af47na043377",
+      "city": null,
+      "province": "AB",
+      "dealer_name": "Red Deer Nissan"
     }
   ]
 }

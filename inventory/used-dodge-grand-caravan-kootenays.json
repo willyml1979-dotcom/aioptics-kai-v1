@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 3,
   "vehicles": [
@@ -32,34 +32,6 @@
       "dealer_name": "Sullivan Motor Products-Nelson Ltd"
     },
     {
-      "pub_id": "kootenay-chrysler-dodge-jeep-ram-ltd-2c4rdgbg7kr664500",
-      "year": 2019,
-      "make": "Dodge",
-      "model": "Grand Caravan",
-      "body_type": "truck",
-      "drivetrain": "FWD",
-      "propulsion": "gas",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "used",
-      "odometer_km": 95026,
-      "price_cad": 19989.0,
-      "price_note": null,
-      "color": "Octane Red Pearl Coat",
-      "dealer_id": "kootenay-chrysler-dodge-jeep-ram-ltd",
-      "vin": "2C4RDGBG7KR664500",
-      "stock": "27037A",
-      "listing_url": "https://www.kootenaychryslerdealer.com/inventory/Used-2019-Dodge-Grand-Caravan/1639370",
-      "dealer_url": "https://www.kootenaychryslerdealer.com/inventory/Used-2019-Dodge-Grand-Caravan/1639370?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-18T06:18:00",
-      "snapshot": "2026-11-18T14:52:09",
-      "go_url": "https://carwhisper.ca/go/kootenay-chrysler-dodge-jeep-ram-ltd-2c4rdgbg7kr664500",
-      "region": "Kootenays",
-      "city": "Trail",
-      "province": "BC",
-      "dealer_name": "Kootenay Chrysler Dodge Jeep Ram Ltd."
-    },
-    {
       "pub_id": "sullivan-motor-products-nelson-ltd-2c4rdgbg8er315298",
       "year": 2014,
       "make": "DODGE",
@@ -85,6 +57,33 @@
       "city": "Nelson",
       "province": "BC",
       "dealer_name": "Sullivan Motor Products-Nelson Ltd"
+    },
+    {
+      "pub_id": "kootenay-chrysler-dodge-jeep-ram-ltd-2c4rdgbg9kr608283",
+      "year": 2019,
+      "make": "Dodge",
+      "model": "Grand Caravan",
+      "drivetrain": "FWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 151520,
+      "price_cad": null,
+      "price_note": "precio no publicado en la fuente",
+      "color": "Billet Clear Coat",
+      "dealer_id": "kootenay-chrysler-dodge-jeep-ram-ltd",
+      "vin": "2C4RDGBG9KR608283",
+      "stock": "26003B",
+      "listing_url": "https://www.kootenaychryslerdealer.com/inventory/Used-2019-Dodge-Grand-Caravan/1671652",
+      "dealer_url": "https://www.kootenaychryslerdealer.com/inventory/Used-2019-Dodge-Grand-Caravan/1671652?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T02:38:24",
+      "snapshot": "2026-12-10T02:41:43",
+      "go_url": "https://carwhisper.ca/go/kootenay-chrysler-dodge-jeep-ram-ltd-2c4rdgbg9kr608283",
+      "region": "Kootenays",
+      "city": "Trail",
+      "province": "BC",
+      "dealer_name": "Kootenay Chrysler Dodge Jeep Ram Ltd."
     }
   ]
 }

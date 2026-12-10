@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 30,
+  "count": 31,
   "vehicles": [
     {
       "pub_id": "victoria-hyundai-km8k2caa9ku362976",
@@ -106,6 +106,35 @@
       "city": "Courtenay",
       "province": "BC",
       "dealer_name": "Courtenay Mazda"
+    },
+    {
+      "pub_id": "laird-wheaton-gm-km8k6cab4pu936968",
+      "year": 2023,
+      "make": "Hyundai",
+      "model": "Kona",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 90947,
+      "price_cad": 23900.0,
+      "price_note": null,
+      "color": "Green",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/57804cbb-c63b-4798-9bd7-cf5b7252fe73_08901681-99cd-4102-98c7-092ece5a831a.jpg",
+      "dealer_id": "laird-wheaton-gm",
+      "vin": "KM8K6CAB4PU936968",
+      "stock": "132137",
+      "listing_url": "https://www.lairdwheaton.com/vehicles/2023/hyundai/kona/nanaimo/bc/ad14197516/?sale_class=used",
+      "dealer_url": "https://www.lairdwheaton.com/vehicles/2023/hyundai/kona/nanaimo/bc/ad14197516/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T03:53:31",
+      "snapshot": "2026-12-10T03:56:53",
+      "go_url": "https://carwhisper.ca/go/laird-wheaton-gm-km8k6cab4pu936968",
+      "region": "Vancouver Island",
+      "city": "Nanaimo",
+      "province": "BC",
+      "dealer_name": "Laird Wheaton GM"
     },
     {
       "pub_id": "victoria-hyundai-km8k2cab9nu783447",

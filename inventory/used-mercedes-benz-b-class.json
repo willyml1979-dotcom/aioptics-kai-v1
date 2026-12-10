@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 2,
+  "count": 3,
   "vehicles": [
     {
       "pub_id": "openroad-toyota-richmond-wddmh4gb1hj426106",
@@ -57,6 +57,32 @@
       "city": null,
       "province": "BC",
       "dealer_name": "Go Richmond Subaru"
+    },
+    {
+      "pub_id": "country-hills-nissan-wddmh4gb5gj404043",
+      "year": 2016,
+      "make": "Mercedes-Benz",
+      "model": "B-Class",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 87948,
+      "price_cad": 12500.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/4b6a8393-cfe5-4e20-8125-cc23d04e5b15_d982633b-2adc-4d0a-a23b-90915b89ac7e.jpg",
+      "dealer_id": "country-hills-nissan",
+      "vin": "WDDMH4GB5GJ404043",
+      "stock": "CGP4043",
+      "listing_url": "https://www.chnissan.com/vehicles/2016/mercedes-benz/b-class/calgary/ab/ad14084820/?sale_class=used",
+      "dealer_url": "https://www.chnissan.com/vehicles/2016/mercedes-benz/b-class/calgary/ab/ad14084820/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T00:03:22",
+      "snapshot": "2026-12-10T00:42:06",
+      "go_url": "https://carwhisper.ca/go/country-hills-nissan-wddmh4gb5gj404043",
+      "city": null,
+      "province": "AB",
+      "dealer_name": "Country Hills Nissan"
     }
   ]
 }

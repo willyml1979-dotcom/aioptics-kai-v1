@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 20,
+  "count": 21,
   "vehicles": [
     {
       "pub_id": "murray-kia-abbotsford-ja4j24a52jz618976",
@@ -58,6 +58,34 @@
       "city": "Surrey",
       "province": "BC",
       "dealer_name": "Go Langley Mitsubishi"
+    },
+    {
+      "pub_id": "kia-south-vancouver-ja4t5ua91pz621637",
+      "year": 2023,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "body_type": "suv",
+      "propulsion": "plug-in hybrid",
+      "propulsion_source": "model_trim_name",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 155159,
+      "price_cad": 30995.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/7df32f97-0248-4ca4-a4e3-b49a90a580d2_3a61a79c-4141-44bf-b27e-6149af8ea9ca.jpg",
+      "dealer_id": "kia-south-vancouver",
+      "vin": "JA4T5UA91PZ621637",
+      "stock": "KV08961",
+      "listing_url": "https://www.kiavancouver.com/vehicles/2023/mitsubishi/outlander-phev/vancouver/bc/ad14188401/?sale_class=used",
+      "dealer_url": "https://www.kiavancouver.com/vehicles/2023/mitsubishi/outlander-phev/vancouver/bc/ad14188401/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T02:44:57",
+      "snapshot": "2026-12-10T02:48:39",
+      "go_url": "https://carwhisper.ca/go/kia-south-vancouver-ja4t5ua91pz621637",
+      "region": "Lower Mainland",
+      "city": "Vancouver",
+      "province": "BC",
+      "dealer_name": "Kia South Vancouver"
     },
     {
       "pub_id": "go-langley-mitsubishi-ja4t5va91rz625079",

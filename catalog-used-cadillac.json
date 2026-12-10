@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
   "condition": "used",
   "make": "cadillac",
   "files": [
@@ -19,30 +19,13 @@
     {
       "condition": "used",
       "make": "cadillac",
-      "model": "Ats",
-      "count": 5,
-      "file": "inventory/used-cadillac-ats.json",
-      "models": [
-        {
-          "model": "ATS",
-          "count": 2
-        },
-        {
-          "model": "Ats",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "cadillac",
       "model": "XT5 AWD",
-      "count": 4,
+      "count": 5,
       "file": "inventory/used-cadillac-xt5-awd.json",
       "models": [
         {
           "model": "XT5 AWD",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -50,12 +33,12 @@
       "condition": "used",
       "make": "cadillac",
       "model": "XT4",
-      "count": 10,
+      "count": 9,
       "file": "inventory/used-cadillac-xt4.json",
       "models": [
         {
           "model": "XT4",
-          "count": 10
+          "count": 9
         }
       ]
     },
@@ -89,12 +72,12 @@
       "condition": "used",
       "make": "cadillac",
       "model": "CTS",
-      "count": 13,
+      "count": 11,
       "file": "inventory/used-cadillac-cts.json",
       "models": [
         {
           "model": "CTS",
-          "count": 13
+          "count": 11
         }
       ]
     },
@@ -131,12 +114,12 @@
       "make": "cadillac",
       "model": "Escalade",
       "shard": "part3",
-      "count": 24,
+      "count": 22,
       "file": "inventory/used-cadillac-escalade-part3.json",
       "models": [
         {
           "model": "Escalade",
-          "count": 24
+          "count": 22
         }
       ]
     },
@@ -346,6 +329,19 @@
     {
       "condition": "used",
       "make": "cadillac",
+      "model": "XT5 for salein Kelowna",
+      "count": 1,
+      "file": "inventory/used-cadillac-xt5-for-salein-kelowna.json",
+      "models": [
+        {
+          "model": "XT5 for salein Kelowna",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "cadillac",
       "model": "XT6",
       "count": 3,
       "file": "inventory/used-cadillac-xt6.json",
@@ -365,6 +361,36 @@
       "models": [
         {
           "model": "Escalade IQ",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "cadillac",
+      "model": "Ats",
+      "count": 3,
+      "file": "inventory/used-cadillac-ats.json",
+      "models": [
+        {
+          "model": "ATS",
+          "count": 2
+        },
+        {
+          "model": "Ats",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "cadillac",
+      "model": "XT4 Sport",
+      "count": 1,
+      "file": "inventory/used-cadillac-xt4-sport.json",
+      "models": [
+        {
+          "model": "XT4 Sport",
           "count": 1
         }
       ]

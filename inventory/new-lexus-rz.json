@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 7,
+  "count": 8,
   "vehicles": [
     {
       "pub_id": "abbotsford-nissan-jtjaaaab0sa029175",
@@ -164,6 +164,34 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Regency Lexus"
+    },
+    {
+      "pub_id": "openroad-lexus-richmond-jtjbcacb3ta011072",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "RZ",
+      "trim": "RZ 450E LUXURY",
+      "drivetrain": "AWD",
+      "propulsion": "electric",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 15,
+      "price_cad": 79807.0,
+      "price_note": null,
+      "color": "Oxygen White",
+      "dealer_id": "openroad-lexus-richmond",
+      "vin": "JTJBCACB3TA011072",
+      "stock": "9RZET11072",
+      "listing_url": "https://openroadlexusrichmond.com/new/2026-lexus-rz-rz-450e-luxury/JTJBCACB3TA011072",
+      "dealer_url": "https://openroadlexusrichmond.com/new/2026-lexus-rz-rz-450e-luxury/JTJBCACB3TA011072?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T05:07:21",
+      "snapshot": "2026-11-18T16:01:30",
+      "go_url": "https://carwhisper.ca/go/openroad-lexus-richmond-jtjbcacb3ta011072",
+      "region": "Lower Mainland",
+      "city": "Richmond",
+      "province": "BC",
+      "dealer_name": "OpenRoad Lexus Richmond"
     },
     {
       "pub_id": "regency-lexus-jtjbcacb7ta000866",

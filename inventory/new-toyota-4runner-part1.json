@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 24,
+  "count": 25,
   "vehicles": [
     {
       "pub_id": "castlegar-toyota-jteva5br1t5174738",
@@ -655,6 +655,34 @@
       "city": "Surrey",
       "province": "BC",
       "dealer_name": "Jim Pattison Toyota - Surrey"
+    },
+    {
+      "pub_id": "regency-toyota-jtevb5br0t5056788",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "4Runner",
+      "trim": "TRD Off Road Premium",
+      "propulsion": "hybrid",
+      "propulsion_source": "model_trim_name",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 0,
+      "price_cad": 71956.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://img.sm360.ca/images/inventory/regency-toyota/toyota/4runner-hybrid/2026/39088384/39088384_01716_42ebe3c9ca5d079a98324164bf7ebf83.jpeg",
+      "dealer_id": "regency-toyota",
+      "vin": "JTEVB5BR0T5056788",
+      "stock": "HNY2689",
+      "listing_url": "https://www.regencytoyota.com/en/new-inventory/v/v/v-id39088384",
+      "dealer_url": "https://www.regencytoyota.com/en/new-inventory/v/v/v-id39088384?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-10-19T13:59:01",
+      "snapshot": "2026-12-09T22:09:44",
+      "go_url": "https://carwhisper.ca/go/regency-toyota-jtevb5br0t5056788",
+      "region": "Lower Mainland",
+      "city": "Vancouver",
+      "province": "BC",
+      "dealer_name": "Regency Toyota"
     }
   ]
 }

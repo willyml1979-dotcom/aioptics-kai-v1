@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 11,
+  "count": 12,
   "vehicles": [
     {
       "pub_id": "harris-oceanside-chevrolet-buick-gmc-ltd-1c6rr7lm6ks668159",
@@ -169,6 +169,35 @@
       "city": "Nanaimo",
       "province": "BC",
       "dealer_name": "Harris Mazda"
+    },
+    {
+      "pub_id": "island-ford-3c6rr7kt3ng301224",
+      "year": 2022,
+      "make": "RAM",
+      "model": "1500 Classic Crew Cab",
+      "body_type": "truck",
+      "drivetrain": "4WD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 66973,
+      "price_cad": 34999.0,
+      "price_note": null,
+      "color": "Blue",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/fd1cb005-2786-4707-bce1-13a86706f74d_4cbcfe8e-c819-4c20-8b1e-df5e33c5f8b3.jpg?promo=6d534d3b-7ba8-471d-96be-367320fe2f97_4&overlay-type=tadv",
+      "dealer_id": "island-ford",
+      "vin": "3C6RR7KT3NG301224",
+      "stock": "26629AV",
+      "listing_url": "https://www.islandford.ca/vehicles/2022/ram/1500-classic-crew-cab/duncan/bc/ad14138114/?sale_class=used",
+      "dealer_url": "https://www.islandford.ca/vehicles/2022/ram/1500-classic-crew-cab/duncan/bc/ad14138114/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T00:19:15",
+      "snapshot": "2026-12-10T00:23:30",
+      "go_url": "https://carwhisper.ca/go/island-ford-3c6rr7kt3ng301224",
+      "region": "Vancouver Island",
+      "city": "Duncan",
+      "province": "BC",
+      "dealer_name": "Island Ford"
     },
     {
       "pub_id": "harris-oceanside-chevrolet-buick-gmc-ltd-3c6rr7kt5ng211069",

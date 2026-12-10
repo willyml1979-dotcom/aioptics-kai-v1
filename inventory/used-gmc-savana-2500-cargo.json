@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 1,
+  "count": 2,
   "vehicles": [
     {
       "pub_id": "murray-kia-abbotsford-1gtw7afp8r1253848",
@@ -31,6 +31,34 @@
       "city": "Abbotsford",
       "province": "BC",
       "dealer_name": "Murray Kia Abbotsford"
+    },
+    {
+      "pub_id": "island-chevrolet-buick-gmc-1gtw7bfp0n1139262",
+      "year": 2022,
+      "make": "GMC",
+      "model": "Savana 2500 Cargo",
+      "body_type": "van",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 67401,
+      "price_cad": 33888.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/af1d6ca3-0495-497e-b13b-7cf2c75a9321_6e26a28a-491d-4d6a-81d6-27ebfc7a6fce.jpg",
+      "dealer_id": "island-chevrolet-buick-gmc",
+      "vin": "1GTW7BFP0N1139262",
+      "stock": "NP13926",
+      "listing_url": "https://www.islandgm.com/vehicles/2022/gmc/savana-2500-cargo-van/duncan/bc/ad14188388/?sale_class=used",
+      "dealer_url": "https://www.islandgm.com/vehicles/2022/gmc/savana-2500-cargo-van/duncan/bc/ad14188388/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T23:18:36",
+      "snapshot": "2026-12-09T23:22:36",
+      "go_url": "https://carwhisper.ca/go/island-chevrolet-buick-gmc-1gtw7bfp0n1139262",
+      "region": "Vancouver Island",
+      "city": "Duncan",
+      "province": "BC",
+      "dealer_name": "Island Chevrolet Buick GMC"
     }
   ]
 }

@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
   "condition": "used",
   "make": "mercedes-benz",
   "files": [
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "CLA",
-      "count": 30,
-      "file": "inventory/used-mercedes-benz-cla.json",
-      "models": [
-        {
-          "model": "CLA",
-          "count": 30
-        }
-      ]
-    },
     {
       "condition": "used",
       "make": "mercedes-benz",
@@ -33,12 +20,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "B250",
-      "count": 2,
+      "count": 8,
       "file": "inventory/used-mercedes-benz-b250.json",
       "models": [
         {
           "model": "B250",
-          "count": 2
+          "count": 8
         }
       ]
     },
@@ -47,12 +34,12 @@
       "make": "mercedes-benz",
       "model": "SL63 AMG",
       "shard": "part1",
-      "count": 20,
+      "count": 19,
       "file": "inventory/used-mercedes-benz-sl63-amg-part1.json",
       "models": [
         {
           "model": "SL63 AMG",
-          "count": 20
+          "count": 19
         }
       ]
     },
@@ -88,12 +75,12 @@
       "make": "mercedes-benz",
       "model": "CLA250",
       "shard": "part1",
-      "count": 24,
+      "count": 21,
       "file": "inventory/used-mercedes-benz-cla250-part1.json",
       "models": [
         {
           "model": "CLA250",
-          "count": 24
+          "count": 21
         }
       ]
     },
@@ -102,12 +89,26 @@
       "make": "mercedes-benz",
       "model": "CLA250",
       "shard": "part2",
-      "count": 23,
+      "count": 21,
       "file": "inventory/used-mercedes-benz-cla250-part2.json",
       "models": [
         {
           "model": "CLA250",
-          "count": 23
+          "count": 21
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "CLA250",
+      "shard": "part3",
+      "count": 20,
+      "file": "inventory/used-mercedes-benz-cla250-part3.json",
+      "models": [
+        {
+          "model": "CLA250",
+          "count": 20
         }
       ]
     },
@@ -116,12 +117,12 @@
       "make": "mercedes-benz",
       "model": "E350",
       "shard": "part1",
-      "count": 22,
+      "count": 24,
       "file": "inventory/used-mercedes-benz-e350-part1.json",
       "models": [
         {
           "model": "E350",
-          "count": 22
+          "count": 24
         }
       ]
     },
@@ -130,12 +131,12 @@
       "make": "mercedes-benz",
       "model": "E350",
       "shard": "part2",
-      "count": 22,
+      "count": 23,
       "file": "inventory/used-mercedes-benz-e350-part2.json",
       "models": [
         {
           "model": "E350",
-          "count": 22
+          "count": 23
         }
       ]
     },
@@ -208,12 +209,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "E-Class",
-      "count": 7,
+      "count": 5,
       "file": "inventory/used-mercedes-benz-e-class.json",
       "models": [
         {
           "model": "E-Class",
-          "count": 7
+          "count": 5
         }
       ]
     },
@@ -221,12 +222,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLA",
-      "count": 24,
+      "count": 26,
       "file": "inventory/used-mercedes-benz-gla.json",
       "models": [
         {
           "model": "GLA",
-          "count": 24
+          "count": 26
         }
       ]
     },
@@ -247,12 +248,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "B-Class",
-      "count": 2,
+      "count": 3,
       "file": "inventory/used-mercedes-benz-b-class.json",
       "models": [
         {
           "model": "B-Class",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -261,12 +262,12 @@
       "make": "mercedes-benz",
       "model": "GLA250",
       "shard": "part1",
-      "count": 29,
+      "count": 24,
       "file": "inventory/used-mercedes-benz-gla250-part1.json",
       "models": [
         {
           "model": "GLA250",
-          "count": 29
+          "count": 24
         }
       ]
     },
@@ -275,12 +276,12 @@
       "make": "mercedes-benz",
       "model": "GLA250",
       "shard": "part2",
-      "count": 29,
+      "count": 24,
       "file": "inventory/used-mercedes-benz-gla250-part2.json",
       "models": [
         {
           "model": "GLA250",
-          "count": 29
+          "count": 24
         }
       ]
     },
@@ -289,12 +290,12 @@
       "make": "mercedes-benz",
       "model": "GLA250",
       "shard": "part3",
-      "count": 29,
+      "count": 24,
       "file": "inventory/used-mercedes-benz-gla250-part3.json",
       "models": [
         {
           "model": "GLA250",
-          "count": 29
+          "count": 24
         }
       ]
     },
@@ -303,12 +304,26 @@
       "make": "mercedes-benz",
       "model": "GLA250",
       "shard": "part4",
-      "count": 27,
+      "count": 24,
       "file": "inventory/used-mercedes-benz-gla250-part4.json",
       "models": [
         {
           "model": "GLA250",
-          "count": 27
+          "count": 24
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLA250",
+      "shard": "part5",
+      "count": 22,
+      "file": "inventory/used-mercedes-benz-gla250-part5.json",
+      "models": [
+        {
+          "model": "GLA250",
+          "count": 22
         }
       ]
     },
@@ -316,12 +331,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "E300",
-      "count": 11,
+      "count": 10,
       "file": "inventory/used-mercedes-benz-e300.json",
       "models": [
         {
           "model": "E300",
-          "count": 11
+          "count": 10
         }
       ]
     },
@@ -582,12 +597,39 @@
       "make": "mercedes-benz",
       "model": "GLC300",
       "shard": "part19",
-      "count": 14,
+      "count": 29,
       "file": "inventory/used-mercedes-benz-glc300-part19.json",
       "models": [
         {
           "model": "GLC300",
-          "count": 14
+          "count": 29
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLC300",
+      "shard": "part20",
+      "count": 11,
+      "file": "inventory/used-mercedes-benz-glc300-part20.json",
+      "models": [
+        {
+          "model": "GLC300",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "CLA",
+      "count": 30,
+      "file": "inventory/used-mercedes-benz-cla.json",
+      "models": [
+        {
+          "model": "CLA",
+          "count": 30
         }
       ]
     },
@@ -595,12 +637,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLE400",
-      "count": 25,
+      "count": 27,
       "file": "inventory/used-mercedes-benz-gle400.json",
       "models": [
         {
           "model": "GLE400",
-          "count": 25
+          "count": 27
         }
       ]
     },
@@ -620,13 +662,26 @@
     {
       "condition": "used",
       "make": "mercedes-benz",
+      "model": "GLC",
+      "count": 31,
+      "file": "inventory/used-mercedes-benz-glc.json",
+      "models": [
+        {
+          "model": "GLC",
+          "count": 31
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
       "model": "GLE350d",
-      "count": 22,
+      "count": 20,
       "file": "inventory/used-mercedes-benz-gle350d.json",
       "models": [
         {
           "model": "GLE350d",
-          "count": 22
+          "count": 20
         }
       ]
     },
@@ -635,12 +690,12 @@
       "make": "mercedes-benz",
       "model": "C300",
       "shard": "part1",
-      "count": 25,
+      "count": 29,
       "file": "inventory/used-mercedes-benz-c300-part1.json",
       "models": [
         {
           "model": "C300",
-          "count": 25
+          "count": 29
         }
       ]
     },
@@ -649,12 +704,12 @@
       "make": "mercedes-benz",
       "model": "C300",
       "shard": "part2",
-      "count": 25,
+      "count": 29,
       "file": "inventory/used-mercedes-benz-c300-part2.json",
       "models": [
         {
           "model": "C300",
-          "count": 25
+          "count": 29
         }
       ]
     },
@@ -663,12 +718,12 @@
       "make": "mercedes-benz",
       "model": "C300",
       "shard": "part3",
-      "count": 25,
+      "count": 29,
       "file": "inventory/used-mercedes-benz-c300-part3.json",
       "models": [
         {
           "model": "C300",
-          "count": 25
+          "count": 29
         }
       ]
     },
@@ -677,12 +732,12 @@
       "make": "mercedes-benz",
       "model": "C300",
       "shard": "part4",
-      "count": 25,
+      "count": 29,
       "file": "inventory/used-mercedes-benz-c300-part4.json",
       "models": [
         {
           "model": "C300",
-          "count": 25
+          "count": 29
         }
       ]
     },
@@ -691,12 +746,12 @@
       "make": "mercedes-benz",
       "model": "C300",
       "shard": "part5",
-      "count": 25,
+      "count": 29,
       "file": "inventory/used-mercedes-benz-c300-part5.json",
       "models": [
         {
           "model": "C300",
-          "count": 25
+          "count": 29
         }
       ]
     },
@@ -705,12 +760,12 @@
       "make": "mercedes-benz",
       "model": "C300",
       "shard": "part6",
-      "count": 21,
+      "count": 24,
       "file": "inventory/used-mercedes-benz-c300-part6.json",
       "models": [
         {
           "model": "C300",
-          "count": 21
+          "count": 24
         }
       ]
     },
@@ -731,25 +786,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "E400",
-      "count": 13,
+      "count": 15,
       "file": "inventory/used-mercedes-benz-e400.json",
       "models": [
         {
           "model": "E400",
-          "count": 13
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "GLC",
-      "count": 30,
-      "file": "inventory/used-mercedes-benz-glc.json",
-      "models": [
-        {
-          "model": "GLC",
-          "count": 30
+          "count": 15
         }
       ]
     },
@@ -758,12 +800,12 @@
       "make": "mercedes-benz",
       "model": "GLB250",
       "shard": "part1",
-      "count": 28,
+      "count": 27,
       "file": "inventory/used-mercedes-benz-glb250-part1.json",
       "models": [
         {
           "model": "GLB250",
-          "count": 28
+          "count": 27
         }
       ]
     },
@@ -772,12 +814,12 @@
       "make": "mercedes-benz",
       "model": "GLB250",
       "shard": "part2",
-      "count": 28,
+      "count": 27,
       "file": "inventory/used-mercedes-benz-glb250-part2.json",
       "models": [
         {
           "model": "GLB250",
-          "count": 28
+          "count": 27
         }
       ]
     },
@@ -786,12 +828,12 @@
       "make": "mercedes-benz",
       "model": "GLB250",
       "shard": "part3",
-      "count": 28,
+      "count": 27,
       "file": "inventory/used-mercedes-benz-glb250-part3.json",
       "models": [
         {
           "model": "GLB250",
-          "count": 28
+          "count": 27
         }
       ]
     },
@@ -800,12 +842,12 @@
       "make": "mercedes-benz",
       "model": "GLB250",
       "shard": "part4",
-      "count": 28,
+      "count": 27,
       "file": "inventory/used-mercedes-benz-glb250-part4.json",
       "models": [
         {
           "model": "GLB250",
-          "count": 28
+          "count": 27
         }
       ]
     },
@@ -814,12 +856,12 @@
       "make": "mercedes-benz",
       "model": "GLB250",
       "shard": "part5",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-mercedes-benz-glb250-part5.json",
       "models": [
         {
           "model": "GLB250",
-          "count": 25
+          "count": 26
         }
       ]
     },
@@ -827,25 +869,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "A220",
-      "count": 4,
+      "count": 10,
       "file": "inventory/used-mercedes-benz-a220.json",
       "models": [
         {
           "model": "A220",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "GLC 300",
-      "count": 13,
-      "file": "inventory/used-mercedes-benz-glc-300.json",
-      "models": [
-        {
-          "model": "GLC 300",
-          "count": 13
+          "count": 10
         }
       ]
     },
@@ -882,12 +911,81 @@
       "make": "mercedes-benz",
       "model": "GLC43 AMG",
       "shard": "part3",
-      "count": 24,
+      "count": 23,
       "file": "inventory/used-mercedes-benz-glc43-amg-part3.json",
       "models": [
         {
           "model": "GLC43 AMG",
-          "count": 24
+          "count": 23
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLC 300",
+      "count": 14,
+      "file": "inventory/used-mercedes-benz-glc-300.json",
+      "models": [
+        {
+          "model": "GLC 300",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLE",
+      "shard": "Lower Mainland",
+      "count": 27,
+      "file": "inventory/used-mercedes-benz-gle-lower-mainland.json",
+      "models": [
+        {
+          "model": "GLE",
+          "count": 27
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLE",
+      "shard": "Okanagan",
+      "count": 1,
+      "file": "inventory/used-mercedes-benz-gle-okanagan.json",
+      "models": [
+        {
+          "model": "GLE",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLE",
+      "shard": "Vancouver Island",
+      "count": 1,
+      "file": "inventory/used-mercedes-benz-gle-vancouver-island.json",
+      "models": [
+        {
+          "model": "GLE",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLE",
+      "shard": "sin-region",
+      "count": 4,
+      "file": "inventory/used-mercedes-benz-gle-sin-region.json",
+      "models": [
+        {
+          "model": "GLE",
+          "count": 4
         }
       ]
     },
@@ -895,12 +993,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "CLA 250",
-      "count": 4,
+      "count": 3,
       "file": "inventory/used-mercedes-benz-cla-250.json",
       "models": [
         {
           "model": "CLA 250",
-          "count": 4
+          "count": 3
         }
       ]
     },
@@ -948,12 +1046,12 @@
       "make": "mercedes-benz",
       "model": "GLS450",
       "shard": "part1",
-      "count": 26,
+      "count": 29,
       "file": "inventory/used-mercedes-benz-gls450-part1.json",
       "models": [
         {
           "model": "GLS450",
-          "count": 26
+          "count": 29
         }
       ]
     },
@@ -962,12 +1060,12 @@
       "make": "mercedes-benz",
       "model": "GLS450",
       "shard": "part2",
-      "count": 26,
+      "count": 29,
       "file": "inventory/used-mercedes-benz-gls450-part2.json",
       "models": [
         {
           "model": "GLS450",
-          "count": 26
+          "count": 29
         }
       ]
     },
@@ -976,12 +1074,12 @@
       "make": "mercedes-benz",
       "model": "GLS450",
       "shard": "part3",
-      "count": 26,
+      "count": 29,
       "file": "inventory/used-mercedes-benz-gls450-part3.json",
       "models": [
         {
           "model": "GLS450",
-          "count": 26
+          "count": 29
         }
       ]
     },
@@ -990,12 +1088,12 @@
       "make": "mercedes-benz",
       "model": "GLS450",
       "shard": "part4",
-      "count": 23,
+      "count": 27,
       "file": "inventory/used-mercedes-benz-gls450-part4.json",
       "models": [
         {
           "model": "GLS450",
-          "count": 23
+          "count": 27
         }
       ]
     },
@@ -1003,12 +1101,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GL550",
-      "count": 11,
+      "count": 10,
       "file": "inventory/used-mercedes-benz-gl550.json",
       "models": [
         {
           "model": "GL550",
-          "count": 11
+          "count": 10
         }
       ]
     },
@@ -1029,12 +1127,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLB 250",
-      "count": 5,
+      "count": 9,
       "file": "inventory/used-mercedes-benz-glb-250.json",
       "models": [
         {
           "model": "GLB 250",
-          "count": 5
+          "count": 9
         }
       ]
     },
@@ -1042,12 +1140,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLC350e",
-      "count": 25,
+      "count": 24,
       "file": "inventory/used-mercedes-benz-glc350e.json",
       "models": [
         {
           "model": "GLC350e",
-          "count": 25
+          "count": 24
         }
       ]
     },
@@ -1055,12 +1153,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "Sprinter V6 2500 Cargo 170",
-      "count": 25,
+      "count": 24,
       "file": "inventory/used-mercedes-benz-sprinter-v6-2500-cargo-170.json",
       "models": [
         {
           "model": "Sprinter V6 2500 Cargo 170",
-          "count": 25
+          "count": 24
         }
       ]
     },
@@ -1119,27 +1217,14 @@
     {
       "condition": "used",
       "make": "mercedes-benz",
-      "model": "GLE",
-      "count": 28,
-      "file": "inventory/used-mercedes-benz-gle.json",
-      "models": [
-        {
-          "model": "GLE",
-          "count": 28
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
       "model": "GLE350",
       "shard": "part1",
-      "count": 27,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-gle350-part1.json",
       "models": [
         {
           "model": "GLE350",
-          "count": 27
+          "count": 25
         }
       ]
     },
@@ -1148,12 +1233,12 @@
       "make": "mercedes-benz",
       "model": "GLE350",
       "shard": "part2",
-      "count": 27,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-gle350-part2.json",
       "models": [
         {
           "model": "GLE350",
-          "count": 27
+          "count": 25
         }
       ]
     },
@@ -1162,12 +1247,12 @@
       "make": "mercedes-benz",
       "model": "GLE350",
       "shard": "part3",
-      "count": 27,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-gle350-part3.json",
       "models": [
         {
           "model": "GLE350",
-          "count": 27
+          "count": 25
         }
       ]
     },
@@ -1176,24 +1261,25 @@
       "make": "mercedes-benz",
       "model": "GLE350",
       "shard": "part4",
-      "count": 27,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-gle350-part4.json",
       "models": [
         {
           "model": "GLE350",
-          "count": 27
+          "count": 25
         }
       ]
     },
     {
       "condition": "used",
       "make": "mercedes-benz",
-      "model": "Sprinter 2500 Cargo 144 (2)",
+      "model": "GLE350",
+      "shard": "part5",
       "count": 22,
-      "file": "inventory/used-mercedes-benz-sprinter-2500-cargo-144-2.json",
+      "file": "inventory/used-mercedes-benz-gle350-part5.json",
       "models": [
         {
-          "model": "Sprinter 2500 Cargo 144 (2)",
+          "model": "GLE350",
           "count": 22
         }
       ]
@@ -1201,13 +1287,26 @@
     {
       "condition": "used",
       "make": "mercedes-benz",
+      "model": "Sprinter 2500 Cargo 144 (2)",
+      "count": 20,
+      "file": "inventory/used-mercedes-benz-sprinter-2500-cargo-144-2.json",
+      "models": [
+        {
+          "model": "Sprinter 2500 Cargo 144 (2)",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
       "model": "A35 AMG",
-      "count": 2,
+      "count": 5,
       "file": "inventory/used-mercedes-benz-a35-amg.json",
       "models": [
         {
           "model": "A35 AMG",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -1215,12 +1314,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "SL550",
-      "count": 18,
+      "count": 24,
       "file": "inventory/used-mercedes-benz-sl550.json",
       "models": [
         {
           "model": "SL550",
-          "count": 18
+          "count": 24
         }
       ]
     },
@@ -1228,12 +1327,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "C 300",
-      "count": 9,
+      "count": 10,
       "file": "inventory/used-mercedes-benz-c-300.json",
       "models": [
         {
           "model": "C 300",
-          "count": 9
+          "count": 10
         }
       ]
     },
@@ -1241,12 +1340,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "CLS450",
-      "count": 11,
+      "count": 13,
       "file": "inventory/used-mercedes-benz-cls450.json",
       "models": [
         {
           "model": "CLS450",
-          "count": 11
+          "count": 13
         }
       ]
     },
@@ -1293,12 +1392,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "E53 AMG",
-      "count": 2,
+      "count": 5,
       "file": "inventory/used-mercedes-benz-e53-amg.json",
       "models": [
         {
           "model": "E53 AMG",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -1333,12 +1432,12 @@
       "make": "mercedes-benz",
       "model": "C43 AMG",
       "shard": "part1",
-      "count": 24,
+      "count": 26,
       "file": "inventory/used-mercedes-benz-c43-amg-part1.json",
       "models": [
         {
           "model": "C43 AMG",
-          "count": 24
+          "count": 26
         }
       ]
     },
@@ -1347,12 +1446,12 @@
       "make": "mercedes-benz",
       "model": "C43 AMG",
       "shard": "part2",
-      "count": 24,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-c43-amg-part2.json",
       "models": [
         {
           "model": "C43 AMG",
-          "count": 24
+          "count": 25
         }
       ]
     },
@@ -1361,12 +1460,12 @@
       "make": "mercedes-benz",
       "model": "GLE450",
       "shard": "part1",
-      "count": 27,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-gle450-part1.json",
       "models": [
         {
           "model": "GLE450",
-          "count": 27
+          "count": 25
         }
       ]
     },
@@ -1375,12 +1474,12 @@
       "make": "mercedes-benz",
       "model": "GLE450",
       "shard": "part2",
-      "count": 27,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-gle450-part2.json",
       "models": [
         {
           "model": "GLE450",
-          "count": 27
+          "count": 25
         }
       ]
     },
@@ -1389,12 +1488,12 @@
       "make": "mercedes-benz",
       "model": "GLE450",
       "shard": "part3",
-      "count": 27,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-gle450-part3.json",
       "models": [
         {
           "model": "GLE450",
-          "count": 27
+          "count": 25
         }
       ]
     },
@@ -1403,12 +1502,12 @@
       "make": "mercedes-benz",
       "model": "GLE450",
       "shard": "part4",
-      "count": 27,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-gle450-part4.json",
       "models": [
         {
           "model": "GLE450",
-          "count": 27
+          "count": 25
         }
       ]
     },
@@ -1417,12 +1516,26 @@
       "make": "mercedes-benz",
       "model": "GLE450",
       "shard": "part5",
-      "count": 23,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-gle450-part5.json",
       "models": [
         {
           "model": "GLE450",
-          "count": 23
+          "count": 25
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLE450",
+      "shard": "part6",
+      "count": 22,
+      "file": "inventory/used-mercedes-benz-gle450-part6.json",
+      "models": [
+        {
+          "model": "GLE450",
+          "count": 22
         }
       ]
     },
@@ -1430,12 +1543,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLS",
-      "count": 6,
+      "count": 7,
       "file": "inventory/used-mercedes-benz-gls.json",
       "models": [
         {
           "model": "GLS",
-          "count": 6
+          "count": 7
         }
       ]
     },
@@ -1443,13 +1556,13 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "E450",
-      "shard": "Lower Mainland",
-      "count": 28,
-      "file": "inventory/used-mercedes-benz-e450-lower-mainland.json",
+      "shard": "part1",
+      "count": 17,
+      "file": "inventory/used-mercedes-benz-e450-part1.json",
       "models": [
         {
           "model": "E450",
-          "count": 28
+          "count": 17
         }
       ]
     },
@@ -1457,13 +1570,13 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "E450",
-      "shard": "sin-region",
-      "count": 3,
-      "file": "inventory/used-mercedes-benz-e450-sin-region.json",
+      "shard": "part2",
+      "count": 17,
+      "file": "inventory/used-mercedes-benz-e450-part2.json",
       "models": [
         {
           "model": "E450",
-          "count": 3
+          "count": 17
         }
       ]
     },
@@ -1471,12 +1584,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "Sprinter Cargo",
-      "count": 26,
+      "count": 28,
       "file": "inventory/used-mercedes-benz-sprinter-cargo.json",
       "models": [
         {
           "model": "Sprinter Cargo",
-          "count": 26
+          "count": 28
         }
       ]
     },
@@ -1497,8 +1610,9 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "EQE350",
+      "shard": "Lower Mainland",
       "count": 30,
-      "file": "inventory/used-mercedes-benz-eqe350.json",
+      "file": "inventory/used-mercedes-benz-eqe350-lower-mainland.json",
       "models": [
         {
           "model": "EQE350",
@@ -1509,13 +1623,27 @@
     {
       "condition": "used",
       "make": "mercedes-benz",
+      "model": "EQE350",
+      "shard": "sin-region",
+      "count": 3,
+      "file": "inventory/used-mercedes-benz-eqe350-sin-region.json",
+      "models": [
+        {
+          "model": "EQE350",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
       "model": "CLS",
-      "count": 11,
+      "count": 10,
       "file": "inventory/used-mercedes-benz-cls.json",
       "models": [
         {
           "model": "CLS",
-          "count": 11
+          "count": 10
         }
       ]
     },
@@ -1538,12 +1666,12 @@
       "make": "mercedes-benz",
       "model": "EQB300",
       "shard": "part2",
-      "count": 27,
+      "count": 28,
       "file": "inventory/used-mercedes-benz-eqb300-part2.json",
       "models": [
         {
           "model": "EQB300",
-          "count": 27
+          "count": 28
         }
       ]
     },
@@ -1564,12 +1692,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "Sprinter 2500 Cargo 144",
-      "count": 2,
+      "count": 5,
       "file": "inventory/used-mercedes-benz-sprinter-2500-cargo-144.json",
       "models": [
         {
           "model": "Sprinter 2500 Cargo 144",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -1590,12 +1718,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "EQE500",
-      "count": 2,
+      "count": 5,
       "file": "inventory/used-mercedes-benz-eqe500.json",
       "models": [
         {
           "model": "EQE500",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -1604,12 +1732,12 @@
       "make": "mercedes-benz",
       "model": "G63 AMG",
       "shard": "part1",
-      "count": 29,
+      "count": 26,
       "file": "inventory/used-mercedes-benz-g63-amg-part1.json",
       "models": [
         {
           "model": "G63 AMG",
-          "count": 29
+          "count": 26
         }
       ]
     },
@@ -1618,12 +1746,12 @@
       "make": "mercedes-benz",
       "model": "G63 AMG",
       "shard": "part2",
-      "count": 29,
+      "count": 26,
       "file": "inventory/used-mercedes-benz-g63-amg-part2.json",
       "models": [
         {
           "model": "G63 AMG",
-          "count": 29
+          "count": 26
         }
       ]
     },
@@ -1632,12 +1760,12 @@
       "make": "mercedes-benz",
       "model": "G63 AMG",
       "shard": "part3",
-      "count": 29,
+      "count": 26,
       "file": "inventory/used-mercedes-benz-g63-amg-part3.json",
       "models": [
         {
           "model": "G63 AMG",
-          "count": 29
+          "count": 26
         }
       ]
     },
@@ -1646,12 +1774,26 @@
       "make": "mercedes-benz",
       "model": "G63 AMG",
       "shard": "part4",
-      "count": 27,
+      "count": 26,
       "file": "inventory/used-mercedes-benz-g63-amg-part4.json",
       "models": [
         {
           "model": "G63 AMG",
-          "count": 27
+          "count": 26
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "G63 AMG",
+      "shard": "part5",
+      "count": 25,
+      "file": "inventory/used-mercedes-benz-g63-amg-part5.json",
+      "models": [
+        {
+          "model": "G63 AMG",
+          "count": 25
         }
       ]
     },
@@ -1659,12 +1801,27 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLE53",
-      "count": 30,
-      "file": "inventory/used-mercedes-benz-gle53.json",
+      "shard": "part1",
+      "count": 21,
+      "file": "inventory/used-mercedes-benz-gle53-part1.json",
       "models": [
         {
           "model": "GLE53",
-          "count": 30
+          "count": 21
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLE53",
+      "shard": "part2",
+      "count": 20,
+      "file": "inventory/used-mercedes-benz-gle53-part2.json",
+      "models": [
+        {
+          "model": "GLE53",
+          "count": 20
         }
       ]
     },
@@ -1685,12 +1842,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "C63 S AMG",
-      "count": 11,
+      "count": 13,
       "file": "inventory/used-mercedes-benz-c63-s-amg.json",
       "models": [
         {
           "model": "C63 S AMG",
-          "count": 11
+          "count": 13
         }
       ]
     },
@@ -1698,12 +1855,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "E53",
-      "count": 2,
+      "count": 5,
       "file": "inventory/used-mercedes-benz-e53.json",
       "models": [
         {
           "model": "E53",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -1711,13 +1868,13 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "CLE300",
-      "shard": "Lower Mainland",
-      "count": 27,
-      "file": "inventory/used-mercedes-benz-cle300-lower-mainland.json",
+      "shard": "part1",
+      "count": 17,
+      "file": "inventory/used-mercedes-benz-cle300-part1.json",
       "models": [
         {
           "model": "CLE300",
-          "count": 27
+          "count": 17
         }
       ]
     },
@@ -1725,13 +1882,13 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "CLE300",
-      "shard": "sin-region",
-      "count": 3,
-      "file": "inventory/used-mercedes-benz-cle300-sin-region.json",
+      "shard": "part2",
+      "count": 16,
+      "file": "inventory/used-mercedes-benz-cle300-part2.json",
       "models": [
         {
           "model": "CLE300",
-          "count": 3
+          "count": 16
         }
       ]
     },
@@ -1739,12 +1896,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "S63 AMG",
-      "count": 24,
+      "count": 28,
       "file": "inventory/used-mercedes-benz-s63-amg.json",
       "models": [
         {
           "model": "S63 AMG",
-          "count": 24
+          "count": 28
         }
       ]
     },
@@ -1791,12 +1948,25 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "CLE450",
-      "count": 2,
+      "count": 5,
       "file": "inventory/used-mercedes-benz-cle450.json",
       "models": [
         {
           "model": "CLE450",
-          "count": 2
+          "count": 5
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "EQS450",
+      "count": 3,
+      "file": "inventory/used-mercedes-benz-eqs450.json",
+      "models": [
+        {
+          "model": "EQS450",
+          "count": 3
         }
       ]
     },
@@ -1804,12 +1974,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "EQE AMG",
-      "count": 2,
+      "count": 5,
       "file": "inventory/used-mercedes-benz-eqe-amg.json",
       "models": [
         {
           "model": "EQE AMG",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -1829,26 +1999,39 @@
     {
       "condition": "used",
       "make": "mercedes-benz",
-      "model": "CLE53 AMG",
-      "count": 16,
-      "file": "inventory/used-mercedes-benz-cle53-amg.json",
+      "model": "GLE63 S",
+      "count": 26,
+      "file": "inventory/used-mercedes-benz-gle63-s.json",
       "models": [
         {
-          "model": "CLE53 AMG",
-          "count": 16
+          "model": "GLE63 S",
+          "count": 26
         }
       ]
     },
     {
       "condition": "used",
       "make": "mercedes-benz",
-      "model": "GLE63 S",
-      "count": 22,
-      "file": "inventory/used-mercedes-benz-gle63-s.json",
+      "model": "CLE53 AMG",
+      "count": 19,
+      "file": "inventory/used-mercedes-benz-cle53-amg.json",
       "models": [
         {
-          "model": "GLE63 S",
-          "count": 22
+          "model": "CLE53 AMG",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLE63",
+      "count": 9,
+      "file": "inventory/used-mercedes-benz-gle63.json",
+      "models": [
+        {
+          "model": "GLE63",
+          "count": 9
         }
       ]
     },
@@ -1856,12 +2039,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "EQS AMG",
-      "count": 2,
+      "count": 5,
       "file": "inventory/used-mercedes-benz-eqs-amg.json",
       "models": [
         {
           "model": "EQS AMG",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -1895,12 +2078,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "AMG GT53",
-      "count": 21,
+      "count": 19,
       "file": "inventory/used-mercedes-benz-amg-gt53.json",
       "models": [
         {
           "model": "AMG GT53",
-          "count": 21
+          "count": 19
         }
       ]
     },
@@ -1948,13 +2131,13 @@
     {
       "condition": "used",
       "make": "mercedes-benz",
-      "model": "GLE63",
-      "count": 3,
-      "file": "inventory/used-mercedes-benz-gle63.json",
+      "model": "GLS-Class",
+      "count": 2,
+      "file": "inventory/used-mercedes-benz-gls-class.json",
       "models": [
         {
-          "model": "GLE63",
-          "count": 3
+          "model": "GLS-Class",
+          "count": 2
         }
       ]
     },
@@ -1975,12 +2158,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "G65 AMG",
-      "count": 13,
+      "count": 18,
       "file": "inventory/used-mercedes-benz-g65-amg.json",
       "models": [
         {
           "model": "G65 AMG",
-          "count": 13
+          "count": 18
         }
       ]
     },
@@ -1989,12 +2172,12 @@
       "make": "mercedes-benz",
       "model": "G550",
       "shard": "part1",
-      "count": 26,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-g550-part1.json",
       "models": [
         {
           "model": "G550",
-          "count": 26
+          "count": 25
         }
       ]
     },
@@ -2003,12 +2186,12 @@
       "make": "mercedes-benz",
       "model": "G550",
       "shard": "part2",
-      "count": 26,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-g550-part2.json",
       "models": [
         {
           "model": "G550",
-          "count": 26
+          "count": 25
         }
       ]
     },
@@ -2017,12 +2200,12 @@
       "make": "mercedes-benz",
       "model": "G550",
       "shard": "part3",
-      "count": 24,
+      "count": 23,
       "file": "inventory/used-mercedes-benz-g550-part3.json",
       "models": [
         {
           "model": "G550",
-          "count": 24
+          "count": 23
         }
       ]
     },
@@ -2030,25 +2213,25 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "AMG GT55",
-      "count": 16,
+      "count": 19,
       "file": "inventory/used-mercedes-benz-amg-gt55.json",
       "models": [
         {
           "model": "AMG GT55",
-          "count": 16
+          "count": 19
         }
       ]
     },
     {
       "condition": "used",
       "make": "mercedes-benz",
-      "model": "GLS-Class",
-      "count": 1,
-      "file": "inventory/used-mercedes-benz-gls-class.json",
+      "model": "G-Class",
+      "count": 2,
+      "file": "inventory/used-mercedes-benz-g-class.json",
       "models": [
         {
-          "model": "GLS-Class",
-          "count": 1
+          "model": "G-Class",
+          "count": 2
         }
       ]
     },
@@ -2056,12 +2239,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "G580e",
-      "count": 25,
+      "count": 24,
       "file": "inventory/used-mercedes-benz-g580e.json",
       "models": [
         {
           "model": "G580e",
-          "count": 25
+          "count": 24
         }
       ]
     },
@@ -2082,12 +2265,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "CLA250 4MATIC",
-      "count": 32,
+      "count": 31,
       "file": "inventory/used-mercedes-benz-cla250-4matic.json",
       "models": [
         {
           "model": "CLA250 4MATIC",
-          "count": 32
+          "count": 31
         }
       ]
     },
@@ -2136,12 +2319,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLE350 4MATIC",
-      "count": 22,
+      "count": 21,
       "file": "inventory/used-mercedes-benz-gle350-4matic.json",
       "models": [
         {
           "model": "GLE350 4MATIC",
-          "count": 22
+          "count": 21
         }
       ]
     },
@@ -2149,12 +2332,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLS63 AMG 4MATIC+",
-      "count": 15,
+      "count": 20,
       "file": "inventory/used-mercedes-benz-gls63-amg-4matic.json",
       "models": [
         {
           "model": "GLS63 AMG 4MATIC+",
-          "count": 15
+          "count": 20
         }
       ]
     },
@@ -2162,37 +2345,11 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "C300 4MATIC Cabriolet",
-      "count": 25,
+      "count": 24,
       "file": "inventory/used-mercedes-benz-c300-4matic-cabriolet.json",
       "models": [
         {
           "model": "C300 4MATIC Cabriolet",
-          "count": 25
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "GLB250 4MATIC",
-      "count": 30,
-      "file": "inventory/used-mercedes-benz-glb250-4matic.json",
-      "models": [
-        {
-          "model": "GLB250 4MATIC",
-          "count": 30
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "GLE450 4MATIC",
-      "count": 24,
-      "file": "inventory/used-mercedes-benz-gle450-4matic.json",
-      "models": [
-        {
-          "model": "GLE450 4MATIC",
           "count": 24
         }
       ]
@@ -2200,13 +2357,39 @@
     {
       "condition": "used",
       "make": "mercedes-benz",
+      "model": "GLB250 4MATIC",
+      "count": 33,
+      "file": "inventory/used-mercedes-benz-glb250-4matic.json",
+      "models": [
+        {
+          "model": "GLB250 4MATIC",
+          "count": 33
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLE450 4MATIC",
+      "count": 25,
+      "file": "inventory/used-mercedes-benz-gle450-4matic.json",
+      "models": [
+        {
+          "model": "GLE450 4MATIC",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
       "model": "GLE63 S 4MATIC+",
-      "count": 35,
+      "count": 33,
       "file": "inventory/used-mercedes-benz-gle63-s-4matic.json",
       "models": [
         {
           "model": "GLE63 S 4MATIC+",
-          "count": 35
+          "count": 33
         }
       ]
     },
@@ -2227,12 +2410,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLC63 AMG S E Performance 4MATIC+",
-      "count": 11,
+      "count": 10,
       "file": "inventory/used-mercedes-benz-glc63-amg-s-e-performance-4matic.json",
       "models": [
         {
           "model": "GLC63 AMG S E Performance 4MATIC+",
-          "count": 11
+          "count": 10
         }
       ]
     },
@@ -2253,12 +2436,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLE53 4MATIC+",
-      "count": 22,
+      "count": 23,
       "file": "inventory/used-mercedes-benz-gle53-4matic.json",
       "models": [
         {
           "model": "GLE53 4MATIC+",
-          "count": 22
+          "count": 23
         }
       ]
     },
@@ -2266,12 +2449,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "C43 AMG 4MATIC",
-      "count": 15,
+      "count": 18,
       "file": "inventory/used-mercedes-benz-c43-amg-4matic.json",
       "models": [
         {
           "model": "C43 AMG 4MATIC",
-          "count": 15
+          "count": 18
         }
       ]
     },
@@ -2292,12 +2475,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLA250 4MATIC",
-      "count": 26,
+      "count": 25,
       "file": "inventory/used-mercedes-benz-gla250-4matic.json",
       "models": [
         {
           "model": "GLA250 4MATIC",
-          "count": 26
+          "count": 25
         }
       ]
     },
@@ -2305,12 +2488,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "GLC43 AMG 4MATIC",
-      "count": 16,
+      "count": 19,
       "file": "inventory/used-mercedes-benz-glc43-amg-4matic.json",
       "models": [
         {
           "model": "GLC43 AMG 4MATIC",
-          "count": 16
+          "count": 19
         }
       ]
     },
@@ -2383,12 +2566,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "C300 4MATIC",
-      "count": 2,
+      "count": 5,
       "file": "inventory/used-mercedes-benz-c300-4matic.json",
       "models": [
         {
           "model": "C300 4MATIC",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -2396,12 +2579,12 @@
       "condition": "used",
       "make": "mercedes-benz",
       "model": "EQS580 4MATIC",
-      "count": 2,
+      "count": 5,
       "file": "inventory/used-mercedes-benz-eqs580-4matic.json",
       "models": [
         {
           "model": "EQS580 4MATIC",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -2414,6 +2597,32 @@
       "models": [
         {
           "model": "GLE400 4MATIC",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "AMG GT53 4MATIC+ Coupe (4-door)",
+      "count": 4,
+      "file": "inventory/used-mercedes-benz-amg-gt53-4matic-coupe-4-door.json",
+      "models": [
+        {
+          "model": "AMG GT53 4MATIC+ Coupe (4-door)",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "CLK-Class Convertible",
+      "count": 2,
+      "file": "inventory/used-mercedes-benz-clk-class-convertible.json",
+      "models": [
+        {
+          "model": "CLK-Class Convertible",
           "count": 2
         }
       ]
@@ -2434,58 +2643,6 @@
     {
       "condition": "used",
       "make": "mercedes-benz",
-      "model": "C 43 AMG",
-      "count": 1,
-      "file": "inventory/used-mercedes-benz-c-43-amg.json",
-      "models": [
-        {
-          "model": "C 43 AMG",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "GLB 35 AMG",
-      "count": 2,
-      "file": "inventory/used-mercedes-benz-glb-35-amg.json",
-      "models": [
-        {
-          "model": "GLB 35 AMG",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "GLC 43 AMG",
-      "count": 3,
-      "file": "inventory/used-mercedes-benz-glc-43-amg.json",
-      "models": [
-        {
-          "model": "GLC 43 AMG",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "GLE 450",
-      "count": 4,
-      "file": "inventory/used-mercedes-benz-gle-450.json",
-      "models": [
-        {
-          "model": "GLE 450",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
       "model": "SL-Class",
       "count": 1,
       "file": "inventory/used-mercedes-benz-sl-class.json",
@@ -2493,6 +2650,58 @@
         {
           "model": "SL-Class",
           "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLE 450",
+      "count": 6,
+      "file": "inventory/used-mercedes-benz-gle-450.json",
+      "models": [
+        {
+          "model": "GLE 450",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLC 350e",
+      "count": 2,
+      "file": "inventory/used-mercedes-benz-glc-350e.json",
+      "models": [
+        {
+          "model": "GLC 350e",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLE-Class",
+      "count": 1,
+      "file": "inventory/used-mercedes-benz-gle-class.json",
+      "models": [
+        {
+          "model": "GLE-Class",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "Sprinter 2500",
+      "count": 2,
+      "file": "inventory/used-mercedes-benz-sprinter-2500.json",
+      "models": [
+        {
+          "model": "Sprinter 2500",
+          "count": 2
         }
       ]
     },
@@ -2518,32 +2727,6 @@
       "models": [
         {
           "model": "AMG GLE 53",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "G 63",
-      "count": 1,
-      "file": "inventory/used-mercedes-benz-g-63.json",
-      "models": [
-        {
-          "model": "G 63",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "AMG GT",
-      "count": 1,
-      "file": "inventory/used-mercedes-benz-amg-gt.json",
-      "models": [
-        {
-          "model": "AMG GT",
           "count": 1
         }
       ]
@@ -2603,6 +2786,19 @@
     {
       "condition": "used",
       "make": "mercedes-benz",
+      "model": "GLC 43 AMG",
+      "count": 2,
+      "file": "inventory/used-mercedes-benz-glc-43-amg.json",
+      "models": [
+        {
+          "model": "GLC 43 AMG",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
       "model": "SLC 300",
       "count": 2,
       "file": "inventory/used-mercedes-benz-slc-300.json",
@@ -2610,6 +2806,19 @@
         {
           "model": "SLC 300",
           "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mercedes-benz",
+      "model": "GLB 35 AMG",
+      "count": 1,
+      "file": "inventory/used-mercedes-benz-glb-35-amg.json",
+      "models": [
+        {
+          "model": "GLB 35 AMG",
+          "count": 1
         }
       ]
     },
@@ -2720,19 +2929,6 @@
     {
       "condition": "used",
       "make": "mercedes-benz",
-      "model": "GLC 350e",
-      "count": 1,
-      "file": "inventory/used-mercedes-benz-glc-350e.json",
-      "models": [
-        {
-          "model": "GLC 350e",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
       "model": "S 63 AMG",
       "count": 1,
       "file": "inventory/used-mercedes-benz-s-63-amg.json",
@@ -2759,38 +2955,12 @@
     {
       "condition": "used",
       "make": "mercedes-benz",
-      "model": "CLK-Class Convertible",
+      "model": "G-Class Wagon 5 Door",
       "count": 1,
-      "file": "inventory/used-mercedes-benz-clk-class-convertible.json",
+      "file": "inventory/used-mercedes-benz-g-class-wagon-5-door.json",
       "models": [
         {
-          "model": "CLK-Class Convertible",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "G-Class",
-      "count": 2,
-      "file": "inventory/used-mercedes-benz-g-class.json",
-      "models": [
-        {
-          "model": "G-Class",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "CLA Sedan CLA 250",
-      "count": 1,
-      "file": "inventory/used-mercedes-benz-cla-sedan-cla-250.json",
-      "models": [
-        {
-          "model": "CLA Sedan CLA 250",
+          "model": "G-Class Wagon 5 Door",
           "count": 1
         }
       ]
@@ -2804,19 +2974,6 @@
       "models": [
         {
           "model": "CLA Coupe CLA 250",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mercedes-benz",
-      "model": "AMG GT53 4MATIC+ Coupe (4-door)",
-      "count": 1,
-      "file": "inventory/used-mercedes-benz-amg-gt53-4matic-coupe-4-door.json",
-      "models": [
-        {
-          "model": "AMG GT53 4MATIC+ Coupe (4-door)",
           "count": 1
         }
       ]

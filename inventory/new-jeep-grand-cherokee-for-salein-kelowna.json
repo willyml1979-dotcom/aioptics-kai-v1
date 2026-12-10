@@ -1,9 +1,32 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 2,
   "vehicles": [
+    {
+      "pub_id": "kelowna-chrysler-dodge-ltd-1c4rjhar8tc202491",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Grand Cherokee for salein Kelowna",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "new",
+      "price_cad": 64975.0,
+      "price_note": null,
+      "dealer_id": "kelowna-chrysler-dodge-ltd",
+      "vin": "1C4RJHAR8TC202491",
+      "stock": "NUMBER",
+      "listing_url": "https://www.kelownachrysler.com/new/inventory/2026-Jeep-Grand_Cherokee.html",
+      "dealer_url": "https://www.kelownachrysler.com/new/inventory/2026-Jeep-Grand_Cherokee.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T03:11:42",
+      "snapshot": "2026-12-10T03:14:39",
+      "go_url": "https://carwhisper.ca/go/kelowna-chrysler-dodge-ltd-1c4rjhar8tc202491",
+      "region": "Okanagan",
+      "city": "Kelowna",
+      "province": "BC",
+      "dealer_name": "Kelowna Chrysler Dodge Ltd."
+    },
     {
       "pub_id": "okanagan-chrysler-dodge-jeep-ram-1c4rjhar2vc554257",
       "year": 2027,
@@ -27,29 +50,6 @@
       "city": "Kelowna",
       "province": "BC",
       "dealer_name": "Okanagan Chrysler Dodge Jeep Ram"
-    },
-    {
-      "pub_id": "kelowna-chrysler-dodge-ltd-1c4rjhar7t8579185",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Grand Cherokee for salein Kelowna",
-      "propulsion": "unknown",
-      "propulsion_source": null,
-      "condition": "new",
-      "price_cad": 89180.0,
-      "price_note": null,
-      "dealer_id": "kelowna-chrysler-dodge-ltd",
-      "vin": "1C4RJHAR7T8579185",
-      "stock": "NUMBER",
-      "listing_url": "https://www.kelownachrysler.com/new/inventory/2026-Jeep-Grand_Cherokee.html",
-      "dealer_url": "https://www.kelownachrysler.com/new/inventory/2026-Jeep-Grand_Cherokee.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-16T23:37:08",
-      "snapshot": "2026-11-18T14:59:16",
-      "go_url": "https://carwhisper.ca/go/kelowna-chrysler-dodge-ltd-1c4rjhar7t8579185",
-      "region": "Okanagan",
-      "city": "Kelowna",
-      "province": "BC",
-      "dealer_name": "Kelowna Chrysler Dodge Ltd."
     }
   ]
 }

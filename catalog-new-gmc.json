@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
   "condition": "new",
   "make": "gmc",
   "files": [
@@ -8,12 +8,12 @@
       "make": "gmc",
       "model": "Terrain",
       "shard": "Kootenays",
-      "count": 6,
+      "count": 7,
       "file": "inventory/new-gmc-terrain-kootenays.json",
       "models": [
         {
           "model": "Terrain",
-          "count": 6
+          "count": 7
         }
       ]
     },
@@ -50,12 +50,12 @@
       "make": "gmc",
       "model": "Terrain",
       "shard": "Okanagan",
-      "count": 15,
+      "count": 18,
       "file": "inventory/new-gmc-terrain-okanagan.json",
       "models": [
         {
           "model": "Terrain",
-          "count": 15
+          "count": 18
         }
       ]
     },
@@ -190,12 +190,12 @@
       "make": "gmc",
       "model": "Sierra 1500",
       "shard": "part8",
-      "count": 26,
+      "count": 24,
       "file": "inventory/new-gmc-sierra-1500-part8.json",
       "models": [
         {
           "model": "Sierra 1500",
-          "count": 26
+          "count": 24
         }
       ]
     },
@@ -232,25 +232,12 @@
       "make": "gmc",
       "model": "Canyon",
       "shard": "part3",
-      "count": 22,
+      "count": 23,
       "file": "inventory/new-gmc-canyon-part3.json",
       "models": [
         {
           "model": "Canyon",
-          "count": 22
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "gmc",
-      "model": "Sierra 1500 Regular Cab Standard Box 2-Wheel Drive Pro",
-      "count": 1,
-      "file": "inventory/new-gmc-sierra-1500-regular-cab-standard-box-2-wheel-drive-pro.json",
-      "models": [
-        {
-          "model": "Sierra 1500 Regular Cab Standard Box 2-Wheel Drive Pro",
-          "count": 1
+          "count": 23
         }
       ]
     },
@@ -259,12 +246,12 @@
       "make": "gmc",
       "model": "Acadia",
       "shard": "Kootenays",
-      "count": 6,
+      "count": 7,
       "file": "inventory/new-gmc-acadia-kootenays.json",
       "models": [
         {
           "model": "Acadia",
-          "count": 6
+          "count": 7
         }
       ]
     },
@@ -341,26 +328,13 @@
     {
       "condition": "new",
       "make": "gmc",
-      "model": "Acadia AWD Elevation",
-      "count": 1,
-      "file": "inventory/new-gmc-acadia-awd-elevation.json",
-      "models": [
-        {
-          "model": "Acadia AWD Elevation",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "gmc",
       "model": "Sierra 2500HD",
-      "count": 10,
+      "count": 14,
       "file": "inventory/new-gmc-sierra-2500hd.json",
       "models": [
         {
           "model": "Sierra 2500HD",
-          "count": 10
+          "count": 14
         }
       ]
     },
@@ -439,12 +413,12 @@
       "make": "gmc",
       "model": "Sierra 3500HD",
       "shard": "part6",
-      "count": 25,
+      "count": 28,
       "file": "inventory/new-gmc-sierra-3500hd-part6.json",
       "models": [
         {
           "model": "Sierra 3500HD",
-          "count": 25
+          "count": 28
         }
       ]
     },
@@ -452,25 +426,12 @@
       "condition": "new",
       "make": "gmc",
       "model": "Sierra",
-      "count": 9,
+      "count": 10,
       "file": "inventory/new-gmc-sierra.json",
       "models": [
         {
           "model": "Sierra",
-          "count": 9
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "gmc",
-      "model": "Sierra 3500 HD",
-      "count": 13,
-      "file": "inventory/new-gmc-sierra-3500-hd.json",
-      "models": [
-        {
-          "model": "Sierra 3500 HD",
-          "count": 13
+          "count": 10
         }
       ]
     },
@@ -479,12 +440,12 @@
       "make": "gmc",
       "model": "Yukon",
       "shard": "Kootenays",
-      "count": 1,
+      "count": 2,
       "file": "inventory/new-gmc-yukon-kootenays.json",
       "models": [
         {
           "model": "Yukon",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -561,27 +522,14 @@
     {
       "condition": "new",
       "make": "gmc",
-      "model": "Yukon 4WD 4dr Elevation",
-      "count": 1,
-      "file": "inventory/new-gmc-yukon-4wd-4dr-elevation.json",
-      "models": [
-        {
-          "model": "Yukon 4WD 4dr Elevation",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "gmc",
       "model": "Yukon XL",
       "shard": "Kootenays",
-      "count": 1,
+      "count": 2,
       "file": "inventory/new-gmc-yukon-xl-kootenays.json",
       "models": [
         {
           "model": "Yukon XL",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -618,12 +566,12 @@
       "make": "gmc",
       "model": "Yukon XL",
       "shard": "Okanagan",
-      "count": 9,
+      "count": 10,
       "file": "inventory/new-gmc-yukon-xl-okanagan.json",
       "models": [
         {
           "model": "Yukon XL",
-          "count": 9
+          "count": 10
         }
       ]
     },
@@ -652,19 +600,6 @@
         {
           "model": "Yukon XL",
           "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "gmc",
-      "model": "Yukon XL 4WD 4dr Elevation",
-      "count": 1,
-      "file": "inventory/new-gmc-yukon-xl-4wd-4dr-elevation.json",
-      "models": [
-        {
-          "model": "Yukon XL 4WD 4dr Elevation",
-          "count": 1
         }
       ]
     },
@@ -717,6 +652,19 @@
         {
           "model": "Savana Cargo 3500",
           "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "gmc",
+      "model": "Sierra 3500 HD",
+      "count": 12,
+      "file": "inventory/new-gmc-sierra-3500-hd.json",
+      "models": [
+        {
+          "model": "Sierra 3500 HD",
+          "count": 12
         }
       ]
     },
@@ -789,12 +737,12 @@
       "condition": "new",
       "make": "gmc",
       "model": "Sierra 3500HD CC",
-      "count": 3,
+      "count": 1,
       "file": "inventory/new-gmc-sierra-3500hd-cc.json",
       "models": [
         {
           "model": "Sierra 3500HD CC",
-          "count": 3
+          "count": 1
         }
       ]
     },

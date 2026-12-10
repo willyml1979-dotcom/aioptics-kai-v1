@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 3,
+  "count": 4,
   "vehicles": [
     {
       "pub_id": "marine-chrysler-dodge-jeep-ltd-zacpdfcw9r3a19876",
@@ -81,11 +81,37 @@
       "listing_url": "https://www.chnissan.com/vehicles/2024/dodge/hornet-phev/strathmore/ab/71284182/?sale_class=used",
       "dealer_url": "https://www.chnissan.com/vehicles/2024/dodge/hornet-phev/strathmore/ab/71284182/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-16T17:24:03",
-      "snapshot": "2026-11-18T13:51:39",
+      "snapshot": "2026-12-10T00:42:06",
       "go_url": "https://carwhisper.ca/go/country-hills-nissan-zacpdfcw8r3a24857",
       "city": null,
       "province": "AB",
       "dealer_name": "Country Hills Nissan"
+    },
+    {
+      "pub_id": "red-deer-nissan-zacpdfcw0r3a13593",
+      "year": 2024,
+      "make": "Dodge",
+      "model": "Hornet PHEV",
+      "propulsion": "plug-in hybrid",
+      "propulsion_source": "model_trim_name",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 49634,
+      "price_cad": 33478.0,
+      "price_note": null,
+      "color": "Red",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/b33150ea-f9ef-46fd-b9ff-e7ef90ce4cc2_bd6e748a-129c-42e5-9567-7654ea735645.jpg",
+      "dealer_id": "red-deer-nissan",
+      "vin": "ZACPDFCW0R3A13593",
+      "stock": "EN27757",
+      "listing_url": "https://www.reddeernissan.com/vehicles/2024/dodge/hornet-phev/red-deer/ab/ad14127532/?sale_class=used",
+      "dealer_url": "https://www.reddeernissan.com/vehicles/2024/dodge/hornet-phev/red-deer/ab/ad14127532/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T04:27:16",
+      "snapshot": "2026-12-10T04:31:15",
+      "go_url": "https://carwhisper.ca/go/red-deer-nissan-zacpdfcw0r3a13593",
+      "city": null,
+      "province": "AB",
+      "dealer_name": "Red Deer Nissan"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
   "condition": "new",
   "make": "land-rover",
   "files": [
@@ -7,12 +7,12 @@
       "condition": "new",
       "make": "land-rover",
       "model": "Range Rover Evoque",
-      "count": 11,
+      "count": 10,
       "file": "inventory/new-land-rover-range-rover-evoque.json",
       "models": [
         {
           "model": "Range Rover Evoque",
-          "count": 11
+          "count": 10
         }
       ]
     },
@@ -20,12 +20,12 @@
       "condition": "new",
       "make": "land-rover",
       "model": "Range Rover Velar",
-      "count": 28,
+      "count": 26,
       "file": "inventory/new-land-rover-range-rover-velar.json",
       "models": [
         {
           "model": "Range Rover Velar",
-          "count": 28
+          "count": 26
         }
       ]
     },
@@ -62,8 +62,22 @@
       "make": "land-rover",
       "model": "Defender",
       "shard": "part3",
-      "count": 25,
+      "count": 26,
       "file": "inventory/new-land-rover-defender-part3.json",
+      "models": [
+        {
+          "model": "Defender",
+          "count": 26
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "land-rover",
+      "model": "Defender",
+      "shard": "part4",
+      "count": 25,
+      "file": "inventory/new-land-rover-defender-part4.json",
       "models": [
         {
           "model": "Defender",
@@ -75,12 +89,12 @@
       "condition": "new",
       "make": "land-rover",
       "model": "Discovery Mild Hybrid",
-      "count": 1,
+      "count": 3,
       "file": "inventory/new-land-rover-discovery-mild-hybrid.json",
       "models": [
         {
           "model": "Discovery Mild Hybrid",
-          "count": 1
+          "count": 3
         }
       ]
     },
@@ -103,12 +117,12 @@
       "make": "land-rover",
       "model": "Range Rover Sport",
       "shard": "Okanagan",
-      "count": 10,
+      "count": 7,
       "file": "inventory/new-land-rover-range-rover-sport-okanagan.json",
       "models": [
         {
           "model": "Range Rover Sport",
-          "count": 10
+          "count": 7
         }
       ]
     },
@@ -145,12 +159,12 @@
       "make": "land-rover",
       "model": "Range Rover Sport Mild Hybrid",
       "shard": "part1",
-      "count": 18,
+      "count": 20,
       "file": "inventory/new-land-rover-range-rover-sport-mild-hybrid-part1.json",
       "models": [
         {
           "model": "Range Rover Sport Mild Hybrid",
-          "count": 18
+          "count": 20
         }
       ]
     },
@@ -159,12 +173,12 @@
       "make": "land-rover",
       "model": "Range Rover Sport Mild Hybrid",
       "shard": "part2",
-      "count": 18,
+      "count": 20,
       "file": "inventory/new-land-rover-range-rover-sport-mild-hybrid-part2.json",
       "models": [
         {
           "model": "Range Rover Sport Mild Hybrid",
-          "count": 18
+          "count": 20
         }
       ]
     },
@@ -173,12 +187,25 @@
       "make": "land-rover",
       "model": "Range Rover Sport Mild Hybrid",
       "shard": "part3",
-      "count": 18,
+      "count": 19,
       "file": "inventory/new-land-rover-range-rover-sport-mild-hybrid-part3.json",
       "models": [
         {
           "model": "Range Rover Sport Mild Hybrid",
-          "count": 18
+          "count": 19
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "land-rover",
+      "model": "Range Rover Sport Plug-in Hybrid",
+      "count": 2,
+      "file": "inventory/new-land-rover-range-rover-sport-plug-in-hybrid.json",
+      "models": [
+        {
+          "model": "Range Rover Sport Plug-in Hybrid",
+          "count": 2
         }
       ]
     },
@@ -186,12 +213,27 @@
       "condition": "new",
       "make": "land-rover",
       "model": "Range Rover Mild Hybrid",
-      "count": 8,
-      "file": "inventory/new-land-rover-range-rover-mild-hybrid.json",
+      "shard": "part1",
+      "count": 20,
+      "file": "inventory/new-land-rover-range-rover-mild-hybrid-part1.json",
       "models": [
         {
           "model": "Range Rover Mild Hybrid",
-          "count": 8
+          "count": 20
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "land-rover",
+      "model": "Range Rover Mild Hybrid",
+      "shard": "part2",
+      "count": 19,
+      "file": "inventory/new-land-rover-range-rover-mild-hybrid-part2.json",
+      "models": [
+        {
+          "model": "Range Rover Mild Hybrid",
+          "count": 19
         }
       ]
     },
@@ -225,12 +267,12 @@
       "condition": "new",
       "make": "land-rover",
       "model": "Range Rover",
-      "count": 16,
+      "count": 12,
       "file": "inventory/new-land-rover-range-rover.json",
       "models": [
         {
           "model": "Range Rover",
-          "count": 16
+          "count": 12
         }
       ]
     },

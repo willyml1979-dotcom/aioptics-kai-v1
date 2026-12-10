@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 3,
+  "count": 4,
   "vehicles": [
     {
       "pub_id": "victoria-hyundai-1gtg6cen4h1295743",
@@ -57,6 +57,35 @@
       "city": "Duncan",
       "province": "BC",
       "dealer_name": "Discovery Honda"
+    },
+    {
+      "pub_id": "island-chevrolet-buick-gmc-1gtp6fek9r1277814",
+      "year": 2024,
+      "make": "GMC",
+      "model": "Canyon",
+      "body_type": "truck",
+      "drivetrain": "4WD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 58805,
+      "price_cad": 53888.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/957a065c-04a0-4578-bf1e-ced6fec9bb7a_abc5c1c2-dc0a-4bb9-8715-36aa7310c5d0.jpg",
+      "dealer_id": "island-chevrolet-buick-gmc",
+      "vin": "1GTP6FEK9R1277814",
+      "stock": "N484680",
+      "listing_url": "https://www.islandgm.com/vehicles/2024/gmc/canyon/duncan/bc/ad14148207/?sale_class=used",
+      "dealer_url": "https://www.islandgm.com/vehicles/2024/gmc/canyon/duncan/bc/ad14148207/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T23:19:44",
+      "snapshot": "2026-12-09T23:22:36",
+      "go_url": "https://carwhisper.ca/go/island-chevrolet-buick-gmc-1gtp6fek9r1277814",
+      "region": "Vancouver Island",
+      "city": "Duncan",
+      "province": "BC",
+      "dealer_name": "Island Chevrolet Buick GMC"
     },
     {
       "pub_id": "tyee-chevrolet-buick-gmc-ltd-1gtp6eek0r1209931",

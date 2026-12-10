@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 12,
+  "count": 10,
   "vehicles": [
     {
       "pub_id": "acura-of-langley-3gpkhzrj6rs501819",
@@ -275,36 +275,6 @@
       "dealer_name": "North Shore Honda"
     },
     {
-      "pub_id": "north-vancouver-nissan-infiniti-north-vancouver-3gpkhzrj6rs501819",
-      "year": 2024,
-      "make": "Honda",
-      "model": "Prologue",
-      "trim": "Touring AWD",
-      "body_type": "suv",
-      "drivetrain": "4WD",
-      "propulsion": "electric",
-      "propulsion_source": "description",
-      "propulsion_confidence": "medium",
-      "condition": "used",
-      "odometer_km": 21506,
-      "price_cad": 39999.0,
-      "price_note": null,
-      "color": "black",
-      "photo_url": "https://img.sm360.ca/images/inventory/dilawri-vancouver-honda/honda/prologue/2024/38137393/38137393_03446_249949642e726f71a8acb40113c2f68e.jpeg",
-      "dealer_id": "north-vancouver-nissan-infiniti-north-vancouver",
-      "vin": "3GPKHZRJ6RS501819",
-      "stock": "H26672A",
-      "listing_url": "https://www.northvancouvernissan.ca/en/used-inventory/honda/prologue/2024-honda-prologue-id38137393",
-      "dealer_url": "https://www.northvancouvernissan.ca/en/used-inventory/honda/prologue/2024-honda-prologue-id38137393?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-10-22T04:13:35",
-      "snapshot": "2026-11-18T14:42:08",
-      "go_url": "https://carwhisper.ca/go/north-vancouver-nissan-infiniti-north-vancouver-3gpkhzrj6rs501819",
-      "region": "Lower Mainland",
-      "city": "North Vancouver",
-      "province": "BC",
-      "dealer_name": "North Vancouver Nissan / Infiniti North Vancouver"
-    },
-    {
       "pub_id": "southside-nissan-ltd-3gpkhzrj6rs501819",
       "year": 2024,
       "make": "Honda",
@@ -333,34 +303,6 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Southside Nissan Ltd."
-    },
-    {
-      "pub_id": "jonker-honda-3gpkhzrj3rs503530",
-      "year": 2024,
-      "make": "Honda",
-      "model": "Prologue",
-      "drivetrain": "AWD",
-      "propulsion": "electric",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "used",
-      "odometer_km": 25115,
-      "price_cad": 42999.0,
-      "price_note": null,
-      "color": "Black",
-      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/871f3594-564c-45c2-9e1b-3f0cefa2021c_8e43a98d-d38e-45fb-bb53-0d786f85605b.jpg",
-      "dealer_id": "jonker-honda",
-      "vin": "3GPKHZRJ3RS503530",
-      "stock": "HI8245E",
-      "listing_url": "https://www.langleyhonda.com/vehicles/2024/honda/prologue/surrey/bc/71400308/?sale_class=used",
-      "dealer_url": "https://www.langleyhonda.com/vehicles/2024/honda/prologue/surrey/bc/71400308/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-18T14:11:43",
-      "snapshot": "2026-11-18T14:11:48",
-      "go_url": "https://carwhisper.ca/go/jonker-honda-3gpkhzrj3rs503530",
-      "region": "Lower Mainland",
-      "city": "Surrey",
-      "province": "BC",
-      "dealer_name": "Jonker Honda"
     }
   ]
 }

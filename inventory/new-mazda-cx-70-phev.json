@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 28,
+  "count": 29,
   "vehicles": [
     {
       "pub_id": "applewood-mazda-surrey-jm3kjbhf2t1353050",
@@ -328,6 +328,34 @@
       "city": "Surrey",
       "province": "BC",
       "dealer_name": "Applewood Mazda Surrey"
+    },
+    {
+      "pub_id": "openroad-mazda-port-moody-jm3kjdha4t1218670",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-70 PHEV",
+      "trim": "GT AWD",
+      "drivetrain": "AWD",
+      "propulsion": "plug-in hybrid",
+      "propulsion_source": "model_trim_name",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 100,
+      "price_cad": 67852.5,
+      "price_note": null,
+      "color": "Jet Black Mica",
+      "dealer_id": "openroad-mazda-port-moody",
+      "vin": "JM3KJDHA4T1218670",
+      "stock": "10X7PT18670",
+      "listing_url": "https://openroadmazda.ca/new/2026-mazda-cx-70-phev-gt-awd/JM3KJDHA4T1218670",
+      "dealer_url": "https://openroadmazda.ca/new/2026-mazda-cx-70-phev-gt-awd/JM3KJDHA4T1218670?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T03:18:11",
+      "snapshot": "2026-12-10T03:25:31",
+      "go_url": "https://carwhisper.ca/go/openroad-mazda-port-moody-jm3kjdha4t1218670",
+      "region": "Lower Mainland",
+      "city": "Port Moody",
+      "province": "BC",
+      "dealer_name": "OpenRoad Mazda - Port Moody"
     },
     {
       "pub_id": "applewood-mazda-surrey-jm3kjehaxt1203287",

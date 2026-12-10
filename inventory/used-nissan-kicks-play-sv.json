@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 3,
+  "count": 4,
   "vehicles": [
     {
       "pub_id": "harris-kia-3n1cp5cv8sl476423",
@@ -77,6 +77,31 @@
       "city": "Nanaimo",
       "province": "BC",
       "dealer_name": "Harris Kia"
+    },
+    {
+      "pub_id": "laird-wheaton-gm-3n1cp5cvxsl494390",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Kicks Play SV",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "odometer_km": 32576,
+      "price_cad": null,
+      "price_note": "precio no publicado en la fuente",
+      "color": "Black",
+      "dealer_id": "laird-wheaton-gm",
+      "vin": "3N1CP5CVXSL494390",
+      "stock": "132155",
+      "listing_url": "https://www.lairdwheaton.com/vehicles/2025/nissan/kicks-play/nanaimo/bc/ad14191239/?sale_class=used",
+      "dealer_url": "https://www.lairdwheaton.com/vehicles/2025/nissan/kicks-play/nanaimo/bc/ad14191239/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T03:54:20",
+      "snapshot": "2026-12-10T03:56:53",
+      "go_url": "https://carwhisper.ca/go/laird-wheaton-gm-3n1cp5cvxsl494390",
+      "region": "Vancouver Island",
+      "city": "Nanaimo",
+      "province": "BC",
+      "dealer_name": "Laird Wheaton GM"
     }
   ]
 }

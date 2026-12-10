@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
   "condition": "new",
   "make": "bmw",
   "files": [
@@ -267,12 +267,12 @@
       "condition": "new",
       "make": "bmw",
       "model": "4 Series",
-      "count": 18,
+      "count": 21,
       "file": "inventory/new-bmw-4-series.json",
       "models": [
         {
           "model": "4 Series",
-          "count": 18
+          "count": 21
         }
       ]
     },
@@ -422,6 +422,19 @@
     {
       "condition": "new",
       "make": "bmw",
+      "model": "X5",
+      "count": 23,
+      "file": "inventory/new-bmw-x5.json",
+      "models": [
+        {
+          "model": "X5",
+          "count": 23
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "bmw",
       "model": "M2",
       "count": 9,
       "file": "inventory/new-bmw-m2.json",
@@ -507,19 +520,6 @@
         {
           "model": "iX",
           "count": 5
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "bmw",
-      "model": "X5",
-      "count": 22,
-      "file": "inventory/new-bmw-x5.json",
-      "models": [
-        {
-          "model": "X5",
-          "count": 22
         }
       ]
     },
@@ -748,12 +748,12 @@
       "condition": "new",
       "make": "bmw",
       "model": "7 Series",
-      "count": 7,
+      "count": 8,
       "file": "inventory/new-bmw-7-series.json",
       "models": [
         {
           "model": "7 Series",
-          "count": 7
+          "count": 8
         }
       ]
     },

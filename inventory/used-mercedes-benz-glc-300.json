@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T06:09:55+00:00",
-  "snapshot": "2026-12-10T06:09:55+00:00",
+  "generated_at": "2026-12-10T12:09:58+00:00",
+  "snapshot": "2026-12-10T12:09:58+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 13,
+  "count": 14,
   "vehicles": [
     {
       "pub_id": "openroad-mercedes-benz-surrey-wdc0g4kb0kv188441",
@@ -227,6 +227,35 @@
       "city": "Surrey",
       "province": "BC",
       "dealer_name": "OpenRoad Mercedes Benz Surrey"
+    },
+    {
+      "pub_id": "kelowna-mercedes-benz-w1n0j8eb3pg129656",
+      "year": 2023,
+      "make": "Mercedes-Benz",
+      "model": "GLC 300",
+      "trim": "GLC 300 4MATIC",
+      "body_type": "coupe",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 39170,
+      "price_cad": 51995.0,
+      "price_note": null,
+      "color": "White",
+      "dealer_id": "kelowna-mercedes-benz",
+      "vin": "W1N0J8EB3PG129656",
+      "stock": "14708293",
+      "listing_url": "https://www.mercedes-benz-kelowna.ca/used/2023-Mercedes_Benz-GLC_300-id14708293.html",
+      "dealer_url": "https://www.mercedes-benz-kelowna.ca/used/2023-Mercedes_Benz-GLC_300-id14708293.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T00:52:01",
+      "snapshot": "2026-12-10T00:56:15",
+      "go_url": "https://carwhisper.ca/go/kelowna-mercedes-benz-w1n0j8eb3pg129656",
+      "region": "Okanagan",
+      "city": "Kelowna",
+      "province": "BC",
+      "dealer_name": "Kelowna Mercedes-Benz"
     },
     {
       "pub_id": "mercedes-benz-nanaimo-wdc0g4kb0hf116786",
