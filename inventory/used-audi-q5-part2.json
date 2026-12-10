@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
-  "snapshot": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
+  "snapshot": "2026-12-10T00:09:53+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 27,
   "vehicles": [
@@ -226,7 +226,7 @@
       "listing_url": "https://www.brianjesselbmw.com/vehicles/2020/audi/q5/vancouver/bc/ad13366718/?sale_class=used",
       "dealer_url": "https://www.brianjesselbmw.com/vehicles/2020/audi/q5/vancouver/bc/ad13366718/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-10-25T15:41:20",
-      "snapshot": "2026-11-18T11:44:11",
+      "snapshot": "2026-11-18T22:27:32",
       "go_url": "https://carwhisper.ca/go/brian-jessel-bmw-wa1enafy9l2097521",
       "region": "Lower Mainland",
       "city": "Vancouver",
@@ -330,33 +330,6 @@
       "city": "Richmond",
       "province": "BC",
       "dealer_name": "OpenRoad Toyota - Richmond"
-    },
-    {
-      "pub_id": "tricity-mitsubishi-wa1faafy3p2091123",
-      "year": 2023,
-      "make": "Audi",
-      "model": "Q5",
-      "propulsion": "hybrid",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "used",
-      "odometer_km": 37309,
-      "price_cad": 37888.0,
-      "price_note": null,
-      "color": "Black",
-      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/209b00cf-1944-4fb2-bc01-fa09f55e6ab7_8c375fc1-052d-4c2c-a7d3-f161e3f0ea39.jpg",
-      "dealer_id": "tricity-mitsubishi",
-      "vin": "WA1FAAFY3P2091123",
-      "stock": "TC1123E",
-      "listing_url": "https://www.tricitymits.com/vehicles/2023/audi/q5/port-coquitlam/bc/71090618/?sale_class=used",
-      "dealer_url": "https://www.tricitymits.com/vehicles/2023/audi/q5/port-coquitlam/bc/71090618/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-10-26T00:11:24",
-      "snapshot": "2026-11-18T10:53:33",
-      "go_url": "https://carwhisper.ca/go/tricity-mitsubishi-wa1faafy3p2091123",
-      "region": "Lower Mainland",
-      "city": "Port Coquitlam",
-      "province": "BC",
-      "dealer_name": "Tricity Mitsubishi"
     },
     {
       "pub_id": "acura-of-langley-wa1eaafy8r2096770",
@@ -763,6 +736,29 @@
       "city": "Langley",
       "province": "BC",
       "dealer_name": "Acura of Langley"
+    },
+    {
+      "pub_id": "abbotsford-volkswagen-wa1aaafy1r2128344",
+      "year": 2024,
+      "make": "Audi",
+      "model": "Q5",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "price_cad": 39035.0,
+      "price_note": null,
+      "dealer_id": "abbotsford-volkswagen",
+      "vin": "WA1AAAFY1R2128344",
+      "stock": 14381574,
+      "listing_url": "https://www.abbotsfordvw.ca/used/2024-Audi-Q5.html",
+      "dealer_url": "https://www.abbotsfordvw.ca/used/2024-Audi-Q5.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-10-26T06:47:31",
+      "snapshot": "2026-11-18T17:59:35",
+      "go_url": "https://carwhisper.ca/go/abbotsford-volkswagen-wa1aaafy1r2128344",
+      "region": "Lower Mainland",
+      "city": "Abbotsford",
+      "province": "BC",
+      "dealer_name": "Abbotsford Volkswagen"
     }
   ]
 }

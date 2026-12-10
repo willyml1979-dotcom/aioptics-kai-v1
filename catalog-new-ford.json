@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
   "condition": "new",
   "make": "ford",
   "files": [
@@ -960,12 +960,12 @@
       "make": "ford",
       "model": "F-150",
       "shard": "part69",
-      "count": 32,
+      "count": 31,
       "file": "inventory/new-ford-f-150-part69.json",
       "models": [
         {
           "model": "F-150",
-          "count": 32
+          "count": 31
         }
       ]
     },
@@ -1240,12 +1240,12 @@
       "make": "ford",
       "model": "Bronco Sport",
       "shard": "part20",
-      "count": 25,
+      "count": 24,
       "file": "inventory/new-ford-bronco-sport-part20.json",
       "models": [
         {
           "model": "Bronco Sport",
-          "count": 25
+          "count": 24
         }
       ]
     },
@@ -1394,12 +1394,12 @@
       "make": "ford",
       "model": "Escape",
       "shard": "Lower Mainland",
-      "count": 14,
+      "count": 13,
       "file": "inventory/new-ford-escape-lower-mainland.json",
       "models": [
         {
           "model": "Escape",
-          "count": 14
+          "count": 13
         }
       ]
     },
@@ -1884,12 +1884,12 @@
       "make": "ford",
       "model": "Mustang Mach-E",
       "shard": "part20",
-      "count": 23,
+      "count": 22,
       "file": "inventory/new-ford-mustang-mach-e-part20.json",
       "models": [
         {
           "model": "Mustang Mach-E",
-          "count": 23
+          "count": 22
         }
       ]
     },
@@ -2024,12 +2024,12 @@
       "make": "ford",
       "model": "Explorer",
       "shard": "part10",
-      "count": 30,
+      "count": 29,
       "file": "inventory/new-ford-explorer-part10.json",
       "models": [
         {
           "model": "Explorer",
-          "count": 30
+          "count": 29
         }
       ]
     },
@@ -2177,12 +2177,12 @@
       "condition": "new",
       "make": "ford",
       "model": "Expedition",
-      "count": 22,
+      "count": 23,
       "file": "inventory/new-ford-expedition.json",
       "models": [
         {
           "model": "Expedition",
-          "count": 22
+          "count": 23
         }
       ]
     },
@@ -2273,64 +2273,8 @@
     {
       "condition": "new",
       "make": "ford",
-      "model": "Transit Cargo",
-      "shard": "Lower Mainland",
-      "count": 22,
-      "file": "inventory/new-ford-transit-cargo-lower-mainland.json",
-      "models": [
-        {
-          "model": "Transit Cargo",
-          "count": 22
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "ford",
-      "model": "Transit Cargo",
-      "shard": "Norte/Cariboo",
-      "count": 10,
-      "file": "inventory/new-ford-transit-cargo-norte-cariboo.json",
-      "models": [
-        {
-          "model": "Transit Cargo",
-          "count": 10
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "ford",
-      "model": "Transit Cargo",
-      "shard": "Vancouver Island",
-      "count": 10,
-      "file": "inventory/new-ford-transit-cargo-vancouver-island.json",
-      "models": [
-        {
-          "model": "Transit Cargo",
-          "count": 10
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "ford",
-      "model": "Transit Cargo",
-      "shard": "sin-region",
-      "count": 6,
-      "file": "inventory/new-ford-transit-cargo-sin-region.json",
-      "models": [
-        {
-          "model": "Transit Cargo",
-          "count": 6
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "ford",
       "model": "Super Duty F-250 SRW",
-      "count": 15,
+      "count": 16,
       "file": "inventory/new-ford-super-duty-f-250-srw.json",
       "models": [
         {
@@ -2339,7 +2283,7 @@
         },
         {
           "model": "Super Duty F-250 SRW",
-          "count": 14
+          "count": 15
         }
       ]
     },
@@ -2416,13 +2360,56 @@
     {
       "condition": "new",
       "make": "ford",
-      "model": "Super Duty F-250 SRW XL 2WD Reg Cab 8' Box",
-      "count": 1,
-      "file": "inventory/new-ford-super-duty-f-250-srw-xl-2wd-reg-cab-8-box.json",
+      "model": "Transit Cargo",
+      "shard": "Lower Mainland",
+      "count": 21,
+      "file": "inventory/new-ford-transit-cargo-lower-mainland.json",
       "models": [
         {
-          "model": "Super Duty F-250 SRW XL 2WD Reg Cab 8' Box",
-          "count": 1
+          "model": "Transit Cargo",
+          "count": 21
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "ford",
+      "model": "Transit Cargo",
+      "shard": "Norte/Cariboo",
+      "count": 10,
+      "file": "inventory/new-ford-transit-cargo-norte-cariboo.json",
+      "models": [
+        {
+          "model": "Transit Cargo",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "ford",
+      "model": "Transit Cargo",
+      "shard": "Vancouver Island",
+      "count": 10,
+      "file": "inventory/new-ford-transit-cargo-vancouver-island.json",
+      "models": [
+        {
+          "model": "Transit Cargo",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "ford",
+      "model": "Transit Cargo",
+      "shard": "sin-region",
+      "count": 6,
+      "file": "inventory/new-ford-transit-cargo-sin-region.json",
+      "models": [
+        {
+          "model": "Transit Cargo",
+          "count": 6
         }
       ]
     },
@@ -2431,12 +2418,12 @@
       "make": "ford",
       "model": "Super Duty F-350 SRW",
       "shard": "Lower Mainland",
-      "count": 26,
+      "count": 27,
       "file": "inventory/new-ford-super-duty-f-350-srw-lower-mainland.json",
       "models": [
         {
           "model": "Super Duty F-350 SRW",
-          "count": 26
+          "count": 27
         }
       ]
     },
@@ -2504,7 +2491,7 @@
       "condition": "new",
       "make": "ford",
       "model": "Super Duty F-350 DRW",
-      "count": 17,
+      "count": 18,
       "file": "inventory/new-ford-super-duty-f-350-drw.json",
       "models": [
         {
@@ -2513,46 +2500,24 @@
         },
         {
           "model": "Super Duty F-350 DRW",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "ford",
+      "model": "Super Duty F-450 DRW",
+      "count": 16,
+      "file": "inventory/new-ford-super-duty-f-450-drw.json",
+      "models": [
+        {
+          "model": "SUPER DUTY F-450 DRW",
+          "count": 3
+        },
+        {
+          "model": "Super Duty F-450 DRW",
           "count": 13
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "ford",
-      "model": "Super Duty F-350 SRW XL 2WD Reg Cab 8' Box",
-      "count": 1,
-      "file": "inventory/new-ford-super-duty-f-350-srw-xl-2wd-reg-cab-8-box.json",
-      "models": [
-        {
-          "model": "Super Duty F-350 SRW XL 2WD Reg Cab 8' Box",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "ford",
-      "model": "Super Duty F-350 DRW XL 2WD Reg Cab 8' Box",
-      "count": 1,
-      "file": "inventory/new-ford-super-duty-f-350-drw-xl-2wd-reg-cab-8-box.json",
-      "models": [
-        {
-          "model": "Super Duty F-350 DRW XL 2WD Reg Cab 8' Box",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "ford",
-      "model": "Super Duty F-450 DRW XL 2WD Reg Cab 145\" WB 60\" CA",
-      "count": 2,
-      "file": "inventory/new-ford-super-duty-f-450-drw-xl-2wd-reg-cab-145-wb-60-ca.json",
-      "models": [
-        {
-          "model": "Super Duty F-450 DRW XL 2WD Reg Cab 145\" WB 60\" CA",
-          "count": 2
         }
       ]
     },
@@ -2712,19 +2677,6 @@
     {
       "condition": "new",
       "make": "ford",
-      "model": "Expedition Active 4x4",
-      "count": 1,
-      "file": "inventory/new-ford-expedition-active-4x4.json",
-      "models": [
-        {
-          "model": "Expedition Active 4x4",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "ford",
       "model": "F650",
       "count": 3,
       "file": "inventory/new-ford-f650.json",
@@ -2784,23 +2736,6 @@
         {
           "model": "Super Duty F-750 Straight Frame",
           "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "ford",
-      "model": "Super Duty F-450 DRW",
-      "count": 14,
-      "file": "inventory/new-ford-super-duty-f-450-drw.json",
-      "models": [
-        {
-          "model": "SUPER DUTY F-450 DRW",
-          "count": 3
-        },
-        {
-          "model": "Super Duty F-450 DRW",
-          "count": 11
         }
       ]
     },
@@ -3318,12 +3253,12 @@
       "make": "ford",
       "model": "F-350 Super Duty",
       "shard": "part3",
-      "count": 21,
+      "count": 20,
       "file": "inventory/new-ford-f-350-super-duty-part3.json",
       "models": [
         {
           "model": "F-350 Super Duty",
-          "count": 21
+          "count": 20
         }
       ]
     },

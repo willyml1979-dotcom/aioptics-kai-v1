@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
-  "snapshot": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
+  "snapshot": "2026-12-10T00:09:53+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 30,
   "vehicles": [
@@ -494,29 +494,6 @@
       "dealer_name": "Castlegar Kia"
     },
     {
-      "pub_id": "maple-ridge-chrysler-jeep-dodge-kndpucdf8s7393632",
-      "year": 2025,
-      "make": "Kia",
-      "model": "Sportage",
-      "propulsion": "unknown",
-      "propulsion_source": null,
-      "condition": "new",
-      "price_cad": 30097.0,
-      "price_note": null,
-      "dealer_id": "maple-ridge-chrysler-jeep-dodge",
-      "vin": "KNDPUCDF8S7393632",
-      "stock": 14524947,
-      "listing_url": "https://www.mapleridgechrysler.com/used/2025-Kia-Sportage.html",
-      "dealer_url": "https://www.mapleridgechrysler.com/used/2025-Kia-Sportage.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-10-23T00:14:22",
-      "snapshot": "2026-11-18T11:36:45",
-      "go_url": "https://carwhisper.ca/go/maple-ridge-chrysler-jeep-dodge-kndpucdf8s7393632",
-      "region": "Lower Mainland",
-      "city": "Maple Ridge",
-      "province": "BC",
-      "dealer_name": "Maple Ridge Chrysler Jeep Dodge"
-    },
-    {
       "pub_id": "murray-kia-abbotsford-kndpu3df2t7501017",
       "year": 2026,
       "make": "Kia",
@@ -810,6 +787,34 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Kia South Vancouver"
+    },
+    {
+      "pub_id": "go-kia-west-kndpucdfxt7490929",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 50,
+      "price_cad": 36198.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/c6d57294-7ac3-4e30-b690-a12acd430793_1d6ab64b-e94f-4345-bd24-a4fdd79c09d4.jpg",
+      "dealer_id": "go-kia-west",
+      "vin": "KNDPUCDFXT7490929",
+      "stock": "SG60929",
+      "listing_url": "https://www.kiawest.com/vehicles/2026/kia/sportage/coquitlam/bc/70836302/?sale_class=new",
+      "dealer_url": "https://www.kiawest.com/vehicles/2026/kia/sportage/coquitlam/bc/70836302/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-10-09T11:13:23",
+      "snapshot": "2026-11-18T00:27:39",
+      "go_url": "https://carwhisper.ca/go/go-kia-west-kndpucdfxt7490929",
+      "region": "Lower Mainland",
+      "city": "Coquitlam",
+      "province": "BC",
+      "dealer_name": "Go Kia West"
     }
   ]
 }

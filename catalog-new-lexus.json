@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
   "condition": "new",
   "make": "lexus",
   "files": [
@@ -8,12 +8,12 @@
       "make": "lexus",
       "model": "UX Hybrid",
       "shard": "part1",
-      "count": 31,
+      "count": 32,
       "file": "inventory/new-lexus-ux-hybrid-part1.json",
       "models": [
         {
           "model": "UX Hybrid",
-          "count": 31
+          "count": 32
         }
       ]
     },
@@ -171,16 +171,35 @@
       "condition": "new",
       "make": "lexus",
       "model": "NX Plug-In Hybrid",
-      "count": 32,
-      "file": "inventory/new-lexus-nx-plug-in-hybrid.json",
+      "shard": "part1",
+      "count": 17,
+      "file": "inventory/new-lexus-nx-plug-in-hybrid-part1.json",
       "models": [
         {
           "model": "NX Plug-In Hybrid",
-          "count": 28
+          "count": 15
         },
         {
           "model": "NX Plug-in Hybrid",
-          "count": 4
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "lexus",
+      "model": "NX Plug-In Hybrid",
+      "shard": "part2",
+      "count": 16,
+      "file": "inventory/new-lexus-nx-plug-in-hybrid-part2.json",
+      "models": [
+        {
+          "model": "NX Plug-In Hybrid",
+          "count": 14
+        },
+        {
+          "model": "NX Plug-in Hybrid",
+          "count": 2
         }
       ]
     },
@@ -335,12 +354,12 @@
       "condition": "new",
       "make": "lexus",
       "model": "GX",
-      "count": 7,
+      "count": 8,
       "file": "inventory/new-lexus-gx.json",
       "models": [
         {
           "model": "GX",
-          "count": 7
+          "count": 8
         }
       ]
     },

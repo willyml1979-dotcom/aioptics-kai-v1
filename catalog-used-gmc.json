@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
   "condition": "used",
   "make": "gmc",
   "files": [
@@ -199,12 +199,12 @@
       "make": "gmc",
       "model": "Terrain",
       "shard": "Lower Mainland",
-      "count": 28,
+      "count": 26,
       "file": "inventory/used-gmc-terrain-lower-mainland.json",
       "models": [
         {
           "model": "Terrain",
-          "count": 28
+          "count": 26
         }
       ]
     },
@@ -213,7 +213,7 @@
       "make": "gmc",
       "model": "Terrain",
       "shard": "Norte/Cariboo",
-      "count": 14,
+      "count": 13,
       "file": "inventory/used-gmc-terrain-norte-cariboo.json",
       "models": [
         {
@@ -222,7 +222,7 @@
         },
         {
           "model": "Terrain",
-          "count": 11
+          "count": 10
         }
       ]
     },
@@ -286,8 +286,23 @@
       "condition": "used",
       "make": "gmc",
       "model": "Yukon",
-      "count": 35,
-      "file": "inventory/used-gmc-yukon.json",
+      "shard": "Lower Mainland",
+      "count": 10,
+      "file": "inventory/used-gmc-yukon-lower-mainland.json",
+      "models": [
+        {
+          "model": "Yukon",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Yukon",
+      "shard": "Norte/Cariboo",
+      "count": 2,
+      "file": "inventory/used-gmc-yukon-norte-cariboo.json",
       "models": [
         {
           "model": "YUKON",
@@ -295,7 +310,49 @@
         },
         {
           "model": "Yukon",
-          "count": 34
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Yukon",
+      "shard": "Okanagan",
+      "count": 4,
+      "file": "inventory/used-gmc-yukon-okanagan.json",
+      "models": [
+        {
+          "model": "Yukon",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Yukon",
+      "shard": "Vancouver Island",
+      "count": 6,
+      "file": "inventory/used-gmc-yukon-vancouver-island.json",
+      "models": [
+        {
+          "model": "Yukon",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Yukon",
+      "shard": "sin-region",
+      "count": 14,
+      "file": "inventory/used-gmc-yukon-sin-region.json",
+      "models": [
+        {
+          "model": "Yukon",
+          "count": 14
         }
       ]
     },
@@ -769,12 +826,12 @@
       "make": "gmc",
       "model": "HUMMER EV",
       "shard": "part2",
-      "count": 20,
+      "count": 19,
       "file": "inventory/used-gmc-hummer-ev-part2.json",
       "models": [
         {
           "model": "HUMMER EV",
-          "count": 20
+          "count": 19
         }
       ]
     },
@@ -1320,19 +1377,6 @@
       "models": [
         {
           "model": "Terrain for salein British Columbia",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Canyon for salein Nanaimo",
-      "count": 1,
-      "file": "inventory/used-gmc-canyon-for-salein-nanaimo.json",
-      "models": [
-        {
-          "model": "Canyon for salein Nanaimo",
           "count": 1
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
   "condition": "used",
   "make": "subaru",
   "files": [
@@ -823,12 +823,12 @@
       "make": "subaru",
       "model": "Impreza",
       "shard": "part4",
-      "count": 26,
+      "count": 25,
       "file": "inventory/used-subaru-impreza-part4.json",
       "models": [
         {
           "model": "Impreza",
-          "count": 26
+          "count": 25
         }
       ]
     },
@@ -991,6 +991,19 @@
         {
           "model": "WRX",
           "count": 27
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "subaru",
+      "model": "Forester 2.5I Touring",
+      "count": 1,
+      "file": "inventory/used-subaru-forester-2-5i-touring.json",
+      "models": [
+        {
+          "model": "Forester 2.5I Touring",
+          "count": 1
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
   "condition": "new",
   "make": "jeep",
   "files": [
@@ -8,7 +8,7 @@
       "make": "jeep",
       "model": "Compass",
       "shard": "part1",
-      "count": 29,
+      "count": 28,
       "file": "inventory/new-jeep-compass-part1.json",
       "models": [
         {
@@ -17,7 +17,7 @@
         },
         {
           "model": "Compass",
-          "count": 26
+          "count": 25
         }
       ]
     },
@@ -26,7 +26,7 @@
       "make": "jeep",
       "model": "Compass",
       "shard": "part2",
-      "count": 29,
+      "count": 28,
       "file": "inventory/new-jeep-compass-part2.json",
       "models": [
         {
@@ -35,7 +35,7 @@
         },
         {
           "model": "Compass",
-          "count": 24
+          "count": 23
         }
       ]
     },
@@ -44,7 +44,7 @@
       "make": "jeep",
       "model": "Compass",
       "shard": "part3",
-      "count": 29,
+      "count": 28,
       "file": "inventory/new-jeep-compass-part3.json",
       "models": [
         {
@@ -53,7 +53,7 @@
         },
         {
           "model": "Compass",
-          "count": 24
+          "count": 23
         }
       ]
     },
@@ -62,12 +62,12 @@
       "make": "jeep",
       "model": "Compass",
       "shard": "part4",
-      "count": 29,
+      "count": 28,
       "file": "inventory/new-jeep-compass-part4.json",
       "models": [
         {
           "model": "Compass",
-          "count": 29
+          "count": 28
         }
       ]
     },
@@ -76,12 +76,12 @@
       "make": "jeep",
       "model": "Compass",
       "shard": "part5",
-      "count": 29,
+      "count": 28,
       "file": "inventory/new-jeep-compass-part5.json",
       "models": [
         {
           "model": "Compass",
-          "count": 29
+          "count": 28
         }
       ]
     },
@@ -90,12 +90,12 @@
       "make": "jeep",
       "model": "Compass",
       "shard": "part6",
-      "count": 25,
+      "count": 27,
       "file": "inventory/new-jeep-compass-part6.json",
       "models": [
         {
           "model": "Compass",
-          "count": 25
+          "count": 27
         }
       ]
     },
@@ -395,12 +395,12 @@
       "make": "jeep",
       "model": "Gladiator",
       "shard": "Lower Mainland",
-      "count": 7,
+      "count": 6,
       "file": "inventory/new-jeep-gladiator-lower-mainland.json",
       "models": [
         {
           "model": "Gladiator",
-          "count": 7
+          "count": 6
         }
       ]
     },
@@ -533,7 +533,7 @@
       "make": "jeep",
       "model": "Grand Cherokee",
       "shard": "part4",
-      "count": 26,
+      "count": 25,
       "file": "inventory/new-jeep-grand-cherokee-part4.json",
       "models": [
         {
@@ -542,7 +542,7 @@
         },
         {
           "model": "Grand Cherokee",
-          "count": 25
+          "count": 24
         }
       ]
     },
@@ -664,12 +664,12 @@
       "condition": "new",
       "make": "jeep",
       "model": "Wrangler Sport 2 Door 4x4",
-      "count": 4,
+      "count": 5,
       "file": "inventory/new-jeep-wrangler-sport-2-door-4x4.json",
       "models": [
         {
           "model": "Wrangler Sport 2 Door 4x4",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -683,6 +683,19 @@
         {
           "model": "Gladiator Sport S 4x4",
           "count": 8
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "jeep",
+      "model": "Gladiator for salein Mission",
+      "count": 1,
+      "file": "inventory/new-jeep-gladiator-for-salein-mission.json",
+      "models": [
+        {
+          "model": "Gladiator for salein Mission",
+          "count": 1
         }
       ]
     },
@@ -712,6 +725,32 @@
       "models": [
         {
           "model": "Gladiator for salein Maple Ridge",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "jeep",
+      "model": "Grand Cherokee for salein Mission",
+      "count": 1,
+      "file": "inventory/new-jeep-grand-cherokee-for-salein-mission.json",
+      "models": [
+        {
+          "model": "Grand Cherokee for salein Mission",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "jeep",
+      "model": "Wrangler for salein Maple Ridge",
+      "count": 1,
+      "file": "inventory/new-jeep-wrangler-for-salein-maple-ridge.json",
+      "models": [
+        {
+          "model": "Wrangler for salein Maple Ridge",
           "count": 1
         }
       ]
@@ -849,12 +888,12 @@
     {
       "condition": "new",
       "make": "jeep",
-      "model": "Recon for salein Prince George",
+      "model": "Grand Wagoneer L for salein Prince George",
       "count": 1,
-      "file": "inventory/new-jeep-recon-for-salein-prince-george.json",
+      "file": "inventory/new-jeep-grand-wagoneer-l-for-salein-prince-george.json",
       "models": [
         {
-          "model": "Recon for salein Prince George",
+          "model": "Grand Wagoneer L for salein Prince George",
           "count": 1
         }
       ]
@@ -862,12 +901,12 @@
     {
       "condition": "new",
       "make": "jeep",
-      "model": "Grand Wagoneer L for salein Prince George",
+      "model": "Recon for salein Prince George",
       "count": 1,
-      "file": "inventory/new-jeep-grand-wagoneer-l-for-salein-prince-george.json",
+      "file": "inventory/new-jeep-recon-for-salein-prince-george.json",
       "models": [
         {
-          "model": "Grand Wagoneer L for salein Prince George",
+          "model": "Recon for salein Prince George",
           "count": 1
         }
       ]

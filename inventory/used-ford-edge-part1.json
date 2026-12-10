@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
-  "snapshot": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
+  "snapshot": "2026-12-10T00:09:53+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 32,
+  "count": 33,
   "vehicles": [
     {
       "pub_id": "nelson-ford-sales-2fmpk4j9xhbc34195",
@@ -516,7 +516,7 @@
       "listing_url": "https://www.brianjesselbmw.com/vehicles/2015/ford/edge/vancouver/bc/71243982/?sale_class=used",
       "dealer_url": "https://www.brianjesselbmw.com/vehicles/2015/ford/edge/vancouver/bc/71243982/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-10-19T19:21:27",
-      "snapshot": "2026-11-18T11:44:11",
+      "snapshot": "2026-11-18T22:27:32",
       "go_url": "https://carwhisper.ca/go/brian-jessel-bmw-2fmpk4ap0fbb87223",
       "region": "Lower Mainland",
       "city": "Vancouver",
@@ -922,6 +922,33 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Burrard Acura"
+    },
+    {
+      "pub_id": "jim-pattison-chrysler-jeep-dodge-surrey-2fmpk4j88jbc02844",
+      "year": 2018,
+      "make": "Ford",
+      "model": "Edge",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 70611,
+      "price_cad": 19995.0,
+      "price_note": null,
+      "color": "Black",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/7e985f0b-e38d-4a4f-b973-9db22a8627f3_2eb4ad2f-1b27-4eb4-8afd-40574fd63c91.jpg?promo=f6b2deee-175a-4484-8fdc-37816e7ac71a_2&overlay-type=tadv",
+      "dealer_id": "jim-pattison-chrysler-jeep-dodge-surrey",
+      "vin": "2FMPK4J88JBC02844",
+      "stock": "18Y4077",
+      "listing_url": "https://www.jpchrysler.com/vehicles/2018/ford/edge/surrey/bc/ad13123200/?sale_class=used",
+      "dealer_url": "https://www.jpchrysler.com/vehicles/2018/ford/edge/surrey/bc/ad13123200/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-10-25T19:13:21",
+      "snapshot": "2026-11-17T22:59:27",
+      "go_url": "https://carwhisper.ca/go/jim-pattison-chrysler-jeep-dodge-surrey-2fmpk4j88jbc02844",
+      "region": "Lower Mainland",
+      "city": "Surrey",
+      "province": "BC",
+      "dealer_name": "Jim Pattison Chrysler Jeep Dodge - Surrey"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
-  "snapshot": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
+  "snapshot": "2026-12-10T00:09:53+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 30,
+  "count": 31,
   "vehicles": [
     {
       "pub_id": "glacier-honda-jn8bt3bb5pw224103",
@@ -850,6 +850,32 @@
       "city": "North Vancouver",
       "province": "BC",
       "dealer_name": "North Shore Honda"
+    },
+    {
+      "pub_id": "openroad-toyota-abbotsford-5n1at3bb5mc704027",
+      "year": 2021,
+      "make": "Nissan",
+      "model": "Rogue",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 149397,
+      "price_cad": 16990.0,
+      "price_note": null,
+      "color": "Gun Metallic",
+      "dealer_id": "openroad-toyota-abbotsford",
+      "vin": "5N1AT3BB5MC704027",
+      "stock": "23UTNA04027",
+      "listing_url": "https://openroadtoyotaabbotsford.com/used/2021-nissan-rogue/5N1AT3BB5MC704027",
+      "dealer_url": "https://openroadtoyotaabbotsford.com/used/2021-nissan-rogue/5N1AT3BB5MC704027?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-11-17T14:38:22",
+      "snapshot": "2026-11-18T14:48:40",
+      "go_url": "https://carwhisper.ca/go/openroad-toyota-abbotsford-5n1at3bb5mc704027",
+      "region": "Lower Mainland",
+      "city": "Abbotsford",
+      "province": "BC",
+      "dealer_name": "OpenRoad Toyota Abbotsford"
     }
   ]
 }

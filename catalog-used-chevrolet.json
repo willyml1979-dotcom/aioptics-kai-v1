@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
   "condition": "used",
   "make": "chevrolet",
   "files": [
@@ -245,12 +245,12 @@
       "make": "chevrolet",
       "model": "Equinox",
       "shard": "part1",
-      "count": 29,
+      "count": 28,
       "file": "inventory/used-chevrolet-equinox-part1.json",
       "models": [
         {
           "model": "Equinox",
-          "count": 29
+          "count": 28
         }
       ]
     },
@@ -259,12 +259,12 @@
       "make": "chevrolet",
       "model": "Equinox",
       "shard": "part2",
-      "count": 29,
+      "count": 28,
       "file": "inventory/used-chevrolet-equinox-part2.json",
       "models": [
         {
           "model": "Equinox",
-          "count": 29
+          "count": 28
         }
       ]
     },
@@ -273,12 +273,12 @@
       "make": "chevrolet",
       "model": "Equinox",
       "shard": "part3",
-      "count": 29,
+      "count": 28,
       "file": "inventory/used-chevrolet-equinox-part3.json",
       "models": [
         {
           "model": "Equinox",
-          "count": 29
+          "count": 28
         }
       ]
     },
@@ -287,12 +287,12 @@
       "make": "chevrolet",
       "model": "Equinox",
       "shard": "part4",
-      "count": 27,
+      "count": 28,
       "file": "inventory/used-chevrolet-equinox-part4.json",
       "models": [
         {
           "model": "Equinox",
-          "count": 27
+          "count": 28
         }
       ]
     },
@@ -455,12 +455,12 @@
       "make": "chevrolet",
       "model": "Silverado 1500",
       "shard": "part12",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-chevrolet-silverado-1500-part12.json",
       "models": [
         {
           "model": "Silverado 1500",
-          "count": 25
+          "count": 26
         }
       ]
     },
@@ -481,17 +481,13 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Trax",
-      "shard": "part1",
-      "count": 29,
-      "file": "inventory/used-chevrolet-trax-part1.json",
+      "shard": "Kootenays",
+      "count": 1,
+      "file": "inventory/used-chevrolet-trax-kootenays.json",
       "models": [
         {
-          "model": "TRAX",
-          "count": 1
-        },
-        {
           "model": "Trax",
-          "count": 28
+          "count": 1
         }
       ]
     },
@@ -499,23 +495,9 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Trax",
-      "shard": "part2",
-      "count": 29,
-      "file": "inventory/used-chevrolet-trax-part2.json",
-      "models": [
-        {
-          "model": "Trax",
-          "count": 29
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "chevrolet",
-      "model": "Trax",
-      "shard": "part3",
-      "count": 27,
-      "file": "inventory/used-chevrolet-trax-part3.json",
+      "shard": "Lower Mainland",
+      "count": 31,
+      "file": "inventory/used-chevrolet-trax-lower-mainland.json",
       "models": [
         {
           "model": "TRAX",
@@ -523,7 +505,81 @@
         },
         {
           "model": "Trax",
-          "count": 26
+          "count": 30
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Trax",
+      "shard": "Norte/Cariboo",
+      "count": 1,
+      "file": "inventory/used-chevrolet-trax-norte-cariboo.json",
+      "models": [
+        {
+          "model": "Trax",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Trax",
+      "shard": "Okanagan",
+      "count": 15,
+      "file": "inventory/used-chevrolet-trax-okanagan.json",
+      "models": [
+        {
+          "model": "Trax",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Trax",
+      "shard": "Thompson-Okanagan",
+      "count": 2,
+      "file": "inventory/used-chevrolet-trax-thompson-okanagan.json",
+      "models": [
+        {
+          "model": "Trax",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Trax",
+      "shard": "Vancouver Island",
+      "count": 20,
+      "file": "inventory/used-chevrolet-trax-vancouver-island.json",
+      "models": [
+        {
+          "model": "TRAX",
+          "count": 1
+        },
+        {
+          "model": "Trax",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chevrolet",
+      "model": "Trax",
+      "shard": "sin-region",
+      "count": 11,
+      "file": "inventory/used-chevrolet-trax-sin-region.json",
+      "models": [
+        {
+          "model": "Trax",
+          "count": 11
         }
       ]
     },
@@ -531,12 +587,12 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Cruze",
-      "count": 32,
+      "count": 31,
       "file": "inventory/used-chevrolet-cruze.json",
       "models": [
         {
           "model": "Cruze",
-          "count": 32
+          "count": 31
         }
       ]
     },
@@ -618,12 +674,12 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Malibu",
-      "count": 34,
+      "count": 32,
       "file": "inventory/used-chevrolet-malibu.json",
       "models": [
         {
           "model": "Malibu",
-          "count": 34
+          "count": 32
         }
       ]
     },
@@ -778,12 +834,12 @@
       "condition": "used",
       "make": "chevrolet",
       "model": "Camaro",
-      "count": 20,
+      "count": 19,
       "file": "inventory/used-chevrolet-camaro.json",
       "models": [
         {
           "model": "Camaro",
-          "count": 20
+          "count": 19
         }
       ]
     },
@@ -1133,12 +1189,12 @@
       "make": "chevrolet",
       "model": "Corvette",
       "shard": "Lower Mainland",
-      "count": 29,
+      "count": 28,
       "file": "inventory/used-chevrolet-corvette-lower-mainland.json",
       "models": [
         {
           "model": "Corvette",
-          "count": 29
+          "count": 28
         }
       ]
     },

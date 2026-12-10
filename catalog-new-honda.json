@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
   "condition": "new",
   "make": "honda",
   "files": [
@@ -148,12 +148,12 @@
       "make": "honda",
       "model": "HR-V",
       "shard": "part11",
-      "count": 23,
+      "count": 25,
       "file": "inventory/new-honda-hr-v-part11.json",
       "models": [
         {
           "model": "HR-V",
-          "count": 23
+          "count": 25
         }
       ]
     },
@@ -456,12 +456,12 @@
       "make": "honda",
       "model": "Civic",
       "shard": "part22",
-      "count": 24,
+      "count": 19,
       "file": "inventory/new-honda-civic-part22.json",
       "models": [
         {
           "model": "Civic",
-          "count": 24
+          "count": 19
         }
       ]
     },
@@ -1140,97 +1140,12 @@
       "condition": "new",
       "make": "honda",
       "model": "Ridgeline",
-      "shard": "Kootenays",
-      "count": 1,
-      "file": "inventory/new-honda-ridgeline-kootenays.json",
+      "count": 33,
+      "file": "inventory/new-honda-ridgeline.json",
       "models": [
         {
           "model": "Ridgeline",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "honda",
-      "model": "Ridgeline",
-      "shard": "Lower Mainland",
-      "count": 15,
-      "file": "inventory/new-honda-ridgeline-lower-mainland.json",
-      "models": [
-        {
-          "model": "Ridgeline",
-          "count": 15
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "honda",
-      "model": "Ridgeline",
-      "shard": "Norte/Cariboo",
-      "count": 3,
-      "file": "inventory/new-honda-ridgeline-norte-cariboo.json",
-      "models": [
-        {
-          "model": "Ridgeline",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "honda",
-      "model": "Ridgeline",
-      "shard": "Okanagan",
-      "count": 1,
-      "file": "inventory/new-honda-ridgeline-okanagan.json",
-      "models": [
-        {
-          "model": "Ridgeline",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "honda",
-      "model": "Ridgeline",
-      "shard": "Thompson-Okanagan",
-      "count": 4,
-      "file": "inventory/new-honda-ridgeline-thompson-okanagan.json",
-      "models": [
-        {
-          "model": "Ridgeline",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "honda",
-      "model": "Ridgeline",
-      "shard": "Vancouver Island",
-      "count": 7,
-      "file": "inventory/new-honda-ridgeline-vancouver-island.json",
-      "models": [
-        {
-          "model": "Ridgeline",
-          "count": 7
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "honda",
-      "model": "Ridgeline",
-      "shard": "sin-region",
-      "count": 3,
-      "file": "inventory/new-honda-ridgeline-sin-region.json",
-      "models": [
-        {
-          "model": "Ridgeline",
-          "count": 3
+          "count": 33
         }
       ]
     },
@@ -1321,13 +1236,26 @@
     {
       "condition": "new",
       "make": "honda",
-      "model": "Prologue EX AWD",
+      "model": "Prologue",
       "count": 2,
+      "file": "inventory/new-honda-prologue.json",
+      "models": [
+        {
+          "model": "Prologue",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "honda",
+      "model": "Prologue EX AWD",
+      "count": 1,
       "file": "inventory/new-honda-prologue-ex-awd.json",
       "models": [
         {
           "model": "Prologue EX AWD",
-          "count": 2
+          "count": 1
         }
       ]
     },
@@ -1341,19 +1269,6 @@
         {
           "model": "Prelude Hybrid",
           "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "honda",
-      "model": "Prologue",
-      "count": 1,
-      "file": "inventory/new-honda-prologue.json",
-      "models": [
-        {
-          "model": "Prologue",
-          "count": 1
         }
       ]
     }

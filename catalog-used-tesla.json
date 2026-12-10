@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
   "condition": "used",
   "make": "tesla",
   "files": [
@@ -8,12 +8,12 @@
       "make": "tesla",
       "model": "Model 3",
       "shard": "part1",
-      "count": 31,
+      "count": 23,
       "file": "inventory/used-tesla-model-3-part1.json",
       "models": [
         {
           "model": "Model 3",
-          "count": 31
+          "count": 23
         }
       ]
     },
@@ -22,12 +22,12 @@
       "make": "tesla",
       "model": "Model 3",
       "shard": "part2",
-      "count": 31,
+      "count": 23,
       "file": "inventory/used-tesla-model-3-part2.json",
       "models": [
         {
           "model": "Model 3",
-          "count": 31
+          "count": 23
         }
       ]
     },
@@ -36,12 +36,26 @@
       "make": "tesla",
       "model": "Model 3",
       "shard": "part3",
-      "count": 31,
+      "count": 23,
       "file": "inventory/used-tesla-model-3-part3.json",
       "models": [
         {
           "model": "Model 3",
-          "count": 31
+          "count": 23
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "tesla",
+      "model": "Model 3",
+      "shard": "part4",
+      "count": 23,
+      "file": "inventory/used-tesla-model-3-part4.json",
+      "models": [
+        {
+          "model": "Model 3",
+          "count": 23
         }
       ]
     },
@@ -155,13 +169,13 @@
     {
       "condition": "used",
       "make": "tesla",
-      "model": "Model S",
-      "count": 2,
-      "file": "inventory/used-tesla-model-s.json",
+      "model": "Model S for salein Surrey",
+      "count": 1,
+      "file": "inventory/used-tesla-model-s-for-salein-surrey.json",
       "models": [
         {
-          "model": "Model S",
-          "count": 2
+          "model": "Model S for salein Surrey",
+          "count": 1
         }
       ]
     },
@@ -196,6 +210,19 @@
     {
       "condition": "used",
       "make": "tesla",
+      "model": "Model S",
+      "count": 1,
+      "file": "inventory/used-tesla-model-s.json",
+      "models": [
+        {
+          "model": "Model S",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "tesla",
       "model": "Model Y Standard Range",
       "count": 1,
       "file": "inventory/used-tesla-model-y-standard-range.json",
@@ -215,19 +242,6 @@
       "models": [
         {
           "model": "Model 3 for salein Maple Ridge",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "tesla",
-      "model": "Model 3 Premium",
-      "count": 1,
-      "file": "inventory/used-tesla-model-3-premium.json",
-      "models": [
-        {
-          "model": "Model 3 Premium",
           "count": 1
         }
       ]

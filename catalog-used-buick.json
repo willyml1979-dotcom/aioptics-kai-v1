@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T03:50:41+00:00",
+  "generated_at": "2026-12-10T00:09:53+00:00",
   "condition": "used",
   "make": "buick",
   "files": [
@@ -46,83 +46,12 @@
       "condition": "used",
       "make": "buick",
       "model": "Encore GX",
-      "shard": "Lower Mainland",
-      "count": 8,
-      "file": "inventory/used-buick-encore-gx-lower-mainland.json",
+      "count": 32,
+      "file": "inventory/used-buick-encore-gx.json",
       "models": [
         {
           "model": "Encore GX",
-          "count": 8
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "buick",
-      "model": "Encore GX",
-      "shard": "Norte/Cariboo",
-      "count": 1,
-      "file": "inventory/used-buick-encore-gx-norte-cariboo.json",
-      "models": [
-        {
-          "model": "Encore GX",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "buick",
-      "model": "Encore GX",
-      "shard": "Okanagan",
-      "count": 6,
-      "file": "inventory/used-buick-encore-gx-okanagan.json",
-      "models": [
-        {
-          "model": "Encore GX",
-          "count": 6
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "buick",
-      "model": "Encore GX",
-      "shard": "Thompson-Okanagan",
-      "count": 2,
-      "file": "inventory/used-buick-encore-gx-thompson-okanagan.json",
-      "models": [
-        {
-          "model": "Encore GX",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "buick",
-      "model": "Encore GX",
-      "shard": "Vancouver Island",
-      "count": 9,
-      "file": "inventory/used-buick-encore-gx-vancouver-island.json",
-      "models": [
-        {
-          "model": "Encore GX",
-          "count": 9
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "buick",
-      "model": "Encore GX",
-      "shard": "sin-region",
-      "count": 7,
-      "file": "inventory/used-buick-encore-gx-sin-region.json",
-      "models": [
-        {
-          "model": "Encore GX",
-          "count": 7
+          "count": 32
         }
       ]
     },
@@ -130,12 +59,12 @@
       "condition": "used",
       "make": "buick",
       "model": "Encore GX for salein British Columbia",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-buick-encore-gx-for-salein-british-columbia.json",
       "models": [
         {
           "model": "Encore GX for salein British Columbia",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -188,6 +117,19 @@
         {
           "model": "Enclave",
           "count": 11
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "buick",
+      "model": "Encore GX for salein Maple Ridge",
+      "count": 1,
+      "file": "inventory/used-buick-encore-gx-for-salein-maple-ridge.json",
+      "models": [
+        {
+          "model": "Encore GX for salein Maple Ridge",
+          "count": 1
         }
       ]
     },
