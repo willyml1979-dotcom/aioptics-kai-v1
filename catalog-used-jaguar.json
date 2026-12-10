@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
   "condition": "used",
   "make": "jaguar",
   "files": [
@@ -7,12 +7,16 @@
       "condition": "used",
       "make": "jaguar",
       "model": "E-PACE",
-      "count": 6,
+      "count": 7,
       "file": "inventory/used-jaguar-e-pace.json",
       "models": [
         {
           "model": "E-PACE",
           "count": 6
+        },
+        {
+          "model": "E-Pace",
+          "count": 1
         }
       ]
     },
@@ -54,12 +58,12 @@
       "condition": "used",
       "make": "jaguar",
       "model": "XF",
-      "count": 14,
+      "count": 12,
       "file": "inventory/used-jaguar-xf.json",
       "models": [
         {
           "model": "XF",
-          "count": 14
+          "count": 12
         }
       ]
     },
@@ -67,12 +71,12 @@
       "condition": "used",
       "make": "jaguar",
       "model": "I-PACE",
-      "count": 28,
+      "count": 25,
       "file": "inventory/used-jaguar-i-pace.json",
       "models": [
         {
           "model": "I-PACE",
-          "count": 28
+          "count": 25
         }
       ]
     },

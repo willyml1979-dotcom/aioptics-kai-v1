@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 6,
+  "count": 7,
   "vehicles": [
     {
       "pub_id": "auto-west-bmw-72231-478213",
@@ -108,6 +108,35 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Brian Jessel BMW"
+    },
+    {
+      "pub_id": "bmw-langley-wba63hz06vcz00519",
+      "year": 2027,
+      "make": "BMW",
+      "model": "7 Series",
+      "trim": "740 xDrive MSE",
+      "body_type": "sedan",
+      "drivetrain": "AWD",
+      "propulsion": "hybrid",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 8,
+      "price_cad": 180822.75,
+      "price_note": null,
+      "color": "Black Sapphire Metallic",
+      "dealer_id": "bmw-langley",
+      "vin": "WBA63HZ06VCZ00519",
+      "stock": "121S7GV00519",
+      "listing_url": "https://bmwlangley.com/new/2027-bmw-7-series-740-xdrive-mse-sedan/WBA63HZ06VCZ00519",
+      "dealer_url": "https://bmwlangley.com/new/2027-bmw-7-series-740-xdrive-mse-sedan/WBA63HZ06VCZ00519?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T18:53:51",
+      "snapshot": "2026-12-09T19:00:28",
+      "go_url": "https://carwhisper.ca/go/bmw-langley-wba63hz06vcz00519",
+      "region": "Lower Mainland",
+      "city": "Langley",
+      "province": "BC",
+      "dealer_name": "BMW Langley"
     },
     {
       "pub_id": "brian-jessel-bmw-wba33ej09tcy04569",

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "bannister-chevrolet-buick-gmc-dawson-creek-ltd-1gnkveed2cj339934",
@@ -61,6 +61,33 @@
       "city": "Terrace",
       "province": "BC",
       "dealer_name": "Straightline Chevrolet Buick GMC Ltd."
+    },
+    {
+      "pub_id": "northland-nissan-1gnevgks5tj186770",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 35204,
+      "price_cad": 50814.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/71e1fb59-ea51-4cf8-b4b1-ac0262fa4099_94a87e71-6131-43ad-8697-bb202e26af3b.jpg",
+      "dealer_id": "northland-nissan",
+      "vin": "1GNEVGKS5TJ186770",
+      "stock": "EN18677",
+      "listing_url": "https://www.northlandnissan.com/vehicles/2026/chevrolet/traverse/prince-george/bc/ad14082302/?sale_class=used",
+      "dealer_url": "https://www.northlandnissan.com/vehicles/2026/chevrolet/traverse/prince-george/bc/ad14082302/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T19:03:48",
+      "snapshot": "2026-12-09T19:07:10",
+      "go_url": "https://carwhisper.ca/go/northland-nissan-1gnevgks5tj186770",
+      "region": "Norte/Cariboo",
+      "city": "Prince George",
+      "province": "BC",
+      "dealer_name": "Northland Nissan"
     },
     {
       "pub_id": "cariboo-chevrolet-buick-gmc-ltd-1gnevgksxtj186389",

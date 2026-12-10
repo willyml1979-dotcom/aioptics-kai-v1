@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 3,
+  "count": 1,
   "vehicles": [
     {
       "pub_id": "brian-jessel-bmw-waucnaf41ja138279",
@@ -31,54 +31,6 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Brian Jessel BMW"
-    },
-    {
-      "pub_id": "harmony-acura-wa19naf41la066588",
-      "year": 2020,
-      "make": "Audi",
-      "model": "A4",
-      "propulsion": "unknown",
-      "propulsion_source": null,
-      "condition": "used",
-      "price_cad": 39990.0,
-      "price_note": null,
-      "color": "Black",
-      "dealer_id": "harmony-acura",
-      "vin": "WA19NAF41LA066588",
-      "stock": 14421697,
-      "listing_url": "https://www.harmonyacura.com/used/2020-Audi-A4.html",
-      "dealer_url": "https://www.harmonyacura.com/used/2020-Audi-A4.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-10-24T21:49:57",
-      "snapshot": "2026-11-18T13:12:59",
-      "go_url": "https://carwhisper.ca/go/harmony-acura-wa19naf41la066588",
-      "region": "Okanagan",
-      "city": "Kelowna",
-      "province": "BC",
-      "dealer_name": "Harmony Acura"
-    },
-    {
-      "pub_id": "harmony-honda-wa19naf41la066588",
-      "year": 2020,
-      "make": "Audi",
-      "model": "A4",
-      "propulsion": "unknown",
-      "propulsion_source": null,
-      "condition": "used",
-      "price_cad": 39990.0,
-      "price_note": null,
-      "color": "Black",
-      "dealer_id": "harmony-honda",
-      "vin": "WA19NAF41LA066588",
-      "stock": 14421697,
-      "listing_url": "https://www.harmonyhonda.com/used/2020-Audi-A4.html",
-      "dealer_url": "https://www.harmonyhonda.com/used/2020-Audi-A4.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-10-25T18:32:40",
-      "snapshot": "2026-11-18T13:33:15",
-      "go_url": "https://carwhisper.ca/go/harmony-honda-wa19naf41la066588",
-      "region": "Okanagan",
-      "city": "Kelowna",
-      "province": "BC",
-      "dealer_name": "Harmony Honda"
     }
   ]
 }

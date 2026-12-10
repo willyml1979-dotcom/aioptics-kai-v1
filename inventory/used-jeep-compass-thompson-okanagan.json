@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 5,
+  "count": 6,
   "vehicles": [
     {
       "pub_id": "rivershore-chrysler-dodge-jeep-ram-3c4njddb2kt806160",
@@ -63,6 +63,35 @@
       "city": "Kamloops",
       "province": "BC",
       "dealer_name": "Rivershore Chrysler Dodge Jeep Ram"
+    },
+    {
+      "pub_id": "dearborn-motors-ltd-3c4njdbn4rt122993",
+      "year": 2024,
+      "make": "Jeep",
+      "model": "Compass",
+      "trim": "North 4x4",
+      "body_type": "suv",
+      "drivetrain": "4WD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 46769,
+      "price_cad": 25995.0,
+      "price_note": null,
+      "photo_url": "https://media.edealer.ca/w_994,h_708,q_90,c_l,op_bc,ow_100,v1/adjustment/MKLMMUP6HNGXXHMQPY2S5HEINY%3Binventory/C7ISC5DVLZASFEEIZFW3UPOD6A.webp",
+      "dealer_id": "dearborn-motors-ltd",
+      "vin": "3C4NJDBN4RT122993",
+      "stock": "NV005A",
+      "listing_url": "https://www.dearbornford.com/inventory/2024-jeep-compass-north-5V4TzZqRQKqUf5XAf3pXDQvdp/",
+      "dealer_url": "https://www.dearbornford.com/inventory/2024-jeep-compass-north-5V4TzZqRQKqUf5XAf3pXDQvdp/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T17:36:35",
+      "snapshot": "2026-12-09T17:37:31",
+      "go_url": "https://carwhisper.ca/go/dearborn-motors-ltd-3c4njdbn4rt122993",
+      "region": "Thompson-Okanagan",
+      "city": "Kamloops",
+      "province": "BC",
+      "dealer_name": "Dearborn Motors Ltd."
     },
     {
       "pub_id": "rivershore-chrysler-dodge-jeep-ram-3c4njdbn0st625734",

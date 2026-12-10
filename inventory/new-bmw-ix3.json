@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 2,
+  "count": 3,
   "vehicles": [
     {
       "pub_id": "park-shore-bmw-78111-487060",
@@ -28,6 +28,34 @@
       "city": "North Vancouver",
       "province": "BC",
       "dealer_name": "Park Shore BMW"
+    },
+    {
+      "pub_id": "bmw-langley-wbx33hr04vda74260",
+      "year": 2027,
+      "make": "BMW",
+      "model": "iX3",
+      "trim": "50 xDrive Sports Activity Vehicle",
+      "drivetrain": "AWD",
+      "propulsion": "electric",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 10,
+      "price_cad": 94155.0,
+      "price_note": null,
+      "color": "Brooklyn Grey Metallic",
+      "dealer_id": "bmw-langley",
+      "vin": "WBX33HR04VDA74260",
+      "stock": "121X3EV74260",
+      "listing_url": "https://bmwlangley.com/used/2027-bmw-ix3-50-xdrive-sports-activity-vehicle/WBX33HR04VDA74260",
+      "dealer_url": "https://bmwlangley.com/used/2027-bmw-ix3-50-xdrive-sports-activity-vehicle/WBX33HR04VDA74260?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T18:59:15",
+      "snapshot": "2026-12-09T19:00:28",
+      "go_url": "https://carwhisper.ca/go/bmw-langley-wbx33hr04vda74260",
+      "region": "Lower Mainland",
+      "city": "Langley",
+      "province": "BC",
+      "dealer_name": "BMW Langley"
     },
     {
       "pub_id": "bmw-nanaimo-mini-nanaimo-1791388-ontario-limited-78111-487060",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
   "condition": "used",
   "make": "mini",
   "files": [
@@ -50,12 +50,25 @@
       "condition": "used",
       "make": "mini",
       "model": "Paceman",
-      "count": 5,
+      "count": 3,
       "file": "inventory/used-mini-paceman.json",
       "models": [
         {
           "model": "Paceman",
-          "count": 5
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mini",
+      "model": "COOPER Countryman",
+      "count": 1,
+      "file": "inventory/used-mini-cooper-countryman.json",
+      "models": [
+        {
+          "model": "COOPER Countryman",
+          "count": 1
         }
       ]
     },
@@ -75,26 +88,26 @@
     {
       "condition": "used",
       "make": "mini",
-      "model": "Countryman",
-      "count": 18,
-      "file": "inventory/used-mini-countryman.json",
+      "model": "COOPER",
+      "count": 13,
+      "file": "inventory/used-mini-cooper.json",
       "models": [
         {
-          "model": "Countryman",
-          "count": 18
+          "model": "COOPER",
+          "count": 13
         }
       ]
     },
     {
       "condition": "used",
       "make": "mini",
-      "model": "COOPER",
-      "count": 14,
-      "file": "inventory/used-mini-cooper.json",
+      "model": "Countryman",
+      "count": 17,
+      "file": "inventory/used-mini-countryman.json",
       "models": [
         {
-          "model": "COOPER",
-          "count": 14
+          "model": "Countryman",
+          "count": 17
         }
       ]
     },
@@ -154,12 +167,12 @@
       "condition": "used",
       "make": "mini",
       "model": "John Cooper Works",
-      "count": 14,
+      "count": 11,
       "file": "inventory/used-mini-john-cooper-works.json",
       "models": [
         {
           "model": "John Cooper Works",
-          "count": 14
+          "count": 11
         }
       ]
     },
@@ -199,6 +212,19 @@
         {
           "model": "5 Door for salein Kelowna",
           "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mini",
+      "model": "Cooper Hardtop for salein Duncan",
+      "count": 1,
+      "file": "inventory/used-mini-cooper-hardtop-for-salein-duncan.json",
+      "models": [
+        {
+          "model": "Cooper Hardtop for salein Duncan",
+          "count": 1
         }
       ]
     },

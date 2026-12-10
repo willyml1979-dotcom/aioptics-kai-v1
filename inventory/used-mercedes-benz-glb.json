@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "kia-south-vancouver-w1n4m4hb1lw053495",
@@ -60,6 +60,34 @@
       "city": "Port Moody",
       "province": "BC",
       "dealer_name": "OpenRoad Lexus - Port Moody"
+    },
+    {
+      "pub_id": "kamloops-honda-cars-w1n4m4hb6mw125096",
+      "year": 2021,
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 56080,
+      "price_cad": 28995.0,
+      "price_note": null,
+      "color": "Silver",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/9fde872b-3e09-4e29-86b4-97a34a36cb35_c16cf74a-a579-4ab5-a7ca-574ac750c562.jpg",
+      "dealer_id": "kamloops-honda-cars",
+      "vin": "W1N4M4HB6MW125096",
+      "stock": "U18633V",
+      "listing_url": "https://www.kamloopshonda.ca/vehicles/2021/mercedes-benz/glb/kamloops/bc/ad14086654/?sale_class=used",
+      "dealer_url": "https://www.kamloopshonda.ca/vehicles/2021/mercedes-benz/glb/kamloops/bc/ad14086654/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T22:00:12",
+      "snapshot": "2026-12-09T22:06:33",
+      "go_url": "https://carwhisper.ca/go/kamloops-honda-cars-w1n4m4hb6mw125096",
+      "region": "Thompson-Okanagan",
+      "city": "Kamloops",
+      "province": "BC",
+      "dealer_name": "Kamloops Honda Cars"
     },
     {
       "pub_id": "harris-kia-w1n4m4hb6nw260595",

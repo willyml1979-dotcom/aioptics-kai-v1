@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
   "condition": "used",
   "make": "volvo",
   "files": [
@@ -7,12 +7,12 @@
       "condition": "used",
       "make": "volvo",
       "model": "V60",
-      "count": 2,
+      "count": 3,
       "file": "inventory/used-volvo-v60.json",
       "models": [
         {
           "model": "V60",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -34,12 +34,12 @@
       "make": "volvo",
       "model": "XC60",
       "shard": "Lower Mainland",
-      "count": 30,
+      "count": 31,
       "file": "inventory/used-volvo-xc60-lower-mainland.json",
       "models": [
         {
           "model": "XC60",
-          "count": 30
+          "count": 31
         }
       ]
     },
@@ -90,12 +90,12 @@
       "make": "volvo",
       "model": "XC60",
       "shard": "sin-region",
-      "count": 3,
+      "count": 5,
       "file": "inventory/used-volvo-xc60-sin-region.json",
       "models": [
         {
           "model": "XC60",
-          "count": 3
+          "count": 5
         }
       ]
     },
@@ -104,12 +104,12 @@
       "make": "volvo",
       "model": "XC90",
       "shard": "Lower Mainland",
-      "count": 21,
+      "count": 20,
       "file": "inventory/used-volvo-xc90-lower-mainland.json",
       "models": [
         {
           "model": "XC90",
-          "count": 21
+          "count": 20
         }
       ]
     },
@@ -146,12 +146,12 @@
       "make": "volvo",
       "model": "XC90",
       "shard": "Vancouver Island",
-      "count": 3,
+      "count": 4,
       "file": "inventory/used-volvo-xc90-vancouver-island.json",
       "models": [
         {
           "model": "XC90",
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -160,12 +160,12 @@
       "make": "volvo",
       "model": "XC90",
       "shard": "sin-region",
-      "count": 4,
+      "count": 6,
       "file": "inventory/used-volvo-xc90-sin-region.json",
       "models": [
         {
           "model": "XC90",
-          "count": 4
+          "count": 6
         }
       ]
     },
@@ -211,6 +211,19 @@
     {
       "condition": "used",
       "make": "volvo",
+      "model": "XC40",
+      "count": 19,
+      "file": "inventory/used-volvo-xc40.json",
+      "models": [
+        {
+          "model": "XC40",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "volvo",
       "model": "XC90T6 R-Design",
       "count": 1,
       "file": "inventory/used-volvo-xc90t6-r-design.json",
@@ -225,25 +238,12 @@
       "condition": "used",
       "make": "volvo",
       "model": "XC90 T6",
-      "count": 14,
+      "count": 11,
       "file": "inventory/used-volvo-xc90-t6.json",
       "models": [
         {
           "model": "XC90 T6",
-          "count": 14
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "volvo",
-      "model": "XC40",
-      "count": 18,
-      "file": "inventory/used-volvo-xc40.json",
-      "models": [
-        {
-          "model": "XC40",
-          "count": 18
+          "count": 11
         }
       ]
     },
@@ -257,6 +257,23 @@
         {
           "model": "Xc90 T8 Recharge R-Design",
           "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "volvo",
+      "model": "XC90 Recharge",
+      "count": 4,
+      "file": "inventory/used-volvo-xc90-recharge.json",
+      "models": [
+        {
+          "model": "XC90 Recharge",
+          "count": 3
+        },
+        {
+          "model": "Xc90 Recharge",
+          "count": 1
         }
       ]
     },
@@ -289,30 +306,13 @@
     {
       "condition": "used",
       "make": "volvo",
-      "model": "XC90 Recharge",
-      "count": 6,
-      "file": "inventory/used-volvo-xc90-recharge.json",
-      "models": [
-        {
-          "model": "XC90 Recharge",
-          "count": 4
-        },
-        {
-          "model": "Xc90 Recharge",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "volvo",
       "model": "V60 Cross Country",
-      "count": 16,
+      "count": 15,
       "file": "inventory/used-volvo-v60-cross-country.json",
       "models": [
         {
           "model": "V60 Cross Country",
-          "count": 16
+          "count": 15
         }
       ]
     },
@@ -345,13 +345,43 @@
     {
       "condition": "used",
       "make": "volvo",
+      "model": "S60 Recharge",
+      "count": 1,
+      "file": "inventory/used-volvo-s60-recharge.json",
+      "models": [
+        {
+          "model": "S60 Recharge",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "volvo",
       "model": "EX40",
-      "count": 16,
+      "count": 15,
       "file": "inventory/used-volvo-ex40.json",
       "models": [
         {
           "model": "EX40",
-          "count": 16
+          "count": 15
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "volvo",
+      "model": "XC60 Plug-in Hybrid",
+      "count": 4,
+      "file": "inventory/used-volvo-xc60-plug-in-hybrid.json",
+      "models": [
+        {
+          "model": "XC60 Plug-In Hybrid",
+          "count": 2
+        },
+        {
+          "model": "XC60 Plug-in Hybrid",
+          "count": 2
         }
       ]
     },
@@ -359,7 +389,7 @@
       "condition": "used",
       "make": "volvo",
       "model": "XC90 Plug-In Hybrid",
-      "count": 12,
+      "count": 13,
       "file": "inventory/used-volvo-xc90-plug-in-hybrid.json",
       "models": [
         {
@@ -372,20 +402,7 @@
         },
         {
           "model": "XC90 Plug-in Hybrid",
-          "count": 5
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "volvo",
-      "model": "XC60 Plug-In Hybrid",
-      "count": 2,
-      "file": "inventory/used-volvo-xc60-plug-in-hybrid.json",
-      "models": [
-        {
-          "model": "XC60 Plug-In Hybrid",
-          "count": 2
+          "count": 6
         }
       ]
     },
@@ -393,12 +410,12 @@
       "condition": "used",
       "make": "volvo",
       "model": "XC90 T6 AWD Momentum (6-Seat)",
-      "count": 14,
+      "count": 11,
       "file": "inventory/used-volvo-xc90-t6-awd-momentum-6-seat.json",
       "models": [
         {
           "model": "XC90 T6 AWD Momentum (6-Seat)",
-          "count": 14
+          "count": 11
         }
       ]
     },
@@ -463,19 +480,6 @@
       "models": [
         {
           "model": "S60 for salein Edmonton",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "volvo",
-      "model": "XC40R-DESIGN",
-      "count": 1,
-      "file": "inventory/used-volvo-xc40r-design.json",
-      "models": [
-        {
-          "model": "XC40R-DESIGN",
           "count": 1
         }
       ]

@@ -1,21 +1,25 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
   "condition": "used",
   "make": "bentley",
   "files": [
     {
       "condition": "used",
       "make": "bentley",
-      "count": 3,
+      "count": 10,
       "file": "inventory/used-bentley.json",
       "models": [
+        {
+          "model": "Bentayga",
+          "count": 4
+        },
         {
           "model": "Continental",
           "count": 1
         },
         {
           "model": "Continental GT",
-          "count": 2
+          "count": 5
         }
       ]
     }

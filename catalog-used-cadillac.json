@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
   "condition": "used",
   "make": "cadillac",
   "files": [
@@ -20,16 +20,29 @@
       "condition": "used",
       "make": "cadillac",
       "model": "Ats",
-      "count": 7,
+      "count": 5,
       "file": "inventory/used-cadillac-ats.json",
       "models": [
         {
           "model": "ATS",
-          "count": 1
+          "count": 2
         },
         {
           "model": "Ats",
-          "count": 6
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "cadillac",
+      "model": "XT5 AWD",
+      "count": 4,
+      "file": "inventory/used-cadillac-xt5-awd.json",
+      "models": [
+        {
+          "model": "XT5 AWD",
+          "count": 4
         }
       ]
     },
@@ -37,12 +50,12 @@
       "condition": "used",
       "make": "cadillac",
       "model": "XT4",
-      "count": 9,
+      "count": 10,
       "file": "inventory/used-cadillac-xt4.json",
       "models": [
         {
           "model": "XT4",
-          "count": 9
+          "count": 10
         }
       ]
     },
@@ -50,12 +63,12 @@
       "condition": "used",
       "make": "cadillac",
       "model": "XT5",
-      "count": 32,
+      "count": 31,
       "file": "inventory/used-cadillac-xt5.json",
       "models": [
         {
           "model": "XT5",
-          "count": 32
+          "count": 31
         }
       ]
     },
@@ -76,12 +89,12 @@
       "condition": "used",
       "make": "cadillac",
       "model": "CTS",
-      "count": 16,
+      "count": 13,
       "file": "inventory/used-cadillac-cts.json",
       "models": [
         {
           "model": "CTS",
-          "count": 16
+          "count": 13
         }
       ]
     },
@@ -90,12 +103,12 @@
       "make": "cadillac",
       "model": "Escalade",
       "shard": "part1",
-      "count": 25,
+      "count": 24,
       "file": "inventory/used-cadillac-escalade-part1.json",
       "models": [
         {
           "model": "Escalade",
-          "count": 25
+          "count": 24
         }
       ]
     },
@@ -104,12 +117,12 @@
       "make": "cadillac",
       "model": "Escalade",
       "shard": "part2",
-      "count": 25,
+      "count": 24,
       "file": "inventory/used-cadillac-escalade-part2.json",
       "models": [
         {
           "model": "Escalade",
-          "count": 25
+          "count": 24
         }
       ]
     },
@@ -118,12 +131,12 @@
       "make": "cadillac",
       "model": "Escalade",
       "shard": "part3",
-      "count": 25,
+      "count": 24,
       "file": "inventory/used-cadillac-escalade-part3.json",
       "models": [
         {
           "model": "Escalade",
-          "count": 25
+          "count": 24
         }
       ]
     },
@@ -314,6 +327,19 @@
         {
           "model": "CT5 for salein Maple Ridge",
           "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "cadillac",
+      "model": "Escalade Platinum",
+      "count": 2,
+      "file": "inventory/used-cadillac-escalade-platinum.json",
+      "models": [
+        {
+          "model": "Escalade Platinum",
+          "count": 2
         }
       ]
     },

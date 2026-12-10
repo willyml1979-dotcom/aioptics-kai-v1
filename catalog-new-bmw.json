@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
   "condition": "new",
   "make": "bmw",
   "files": [
@@ -7,12 +7,12 @@
       "condition": "new",
       "make": "bmw",
       "model": "2 Series",
-      "count": 35,
+      "count": 37,
       "file": "inventory/new-bmw-2-series.json",
       "models": [
         {
           "model": "2 Series",
-          "count": 35
+          "count": 37
         }
       ]
     },
@@ -62,12 +62,12 @@
       "make": "bmw",
       "model": "X1",
       "shard": "part1",
-      "count": 28,
+      "count": 30,
       "file": "inventory/new-bmw-x1-part1.json",
       "models": [
         {
           "model": "X1",
-          "count": 28
+          "count": 30
         }
       ]
     },
@@ -76,12 +76,12 @@
       "make": "bmw",
       "model": "X1",
       "shard": "part2",
-      "count": 28,
+      "count": 30,
       "file": "inventory/new-bmw-x1-part2.json",
       "models": [
         {
           "model": "X1",
-          "count": 28
+          "count": 30
         }
       ]
     },
@@ -90,12 +90,12 @@
       "make": "bmw",
       "model": "X1",
       "shard": "part3",
-      "count": 28,
+      "count": 30,
       "file": "inventory/new-bmw-x1-part3.json",
       "models": [
         {
           "model": "X1",
-          "count": 28
+          "count": 30
         }
       ]
     },
@@ -104,12 +104,12 @@
       "make": "bmw",
       "model": "X1",
       "shard": "part4",
-      "count": 28,
+      "count": 30,
       "file": "inventory/new-bmw-x1-part4.json",
       "models": [
         {
           "model": "X1",
-          "count": 28
+          "count": 30
         }
       ]
     },
@@ -131,12 +131,27 @@
       "condition": "new",
       "make": "bmw",
       "model": "X2",
-      "count": 33,
-      "file": "inventory/new-bmw-x2.json",
+      "shard": "Lower Mainland",
+      "count": 31,
+      "file": "inventory/new-bmw-x2-lower-mainland.json",
       "models": [
         {
           "model": "X2",
-          "count": 33
+          "count": 31
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "bmw",
+      "model": "X2",
+      "shard": "Vancouver Island",
+      "count": 3,
+      "file": "inventory/new-bmw-x2-vancouver-island.json",
+      "models": [
+        {
+          "model": "X2",
+          "count": 3
         }
       ]
     },
@@ -199,12 +214,12 @@
       "make": "bmw",
       "model": "X3",
       "shard": "part1",
-      "count": 31,
+      "count": 32,
       "file": "inventory/new-bmw-x3-part1.json",
       "models": [
         {
           "model": "X3",
-          "count": 31
+          "count": 32
         }
       ]
     },
@@ -213,12 +228,12 @@
       "make": "bmw",
       "model": "X3",
       "shard": "part2",
-      "count": 30,
+      "count": 32,
       "file": "inventory/new-bmw-x3-part2.json",
       "models": [
         {
           "model": "X3",
-          "count": 30
+          "count": 32
         }
       ]
     },
@@ -252,12 +267,12 @@
       "condition": "new",
       "make": "bmw",
       "model": "4 Series",
-      "count": 17,
+      "count": 18,
       "file": "inventory/new-bmw-4-series.json",
       "models": [
         {
           "model": "4 Series",
-          "count": 17
+          "count": 18
         }
       ]
     },
@@ -330,12 +345,12 @@
       "condition": "new",
       "make": "bmw",
       "model": "5 Series",
-      "count": 15,
+      "count": 16,
       "file": "inventory/new-bmw-5-series.json",
       "models": [
         {
           "model": "5 Series",
-          "count": 15
+          "count": 16
         }
       ]
     },
@@ -343,12 +358,12 @@
       "condition": "new",
       "make": "bmw",
       "model": "iX3",
-      "count": 2,
+      "count": 3,
       "file": "inventory/new-bmw-ix3.json",
       "models": [
         {
           "model": "iX3",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -499,12 +514,12 @@
       "condition": "new",
       "make": "bmw",
       "model": "X5",
-      "count": 15,
+      "count": 22,
       "file": "inventory/new-bmw-x5.json",
       "models": [
         {
           "model": "X5",
-          "count": 15
+          "count": 22
         }
       ]
     },
@@ -564,12 +579,12 @@
       "condition": "new",
       "make": "bmw",
       "model": "X6",
-      "count": 20,
+      "count": 21,
       "file": "inventory/new-bmw-x6.json",
       "models": [
         {
           "model": "X6",
-          "count": 20
+          "count": 21
         }
       ]
     },
@@ -733,12 +748,12 @@
       "condition": "new",
       "make": "bmw",
       "model": "7 Series",
-      "count": 6,
+      "count": 7,
       "file": "inventory/new-bmw-7-series.json",
       "models": [
         {
           "model": "7 Series",
-          "count": 6
+          "count": 7
         }
       ]
     },

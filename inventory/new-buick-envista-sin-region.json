@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "murray-chevrolet-buick-gmc-merritt-kl47lae28tb265550",
@@ -26,11 +26,35 @@
       "listing_url": "https://www.murraygmmerritt.com/inventory/New-2026-Buick-Envista-Preferred-KL47LAE28TB265550/",
       "dealer_url": "https://www.murraygmmerritt.com/inventory/New-2026-Buick-Envista-Preferred-KL47LAE28TB265550/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-18T12:41:20",
-      "snapshot": "2026-11-18T12:41:36",
+      "snapshot": "2026-12-09T20:54:12",
       "go_url": "https://carwhisper.ca/go/murray-chevrolet-buick-gmc-merritt-kl47lae28tb265550",
       "city": "Merritt",
       "province": "BC",
       "dealer_name": "Murray Chevrolet Buick GMC Merritt"
+    },
+    {
+      "pub_id": "gustafson-s-central-chevrolet-gmc-buick-ltd-69301-474162",
+      "year": 2026,
+      "make": "Buick",
+      "model": "Envista",
+      "trim": "FWD 4dr Preferred",
+      "drivetrain": "FWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "price_cad": 32149.0,
+      "price_note": null,
+      "dealer_id": "gustafson-s-central-chevrolet-gmc-buick-ltd",
+      "stock": "69301-474162",
+      "listing_url": "https://www.gustafsonscentralgm.ca/new/2026-Buick-Envista.html",
+      "dealer_url": "https://www.gustafsonscentralgm.ca/new/2026-Buick-Envista.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T21:00:41",
+      "snapshot": "2026-12-09T21:02:19",
+      "go_url": "https://carwhisper.ca/go/gustafson-s-central-chevrolet-gmc-buick-ltd-69301-474162",
+      "city": "100 Mile House",
+      "province": "BC",
+      "dealer_name": "Gustafson's Central Chevrolet GMC Buick Ltd."
     },
     {
       "pub_id": "applewood-chevrolet-buick-gmc-kl47lae27tb208207",

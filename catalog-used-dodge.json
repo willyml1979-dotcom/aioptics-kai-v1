@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
   "condition": "used",
   "make": "dodge",
   "files": [
@@ -26,12 +26,12 @@
       "make": "dodge",
       "model": "GRAND CARAVAN",
       "shard": "Lower Mainland",
-      "count": 28,
+      "count": 25,
       "file": "inventory/used-dodge-grand-caravan-lower-mainland.json",
       "models": [
         {
           "model": "Grand Caravan",
-          "count": 28
+          "count": 25
         }
       ]
     },
@@ -58,12 +58,12 @@
       "make": "dodge",
       "model": "GRAND CARAVAN",
       "shard": "Okanagan",
-      "count": 4,
+      "count": 5,
       "file": "inventory/used-dodge-grand-caravan-okanagan.json",
       "models": [
         {
           "model": "Grand Caravan",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -72,27 +72,13 @@
       "make": "dodge",
       "model": "GRAND CARAVAN",
       "shard": "Vancouver Island",
-      "count": 5,
+      "count": 4,
       "file": "inventory/used-dodge-grand-caravan-vancouver-island.json",
       "models": [
         {
           "model": "GRAND CARAVAN",
           "count": 1
         },
-        {
-          "model": "Grand Caravan",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "GRAND CARAVAN",
-      "shard": "sin-region",
-      "count": 3,
-      "file": "inventory/used-dodge-grand-caravan-sin-region.json",
-      "models": [
         {
           "model": "Grand Caravan",
           "count": 3
@@ -102,13 +88,31 @@
     {
       "condition": "used",
       "make": "dodge",
+      "model": "GRAND CARAVAN",
+      "shard": "sin-region",
+      "count": 2,
+      "file": "inventory/used-dodge-grand-caravan-sin-region.json",
+      "models": [
+        {
+          "model": "GRAND CARAVAN",
+          "count": 1
+        },
+        {
+          "model": "Grand Caravan",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "dodge",
       "model": "Journey",
-      "count": 33,
+      "count": 31,
       "file": "inventory/used-dodge-journey.json",
       "models": [
         {
           "model": "Journey",
-          "count": 33
+          "count": 31
         }
       ]
     },
@@ -135,12 +139,12 @@
       "make": "dodge",
       "model": "Durango",
       "shard": "Lower Mainland",
-      "count": 10,
+      "count": 14,
       "file": "inventory/used-dodge-durango-lower-mainland.json",
       "models": [
         {
           "model": "Durango",
-          "count": 10
+          "count": 14
         }
       ]
     },
@@ -181,12 +185,12 @@
       "make": "dodge",
       "model": "Durango",
       "shard": "Thompson-Okanagan",
-      "count": 4,
+      "count": 3,
       "file": "inventory/used-dodge-durango-thompson-okanagan.json",
       "models": [
         {
           "model": "Durango",
-          "count": 4
+          "count": 3
         }
       ]
     },
@@ -209,12 +213,16 @@
       "make": "dodge",
       "model": "Durango",
       "shard": "sin-region",
-      "count": 22,
+      "count": 25,
       "file": "inventory/used-dodge-durango-sin-region.json",
       "models": [
         {
+          "model": "DURANGO",
+          "count": 1
+        },
+        {
           "model": "Durango",
-          "count": 22
+          "count": 24
         }
       ]
     },
@@ -269,13 +277,13 @@
       "condition": "used",
       "make": "dodge",
       "model": "Charger",
-      "shard": "Lower Mainland",
-      "count": 32,
-      "file": "inventory/used-dodge-charger-lower-mainland.json",
+      "shard": "part1",
+      "count": 27,
+      "file": "inventory/used-dodge-charger-part1.json",
       "models": [
         {
           "model": "Charger",
-          "count": 32
+          "count": 27
         }
       ]
     },
@@ -283,55 +291,13 @@
       "condition": "used",
       "make": "dodge",
       "model": "Charger",
-      "shard": "Norte/Cariboo",
-      "count": 1,
-      "file": "inventory/used-dodge-charger-norte-cariboo.json",
+      "shard": "part2",
+      "count": 27,
+      "file": "inventory/used-dodge-charger-part2.json",
       "models": [
         {
           "model": "Charger",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "Charger",
-      "shard": "Okanagan",
-      "count": 4,
-      "file": "inventory/used-dodge-charger-okanagan.json",
-      "models": [
-        {
-          "model": "Charger",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "Charger",
-      "shard": "Vancouver Island",
-      "count": 4,
-      "file": "inventory/used-dodge-charger-vancouver-island.json",
-      "models": [
-        {
-          "model": "Charger",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "Charger",
-      "shard": "sin-region",
-      "count": 8,
-      "file": "inventory/used-dodge-charger-sin-region.json",
-      "models": [
-        {
-          "model": "Charger",
-          "count": 8
+          "count": 27
         }
       ]
     },
@@ -353,12 +319,12 @@
       "make": "dodge",
       "model": "Challenger",
       "shard": "Lower Mainland",
-      "count": 20,
+      "count": 21,
       "file": "inventory/used-dodge-challenger-lower-mainland.json",
       "models": [
         {
           "model": "Challenger",
-          "count": 20
+          "count": 21
         }
       ]
     },
@@ -367,12 +333,12 @@
       "make": "dodge",
       "model": "Challenger",
       "shard": "Norte/Cariboo",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-dodge-challenger-norte-cariboo.json",
       "models": [
         {
           "model": "Challenger",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -381,12 +347,12 @@
       "make": "dodge",
       "model": "Challenger",
       "shard": "Okanagan",
-      "count": 5,
+      "count": 3,
       "file": "inventory/used-dodge-challenger-okanagan.json",
       "models": [
         {
           "model": "Challenger",
-          "count": 5
+          "count": 3
         }
       ]
     },
@@ -409,12 +375,12 @@
       "make": "dodge",
       "model": "Challenger",
       "shard": "Vancouver Island",
-      "count": 4,
+      "count": 3,
       "file": "inventory/used-dodge-challenger-vancouver-island.json",
       "models": [
         {
           "model": "Challenger",
-          "count": 4
+          "count": 3
         }
       ]
     },
@@ -427,8 +393,12 @@
       "file": "inventory/used-dodge-challenger-sin-region.json",
       "models": [
         {
+          "model": "CHALLENGER",
+          "count": 1
+        },
+        {
           "model": "Challenger",
-          "count": 6
+          "count": 5
         }
       ]
     },
@@ -683,12 +653,12 @@
       "condition": "used",
       "make": "dodge",
       "model": "Charger for salein Kelowna",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-dodge-charger-for-salein-kelowna.json",
       "models": [
         {
           "model": "Charger for salein Kelowna",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -696,12 +666,12 @@
       "condition": "used",
       "make": "dodge",
       "model": "Challenger for salein Kelowna",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-dodge-challenger-for-salein-kelowna.json",
       "models": [
         {
           "model": "Challenger for salein Kelowna",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -747,19 +717,6 @@
     {
       "condition": "used",
       "make": "dodge",
-      "model": "Dart",
-      "count": 5,
-      "file": "inventory/used-dodge-dart.json",
-      "models": [
-        {
-          "model": "Dart",
-          "count": 5
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
       "model": "Avenger",
       "count": 1,
       "file": "inventory/used-dodge-avenger.json",
@@ -773,13 +730,26 @@
     {
       "condition": "used",
       "make": "dodge",
+      "model": "Dart",
+      "count": 4,
+      "file": "inventory/used-dodge-dart.json",
+      "models": [
+        {
+          "model": "Dart",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "dodge",
       "model": "Grand Caravan for salein Duncan",
-      "count": 3,
+      "count": 2,
       "file": "inventory/used-dodge-grand-caravan-for-salein-duncan.json",
       "models": [
         {
           "model": "Grand Caravan for salein Duncan",
-          "count": 3
+          "count": 2
         }
       ]
     },
@@ -813,12 +783,12 @@
       "condition": "used",
       "make": "dodge",
       "model": "Charger for salein Duncan",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-dodge-charger-for-salein-duncan.json",
       "models": [
         {
           "model": "Charger for salein Duncan",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -826,12 +796,12 @@
       "condition": "used",
       "make": "dodge",
       "model": "Challenger for salein Duncan",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-dodge-challenger-for-salein-duncan.json",
       "models": [
         {
           "model": "Challenger for salein Duncan",
-          "count": 1
+          "count": 2
         }
       ]
     },

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 13,
+  "count": 15,
   "vehicles": [
     {
       "pub_id": "prince-george-ford-2gkflze35f6223728",
@@ -310,6 +310,36 @@
       "dealer_name": "Bannister Chevrolet Buick GMC Dawson Creek Ltd."
     },
     {
+      "pub_id": "cariboo-ford-ltd-3gkalueg6tl150151",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Terrain",
+      "trim": "AWD Elevation",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 29674,
+      "price_cad": 38888.0,
+      "price_note": null,
+      "color": "Gray",
+      "photo_url": "https://media.edealer.ca/w_994,h_708,q_90,c_l,op_mc,ow_100,v1/adjustment/WFVSRWA53BGTBMTYLYXNZ3GRYA%3Binventory/7RKS2IFVBVG2FJTMJ4D7FUUZQU.webp",
+      "dealer_id": "cariboo-ford-ltd",
+      "vin": "3GKALUEG6TL150151",
+      "stock": "4031",
+      "listing_url": "https://www.caribooford.com/inventory/2026-gmc-terrain-awd-elevation-62qSRYf6So2H9WiEUq4qBAvdp/",
+      "dealer_url": "https://www.caribooford.com/inventory/2026-gmc-terrain-awd-elevation-62qSRYf6So2H9WiEUq4qBAvdp/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T17:31:25",
+      "snapshot": "2026-12-09T17:33:41",
+      "go_url": "https://carwhisper.ca/go/cariboo-ford-ltd-3gkalueg6tl150151",
+      "region": "Norte/Cariboo",
+      "city": "Quesnel",
+      "province": "BC",
+      "dealer_name": "Cariboo Ford Ltd."
+    },
+    {
       "pub_id": "bannister-chevrolet-buick-gmc-dawson-creek-ltd-3gkalueg7tl140731",
       "year": 2026,
       "make": "GMC",
@@ -368,6 +398,42 @@
       "city": "Williams Lake",
       "province": "BC",
       "dealer_name": "Cariboo Chevrolet Buick GMC Ltd."
+    },
+    {
+      "pub_id": "honda-fort-st-john-bwb-motors-ltd-3gkaltex1kl329559",
+      "year": 2019,
+      "make": "GMC",
+      "model": "Terrain",
+      "trim": "SLE",
+      "drivetrain": "AWD",
+      "equipment": [
+        "Safety",
+        "Accessories",
+        "Chassis",
+        "Powertrain",
+        "Seating",
+        "Exterior"
+      ],
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "odometer_km": 154124,
+      "price_cad": null,
+      "price_note": "precio no publicado en la fuente",
+      "color": "Blue Emerald Metallic ",
+      "photo_url": "https://www.hondafsj.com/wp-content/themes/base/resources/assets/images/better-photo.jpg",
+      "dealer_id": "honda-fort-st-john-bwb-motors-ltd",
+      "vin": "3gkaltex1kl329559",
+      "stock": "27025A",
+      "listing_url": "https://www.hondafsj.com/view/used-2019-gmc-terrain-1984893/",
+      "dealer_url": "https://www.hondafsj.com/view/used-2019-gmc-terrain-1984893/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T21:53:18",
+      "snapshot": "2026-12-09T21:56:19",
+      "go_url": "https://carwhisper.ca/go/honda-fort-st-john-bwb-motors-ltd-3gkaltex1kl329559",
+      "region": "Norte/Cariboo",
+      "city": "Fort St. John",
+      "province": "BC",
+      "dealer_name": "Honda Fort St. John (BWB Motors LTD)"
     }
   ]
 }

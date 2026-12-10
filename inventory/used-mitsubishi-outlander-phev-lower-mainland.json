@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 19,
+  "count": 20,
   "vehicles": [
     {
       "pub_id": "murray-kia-abbotsford-ja4j24a52jz618976",
@@ -85,6 +85,35 @@
       "city": "Surrey",
       "province": "BC",
       "dealer_name": "Go Langley Mitsubishi"
+    },
+    {
+      "pub_id": "murray-hyundai-white-rock-ja4t5va98rz608697",
+      "year": 2024,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "propulsion": "plug-in hybrid",
+      "propulsion_source": "model_trim_name",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 67126,
+      "price_cad": 35491.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/84b6167f-1304-4ac3-8756-abe49c5212c7_20c91011-28f2-4773-88d9-a67b8b955595.jpg?promo=5a078b63-3363-4598-a530-b4e00c2e5286_1&overlay-type=tadv",
+      "dealer_id": "murray-hyundai-white-rock",
+      "vin": "JA4T5VA98RZ608697",
+      "stock": "KE70986",
+      "listing_url": "https://www.murrayhyundaiwhiterock.com/vehicles/2024/mitsubishi/outlander-phev/surrey/bc/ad14158626/?sale_class=used",
+      "dealer_url": "https://www.murrayhyundaiwhiterock.com/vehicles/2024/mitsubishi/outlander-phev/surrey/bc/ad14158626/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T21:18:35",
+      "snapshot": "2026-12-09T21:21:22",
+      "go_url": "https://carwhisper.ca/go/murray-hyundai-white-rock-ja4t5va98rz608697",
+      "region": "Lower Mainland",
+      "city": "Surrey",
+      "province": "BC",
+      "dealer_name": "Murray Hyundai White Rock"
     },
     {
       "pub_id": "go-langley-mitsubishi-ja4t5va96pz613880",

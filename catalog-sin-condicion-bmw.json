@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
   "condition": "sin-condicion",
   "make": "bmw",
   "files": [
     {
       "condition": "sin-condicion",
       "make": "bmw",
-      "count": 3,
+      "count": 4,
       "file": "inventory/sin-condicion-bmw.json",
       "models": [
         {
           "model": "3 Series for salein British Columbia",
+          "count": 2
+        },
+        {
+          "model": "X3 for salein British Columbia",
           "count": 1
         },
         {
           "model": "X5 for salein British Columbia",
-          "count": 1
-        },
-        {
-          "model": "iX for salein British Columbia",
           "count": 1
         }
       ]

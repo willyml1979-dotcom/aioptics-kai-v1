@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
   "condition": "new",
   "make": "ram",
   "files": [
@@ -330,12 +330,12 @@
       "make": "ram",
       "model": "1500",
       "shard": "part24",
-      "count": 9,
+      "count": 12,
       "file": "inventory/new-ram-1500-part24.json",
       "models": [
         {
           "model": "1500",
-          "count": 9
+          "count": 12
         }
       ]
     },
@@ -883,6 +883,19 @@
         {
           "model": "3500 for salein Kelowna",
           "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "ram",
+      "model": "ProMaster Cargo Van for salein Nanaimo",
+      "count": 1,
+      "file": "inventory/new-ram-promaster-cargo-van-for-salein-nanaimo.json",
+      "models": [
+        {
+          "model": "ProMaster Cargo Van for salein Nanaimo",
+          "count": 1
         }
       ]
     },

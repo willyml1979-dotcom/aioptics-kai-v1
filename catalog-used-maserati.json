@@ -1,21 +1,25 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
   "condition": "used",
   "make": "maserati",
   "files": [
     {
       "condition": "used",
       "make": "maserati",
-      "count": 32,
+      "count": 30,
       "file": "inventory/used-maserati.json",
       "models": [
         {
           "model": "Ghibli",
-          "count": 15
+          "count": 12
+        },
+        {
+          "model": "GranTurismo",
+          "count": 1
         },
         {
           "model": "GranTurismo 4.7",
-          "count": 14
+          "count": 10
         },
         {
           "model": "Granturismo for salein Mission",
@@ -28,6 +32,14 @@
         {
           "model": "Levante",
           "count": 1
+        },
+        {
+          "model": "Levante S",
+          "count": 2
+        },
+        {
+          "model": "Quattroporte",
+          "count": 2
         }
       ]
     }

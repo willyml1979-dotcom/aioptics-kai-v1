@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 30,
   "vehicles": [
@@ -529,34 +529,6 @@
       "dealer_name": "Go Kia West"
     },
     {
-      "pub_id": "marine-chrysler-dodge-jeep-ltd-kndpucdf1s7385811",
-      "year": 2025,
-      "make": "Kia",
-      "model": "Sportage",
-      "drivetrain": "AWD",
-      "propulsion": "gas",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "used",
-      "odometer_km": 67551,
-      "price_cad": 28800.0,
-      "price_note": null,
-      "color": "Black",
-      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/05246aba-028a-4bfa-9a1e-97a40c6b11c2_1131964b-f465-4c73-bbae-45b3600e5ca4.jpg?promo=d10fea64-0eea-468d-8454-277be29b5412_3&overlay-type=tadv",
-      "dealer_id": "marine-chrysler-dodge-jeep-ltd",
-      "vin": "KNDPUCDF1S7385811",
-      "stock": "BI8526",
-      "listing_url": "https://www.marinechrysler.com/vehicles/2025/kia/sportage/vancouver/bc/ad14069370/?sale_class=used",
-      "dealer_url": "https://www.marinechrysler.com/vehicles/2025/kia/sportage/vancouver/bc/ad14069370/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-18T04:57:59",
-      "snapshot": "2026-11-18T13:37:53",
-      "go_url": "https://carwhisper.ca/go/marine-chrysler-dodge-jeep-ltd-kndpucdf1s7385811",
-      "region": "Lower Mainland",
-      "city": "Vancouver",
-      "province": "BC",
-      "dealer_name": "Marine Chrysler Dodge Jeep Ltd."
-    },
-    {
       "pub_id": "applewood-infiniti-langley-kndpu3df8s7384591",
       "year": 2025,
       "make": "Kia",
@@ -834,6 +806,33 @@
       "city": "Burnaby",
       "province": "BC",
       "dealer_name": "Coastal Ford Burnaby"
+    },
+    {
+      "pub_id": "go-kia-west-kndpucdf3t7467086",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 43214,
+      "price_cad": 31899.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/aefca299-cb1d-47cf-873e-4e7c9899d4e4_04145e61-7979-4966-b3d7-7288c3d82ca0.jpg",
+      "dealer_id": "go-kia-west",
+      "vin": "KNDPUCDF3T7467086",
+      "stock": "PW1432",
+      "listing_url": "https://www.kiawest.com/vehicles/2026/kia/sportage/coquitlam/bc/71426914/?sale_class=used",
+      "dealer_url": "https://www.kiawest.com/vehicles/2026/kia/sportage/coquitlam/bc/71426914/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-11-17T22:02:26",
+      "snapshot": "2026-11-18T16:11:15",
+      "go_url": "https://carwhisper.ca/go/go-kia-west-kndpucdf3t7467086",
+      "region": "Lower Mainland",
+      "city": "Coquitlam",
+      "province": "BC",
+      "dealer_name": "Go Kia West"
     }
   ]
 }

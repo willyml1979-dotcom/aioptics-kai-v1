@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "sun-country-toyota-1fter4fh6lla34480",
@@ -89,6 +89,35 @@
       "city": "Kamloops",
       "province": "BC",
       "dealer_name": "Kamloops Kia"
+    },
+    {
+      "pub_id": "dearborn-motors-ltd-1fter4fh9nld00738",
+      "year": 2022,
+      "make": "Ford",
+      "model": "Ranger",
+      "trim": "XLT 4WD SuperCrew 5' Box",
+      "body_type": "truck",
+      "drivetrain": "4WD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 85006,
+      "price_cad": null,
+      "price_note": "precio no publicado en la fuente",
+      "photo_url": "https://d32bw184sa7h97.cloudfront.net/wp-content/uploads/2026/11/18135531/Default-Image-1.jpg",
+      "dealer_id": "dearborn-motors-ltd",
+      "vin": "1FTER4FH9NLD00738",
+      "stock": "XT757A",
+      "listing_url": "https://www.dearbornford.com/inventory/2022-ford-ranger-xlt-Li3l6gDpRdqhILowNpW95Avdp/",
+      "dealer_url": "https://www.dearbornford.com/inventory/2022-ford-ranger-xlt-Li3l6gDpRdqhILowNpW95Avdp/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T17:35:09",
+      "snapshot": "2026-12-09T17:37:31",
+      "go_url": "https://carwhisper.ca/go/dearborn-motors-ltd-1fter4fh9nld00738",
+      "region": "Thompson-Okanagan",
+      "city": "Kamloops",
+      "province": "BC",
+      "dealer_name": "Dearborn Motors Ltd."
     },
     {
       "pub_id": "kamloops-ford-lincoln-ltd-1fter4fh9mld45306",

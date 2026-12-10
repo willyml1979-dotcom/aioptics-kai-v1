@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 3,
   "vehicles": [
     {
       "pub_id": "openroad-lexus-richmond-58ab21b12nu013576",
@@ -87,34 +87,6 @@
       "city": "Richmond",
       "province": "BC",
       "dealer_name": "OpenRoad Lexus Richmond"
-    },
-    {
-      "pub_id": "duncan-chrysler-dodge-jeep-ram-ltd-58ab21b11pu013779",
-      "year": 2023,
-      "make": "Lexus",
-      "model": "ES",
-      "drivetrain": "FWD",
-      "propulsion": "hybrid",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "used",
-      "odometer_km": 87855,
-      "price_cad": 41210.0,
-      "price_note": null,
-      "color": "Grey",
-      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/17ba262f-a4f9-4f13-b9ac-08ebfd82deaa_f8afc78a-dd80-4a0f-ac9f-ae9df17d5670.jpg",
-      "dealer_id": "duncan-chrysler-dodge-jeep-ram-ltd",
-      "vin": "58AB21B11PU013779",
-      "stock": "FP13779",
-      "listing_url": "https://www.duncandodge.ca/vehicles/2023/lexus/es/duncan/bc/70176023/?sale_class=used",
-      "dealer_url": "https://www.duncandodge.ca/vehicles/2023/lexus/es/duncan/bc/70176023/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-17T14:53:50",
-      "snapshot": "2026-11-18T12:32:31",
-      "go_url": "https://carwhisper.ca/go/duncan-chrysler-dodge-jeep-ram-ltd-58ab21b11pu013779",
-      "region": "Vancouver Island",
-      "city": "Duncan",
-      "province": "BC",
-      "dealer_name": "Duncan Chrysler Dodge Jeep Ram Ltd."
     }
   ]
 }

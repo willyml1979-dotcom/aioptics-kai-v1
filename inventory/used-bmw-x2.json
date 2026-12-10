@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 10,
+  "count": 11,
   "vehicles": [
     {
       "pub_id": "destination-kingsway-honda-vancouver-wbxyj5c34jef70306",
@@ -30,6 +30,36 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Destination Kingsway Honda Vancouver"
+    },
+    {
+      "pub_id": "mainland-ford-ltd-wbxyj5c33jef75027",
+      "year": 2018,
+      "make": "BMW",
+      "model": "X2",
+      "trim": "Sports Activity Coupe",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 78454,
+      "price_cad": 22982.0,
+      "price_note": null,
+      "color": "Black",
+      "photo_url": "https://media.edealer.ca/w_994,h_708,q_90,c_l,v1/trim/DJM362VGKNAH7IRUUJAOWW3XE4.webp",
+      "dealer_id": "mainland-ford-ltd",
+      "vin": "WBXYJ5C33JEF75027",
+      "stock": "26ME1451AA",
+      "listing_url": "https://www.mainlandford.com/inventory/2018-bmw-x2-xdrive28i-tSwD1oMpTxu3iEov4QXMFgvdp/",
+      "dealer_url": "https://www.mainlandford.com/inventory/2018-bmw-x2-xdrive28i-tSwD1oMpTxu3iEov4QXMFgvdp/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T17:30:11",
+      "snapshot": "2026-12-09T17:35:12",
+      "go_url": "https://carwhisper.ca/go/mainland-ford-ltd-wbxyj5c33jef75027",
+      "region": "Lower Mainland",
+      "city": "Surrey",
+      "province": "BC",
+      "dealer_name": "Mainland Ford Ltd."
     },
     {
       "pub_id": "openroad-lexus-port-moody-wbx63gm07s5345524",

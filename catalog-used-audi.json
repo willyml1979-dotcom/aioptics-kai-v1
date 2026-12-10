@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
   "condition": "used",
   "make": "audi",
   "files": [
@@ -8,12 +8,12 @@
       "make": "audi",
       "model": "Q3",
       "shard": "part1",
-      "count": 28,
+      "count": 30,
       "file": "inventory/used-audi-q3-part1.json",
       "models": [
         {
           "model": "Q3",
-          "count": 28
+          "count": 30
         }
       ]
     },
@@ -22,12 +22,12 @@
       "make": "audi",
       "model": "Q3",
       "shard": "part2",
-      "count": 27,
+      "count": 30,
       "file": "inventory/used-audi-q3-part2.json",
       "models": [
         {
           "model": "Q3",
-          "count": 27
+          "count": 30
         }
       ]
     },
@@ -36,12 +36,12 @@
       "make": "audi",
       "model": "Q5",
       "shard": "part1",
-      "count": 27,
+      "count": 28,
       "file": "inventory/used-audi-q5-part1.json",
       "models": [
         {
           "model": "Q5",
-          "count": 27
+          "count": 28
         }
       ]
     },
@@ -50,12 +50,12 @@
       "make": "audi",
       "model": "Q5",
       "shard": "part2",
-      "count": 27,
+      "count": 28,
       "file": "inventory/used-audi-q5-part2.json",
       "models": [
         {
           "model": "Q5",
-          "count": 27
+          "count": 28
         }
       ]
     },
@@ -64,12 +64,12 @@
       "make": "audi",
       "model": "Q5",
       "shard": "part3",
-      "count": 27,
+      "count": 28,
       "file": "inventory/used-audi-q5-part3.json",
       "models": [
         {
           "model": "Q5",
-          "count": 27
+          "count": 28
         }
       ]
     },
@@ -78,12 +78,12 @@
       "make": "audi",
       "model": "Q5",
       "shard": "part4",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-audi-q5-part4.json",
       "models": [
         {
           "model": "Q5",
-          "count": 25
+          "count": 26
         }
       ]
     },
@@ -116,13 +116,26 @@
     {
       "condition": "used",
       "make": "audi",
+      "model": "A6",
+      "count": 5,
+      "file": "inventory/used-audi-a6.json",
+      "models": [
+        {
+          "model": "A6",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
       "model": "Q7",
-      "count": 20,
+      "count": 24,
       "file": "inventory/used-audi-q7.json",
       "models": [
         {
           "model": "Q7",
-          "count": 20
+          "count": 24
         }
       ]
     },
@@ -156,25 +169,12 @@
       "condition": "used",
       "make": "audi",
       "model": "S3",
-      "count": 30,
+      "count": 24,
       "file": "inventory/used-audi-s3.json",
       "models": [
         {
           "model": "S3",
-          "count": 30
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
-      "model": "SQ5",
-      "count": 8,
-      "file": "inventory/used-audi-sq5.json",
-      "models": [
-        {
-          "model": "SQ5",
-          "count": 8
+          "count": 24
         }
       ]
     },
@@ -182,12 +182,12 @@
       "condition": "used",
       "make": "audi",
       "model": "TT",
-      "count": 1,
+      "count": 5,
       "file": "inventory/used-audi-tt.json",
       "models": [
         {
           "model": "TT",
-          "count": 1
+          "count": 5
         }
       ]
     },
@@ -201,6 +201,19 @@
         {
           "model": "A3 Cabriolet",
           "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "SQ5",
+      "count": 12,
+      "file": "inventory/used-audi-sq5.json",
+      "models": [
+        {
+          "model": "SQ5",
+          "count": 12
         }
       ]
     },
@@ -234,12 +247,12 @@
       "condition": "used",
       "make": "audi",
       "model": "A4",
-      "count": 3,
+      "count": 1,
       "file": "inventory/used-audi-a4.json",
       "models": [
         {
           "model": "A4",
-          "count": 3
+          "count": 1
         }
       ]
     },
@@ -252,19 +265,6 @@
       "models": [
         {
           "model": "Q3 for salein Richmond",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
-      "model": "A6",
-      "count": 1,
-      "file": "inventory/used-audi-a6.json",
-      "models": [
-        {
-          "model": "A6",
           "count": 1
         }
       ]
@@ -415,14 +415,13 @@
     {
       "condition": "used",
       "make": "audi",
-      "model": "Q4 e-tron",
-      "shard": "Lower Mainland",
-      "count": 29,
-      "file": "inventory/used-audi-q4-e-tron-lower-mainland.json",
+      "model": "Q8",
+      "count": 6,
+      "file": "inventory/used-audi-q8.json",
       "models": [
         {
-          "model": "Q4 e-tron",
-          "count": 29
+          "model": "Q8",
+          "count": 6
         }
       ]
     },
@@ -430,13 +429,27 @@
       "condition": "used",
       "make": "audi",
       "model": "Q4 e-tron",
-      "shard": "sin-region",
-      "count": 2,
-      "file": "inventory/used-audi-q4-e-tron-sin-region.json",
+      "shard": "part1",
+      "count": 16,
+      "file": "inventory/used-audi-q4-e-tron-part1.json",
       "models": [
         {
           "model": "Q4 e-tron",
-          "count": 2
+          "count": 16
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "Q4 e-tron",
+      "shard": "part2",
+      "count": 16,
+      "file": "inventory/used-audi-q4-e-tron-part2.json",
+      "models": [
+        {
+          "model": "Q4 e-tron",
+          "count": 16
         }
       ]
     },
@@ -444,12 +457,12 @@
       "condition": "used",
       "make": "audi",
       "model": "RS 3",
-      "count": 4,
+      "count": 3,
       "file": "inventory/used-audi-rs-3.json",
       "models": [
         {
           "model": "RS 3",
-          "count": 4
+          "count": 3
         }
       ]
     },
@@ -470,12 +483,12 @@
       "condition": "used",
       "make": "audi",
       "model": "S5",
-      "count": 14,
+      "count": 12,
       "file": "inventory/used-audi-s5.json",
       "models": [
         {
           "model": "S5",
-          "count": 14
+          "count": 12
         }
       ]
     },
@@ -502,6 +515,19 @@
         {
           "model": "A5 Sportback",
           "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "S5 Sportback",
+      "count": 11,
+      "file": "inventory/used-audi-s5-sportback.json",
+      "models": [
+        {
+          "model": "S5 Sportback",
+          "count": 11
         }
       ]
     },
@@ -548,24 +574,11 @@
       "condition": "used",
       "make": "audi",
       "model": "TT RS",
-      "count": 6,
+      "count": 3,
       "file": "inventory/used-audi-tt-rs.json",
       "models": [
         {
           "model": "TT RS",
-          "count": 6
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
-      "model": "S5 Sportback",
-      "count": 3,
-      "file": "inventory/used-audi-s5-sportback.json",
-      "models": [
-        {
-          "model": "S5 Sportback",
           "count": 3
         }
       ]
@@ -574,7 +587,7 @@
       "condition": "used",
       "make": "audi",
       "model": "Q5 Technik",
-      "count": 3,
+      "count": 2,
       "file": "inventory/used-audi-q5-technik.json",
       "models": [
         {
@@ -583,7 +596,7 @@
         },
         {
           "model": "Q5 Technik",
-          "count": 2
+          "count": 1
         }
       ]
     },
@@ -630,12 +643,12 @@
       "condition": "used",
       "make": "audi",
       "model": "SQ7",
-      "count": 11,
+      "count": 12,
       "file": "inventory/used-audi-sq7.json",
       "models": [
         {
           "model": "SQ7",
-          "count": 11
+          "count": 12
         }
       ]
     },
@@ -707,6 +720,19 @@
     {
       "condition": "used",
       "make": "audi",
+      "model": "e-tron GT",
+      "count": 5,
+      "file": "inventory/used-audi-e-tron-gt.json",
+      "models": [
+        {
+          "model": "e-tron GT",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
       "model": "RS5Base",
       "count": 1,
       "file": "inventory/used-audi-rs5base.json",
@@ -720,26 +746,13 @@
     {
       "condition": "used",
       "make": "audi",
-      "model": "e-tron GT",
-      "count": 1,
-      "file": "inventory/used-audi-e-tron-gt.json",
-      "models": [
-        {
-          "model": "e-tron GT",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
       "model": "RS Q8",
-      "count": 30,
+      "count": 27,
       "file": "inventory/used-audi-rs-q8.json",
       "models": [
         {
           "model": "RS Q8",
-          "count": 30
+          "count": 27
         }
       ]
     },
@@ -766,6 +779,19 @@
         {
           "model": "SQ6 e-tron",
           "count": 14
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "RS",
+      "count": 4,
+      "file": "inventory/used-audi-rs.json",
+      "models": [
+        {
+          "model": "RS",
+          "count": 4
         }
       ]
     },
@@ -799,12 +825,12 @@
       "condition": "used",
       "make": "audi",
       "model": "RS 6 Avant",
-      "count": 14,
+      "count": 21,
       "file": "inventory/used-audi-rs-6-avant.json",
       "models": [
         {
           "model": "RS 6 Avant",
-          "count": 14
+          "count": 21
         }
       ]
     },
@@ -838,12 +864,12 @@
       "condition": "used",
       "make": "audi",
       "model": "RS 6 Avant 4.0T quattro 8sp S-tronic",
-      "count": 14,
+      "count": 10,
       "file": "inventory/used-audi-rs-6-avant-4-0t-quattro-8sp-s-tronic.json",
       "models": [
         {
           "model": "RS 6 Avant 4.0T quattro 8sp S-tronic",
-          "count": 14
+          "count": 10
         }
       ]
     },
@@ -851,12 +877,12 @@
       "condition": "used",
       "make": "audi",
       "model": "RS 6 Avant performance 4.0 TFSI quattro",
-      "count": 14,
+      "count": 13,
       "file": "inventory/used-audi-rs-6-avant-performance-4-0-tfsi-quattro.json",
       "models": [
         {
           "model": "RS 6 Avant performance 4.0 TFSI quattro",
-          "count": 14
+          "count": 13
         }
       ]
     },
@@ -877,12 +903,12 @@
       "condition": "used",
       "make": "audi",
       "model": "Q3 2.0T Progressiv quattro 8sp Tiptronic",
-      "count": 14,
+      "count": 11,
       "file": "inventory/used-audi-q3-2-0t-progressiv-quattro-8sp-tiptronic.json",
       "models": [
         {
           "model": "Q3 2.0T Progressiv quattro 8sp Tiptronic",
-          "count": 14
+          "count": 11
         }
       ]
     },
@@ -890,12 +916,12 @@
       "condition": "used",
       "make": "audi",
       "model": "RS 7 Sportback 4.0T quattro 8sp Tiptronic",
-      "count": 14,
+      "count": 11,
       "file": "inventory/used-audi-rs-7-sportback-4-0t-quattro-8sp-tiptronic.json",
       "models": [
         {
           "model": "RS 7 Sportback 4.0T quattro 8sp Tiptronic",
-          "count": 14
+          "count": 11
         }
       ]
     },
@@ -942,12 +968,12 @@
       "condition": "used",
       "make": "audi",
       "model": "Q8 Progressiv 55 TFSI quattro",
-      "count": 14,
+      "count": 11,
       "file": "inventory/used-audi-q8-progressiv-55-tfsi-quattro.json",
       "models": [
         {
           "model": "Q8 Progressiv 55 TFSI quattro",
-          "count": 14
+          "count": 11
         }
       ]
     },
@@ -1032,6 +1058,19 @@
     {
       "condition": "used",
       "make": "audi",
+      "model": "Q3 for salein Prince George",
+      "count": 1,
+      "file": "inventory/used-audi-q3-for-salein-prince-george.json",
+      "models": [
+        {
+          "model": "Q3 for salein Prince George",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
       "model": "Q5 for salein Kelowna",
       "count": 3,
       "file": "inventory/used-audi-q5-for-salein-kelowna.json",
@@ -1052,6 +1091,45 @@
         {
           "model": "A4 for salein Kelowna",
           "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "Q3 for salein Kelowna",
+      "count": 1,
+      "file": "inventory/used-audi-q3-for-salein-kelowna.json",
+      "models": [
+        {
+          "model": "Q3 for salein Kelowna",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "SQ8 for salein Kelowna",
+      "count": 1,
+      "file": "inventory/used-audi-sq8-for-salein-kelowna.json",
+      "models": [
+        {
+          "model": "SQ8 for salein Kelowna",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "A6 for salein Duncan",
+      "count": 1,
+      "file": "inventory/used-audi-a6-for-salein-duncan.json",
+      "models": [
+        {
+          "model": "A6 for salein Duncan",
+          "count": 1
         }
       ]
     },
@@ -1111,11 +1189,24 @@
       "condition": "used",
       "make": "audi",
       "model": "Q3 for salein Nanaimo",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-audi-q3-for-salein-nanaimo.json",
       "models": [
         {
           "model": "Q3 for salein Nanaimo",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "Q3 for salein Duncan",
+      "count": 1,
+      "file": "inventory/used-audi-q3-for-salein-duncan.json",
+      "models": [
+        {
+          "model": "Q3 for salein Duncan",
           "count": 1
         }
       ]
@@ -1136,25 +1227,25 @@
     {
       "condition": "used",
       "make": "audi",
-      "model": "E-tron for salein Nanaimo",
-      "count": 1,
-      "file": "inventory/used-audi-e-tron-for-salein-nanaimo.json",
+      "model": "Q7 for salein Nanaimo",
+      "count": 2,
+      "file": "inventory/used-audi-q7-for-salein-nanaimo.json",
       "models": [
         {
-          "model": "E-tron for salein Nanaimo",
-          "count": 1
+          "model": "Q7 for salein Nanaimo",
+          "count": 2
         }
       ]
     },
     {
       "condition": "used",
       "make": "audi",
-      "model": "Q7 for salein Nanaimo",
+      "model": "E-tron for salein Nanaimo",
       "count": 1,
-      "file": "inventory/used-audi-q7-for-salein-nanaimo.json",
+      "file": "inventory/used-audi-e-tron-for-salein-nanaimo.json",
       "models": [
         {
-          "model": "Q7 for salein Nanaimo",
+          "model": "E-tron for salein Nanaimo",
           "count": 1
         }
       ]
@@ -1188,12 +1279,12 @@
     {
       "condition": "used",
       "make": "audi",
-      "model": "Q8",
+      "model": "SQ8 for salein Duncan",
       "count": 1,
-      "file": "inventory/used-audi-q8.json",
+      "file": "inventory/used-audi-sq8-for-salein-duncan.json",
       "models": [
         {
-          "model": "Q8",
+          "model": "SQ8 for salein Duncan",
           "count": 1
         }
       ]

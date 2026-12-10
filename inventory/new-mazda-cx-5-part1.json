@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 32,
+  "count": 33,
   "vehicles": [
     {
       "pub_id": "maple-ridge-hyundai-jm3kfbcl8s0609503",
@@ -895,6 +895,34 @@
       "city": "North Vancouver",
       "province": "BC",
       "dealer_name": "Morrey Mazda of the NorthShore"
+    },
+    {
+      "pub_id": "destination-mazda-vancouver-jm3kmaha6t0156250",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-5",
+      "trim": "GX",
+      "drivetrain": "4WD",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "new",
+      "odometer_km": 8,
+      "price_cad": 38663.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://img.sm360.ca/images/inventory/destination-mazda/mazda/cx-5/2026/38572042/38572042_01602_2026-mazda-cx-5_001.JPG",
+      "dealer_id": "destination-mazda-vancouver",
+      "vin": "JM3KMAHA6T0156250",
+      "stock": "T56250M",
+      "listing_url": "https://www.destinationmazda.ca/en/new-inventory/v/v/v-id38572042",
+      "dealer_url": "https://www.destinationmazda.ca/en/new-inventory/v/v/v-id38572042?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-10-25T23:40:45",
+      "snapshot": "2026-11-18T21:11:04",
+      "go_url": "https://carwhisper.ca/go/destination-mazda-vancouver-jm3kmaha6t0156250",
+      "region": "Lower Mainland",
+      "city": "Vancouver",
+      "province": "BC",
+      "dealer_name": "Destination Mazda Vancouver"
     }
   ]
 }

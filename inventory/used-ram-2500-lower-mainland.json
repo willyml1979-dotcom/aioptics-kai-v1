@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "maple-ridge-hyundai-3c6tr5dt1jg233393",
@@ -97,6 +97,36 @@
       "city": "Maple Ridge",
       "province": "BC",
       "dealer_name": "Maple Ridge Hyundai"
+    },
+    {
+      "pub_id": "mercedes-benz-richmond-3c6ur5el8rg336955",
+      "year": 2024,
+      "make": "Ram",
+      "model": "2500",
+      "trim": "Rebel 4x4 Crew Cab 6'4 Box",
+      "body_type": "truck",
+      "drivetrain": "AWD",
+      "propulsion": "diesel",
+      "propulsion_source": "description",
+      "propulsion_confidence": "medium",
+      "condition": "used",
+      "odometer_km": 23475,
+      "price_cad": 69998.0,
+      "price_note": null,
+      "color": "Diamond Black Crystal Pearl",
+      "photo_url": "https://img.sm360.ca/images/inventory/acura-of-langley/ram/2500/2024/39666637/39666637_02789_2024-ram-2500_004.jpeg",
+      "dealer_id": "mercedes-benz-richmond",
+      "vin": "3C6UR5EL8RG336955",
+      "stock": "A12E003",
+      "listing_url": "https://www.mercedes-benz-richmond.ca/en/used-inventory/ram/2500/2024-ram-2500-id39666637",
+      "dealer_url": "https://www.mercedes-benz-richmond.ca/en/used-inventory/ram/2500/2024-ram-2500-id39666637?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T20:10:38",
+      "snapshot": "2026-12-09T20:38:07",
+      "go_url": "https://carwhisper.ca/go/mercedes-benz-richmond-3c6ur5el8rg336955",
+      "region": "Lower Mainland",
+      "city": "Richmond",
+      "province": "BC",
+      "dealer_name": "Mercedes-Benz Richmond"
     }
   ]
 }

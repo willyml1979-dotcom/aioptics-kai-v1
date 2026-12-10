@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 29,
   "vehicles": [
@@ -527,6 +527,34 @@
       "dealer_name": "Marine Chrysler Dodge Jeep Ltd."
     },
     {
+      "pub_id": "go-richmond-chrysler-dodge-jeep-ram-1c6srflp0tn254235",
+      "year": 2026,
+      "make": "Ram",
+      "model": "1500",
+      "trim": "Rebel 4x4 Crew Cab 5'7\" Box",
+      "body_type": "truck",
+      "drivetrain": "4WD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 26731,
+      "price_cad": 61488.0,
+      "price_note": null,
+      "color": "White",
+      "dealer_id": "go-richmond-chrysler-dodge-jeep-ram",
+      "vin": "1C6SRFLP0TN254235",
+      "listing_url": "https://www.gorichmondchrysler.ca/vehicles/aazTU2Y7qD",
+      "dealer_url": "https://www.gorichmondchrysler.ca/vehicles/aazTU2Y7qD?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T18:20:35",
+      "snapshot": "2026-12-09T18:22:17",
+      "go_url": "https://carwhisper.ca/go/go-richmond-chrysler-dodge-jeep-ram-1c6srflp0tn254235",
+      "region": "Lower Mainland",
+      "city": "Richmond",
+      "province": "BC",
+      "dealer_name": "Go Richmond Chrysler Dodge Jeep Ram"
+    },
+    {
       "pub_id": "marine-chrysler-dodge-jeep-ltd-3c6srfgp6t4209482",
       "year": 2026,
       "make": "RAM",
@@ -772,30 +800,6 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Marine Chrysler Dodge Jeep Ltd."
-    },
-    {
-      "pub_id": "maple-ridge-hyundai-1c6srflp8tn297222",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "propulsion": "unknown",
-      "propulsion_source": null,
-      "condition": "new",
-      "price_cad": 62904.0,
-      "price_note": null,
-      "color": "Blue",
-      "dealer_id": "maple-ridge-hyundai",
-      "vin": "1C6SRFLP8TN297222",
-      "stock": 14490143,
-      "listing_url": "https://www.mapleridgehyundai.com/used/2026-RAM-1500.html",
-      "dealer_url": "https://www.mapleridgehyundai.com/used/2026-RAM-1500.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-10-10T11:51:53",
-      "snapshot": "2026-11-18T15:34:11",
-      "go_url": "https://carwhisper.ca/go/maple-ridge-hyundai-1c6srflp8tn297222",
-      "region": "Lower Mainland",
-      "city": "Maple Ridge",
-      "province": "BC",
-      "dealer_name": "Maple Ridge Hyundai"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 15,
+  "count": 16,
   "vehicles": [
     {
       "pub_id": "auto-west-bmw-67400-471090",
@@ -305,6 +305,35 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "The BMW Store"
+    },
+    {
+      "pub_id": "bmw-langley-wba13fk09vcz08333",
+      "year": 2027,
+      "make": "BMW",
+      "model": "5 Series",
+      "trim": "550e xDrive",
+      "body_type": "sedan",
+      "drivetrain": "AWD",
+      "propulsion": "electric",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 14,
+      "price_cad": 105614.5,
+      "price_note": null,
+      "color": "Black Sapphire Metallic",
+      "dealer_id": "bmw-langley",
+      "vin": "WBA13FK09VCZ08333",
+      "stock": "121S5PV08333",
+      "listing_url": "https://bmwlangley.com/new/2027-bmw-5-series-550e-xdrive-sedan/WBA13FK09VCZ08333",
+      "dealer_url": "https://bmwlangley.com/new/2027-bmw-5-series-550e-xdrive-sedan/WBA13FK09VCZ08333?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T18:53:43",
+      "snapshot": "2026-12-09T19:00:28",
+      "go_url": "https://carwhisper.ca/go/bmw-langley-wba13fk09vcz08333",
+      "region": "Lower Mainland",
+      "city": "Langley",
+      "province": "BC",
+      "dealer_name": "BMW Langley"
     },
     {
       "pub_id": "bmw-nanaimo-mini-nanaimo-1791388-ontario-limited-67400-471090",

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 17,
+  "count": 18,
   "vehicles": [
     {
       "pub_id": "auto-west-bmw-67398-471070",
@@ -291,6 +291,35 @@
       "city": "Vancouver",
       "province": "BC",
       "dealer_name": "Brian Jessel BMW"
+    },
+    {
+      "pub_id": "bmw-langley-wba83da03vcz02211",
+      "year": 2027,
+      "make": "BMW",
+      "model": "4 Series",
+      "trim": "M440i xDrive",
+      "body_type": "coupe",
+      "drivetrain": "AWD",
+      "propulsion": "hybrid",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 16,
+      "price_cad": 94251.0,
+      "price_note": null,
+      "color": "Mineral White Metallic",
+      "dealer_id": "bmw-langley",
+      "vin": "WBA83DA03VCZ02211",
+      "stock": "121S4GV02211",
+      "listing_url": "https://bmwlangley.com/new/2027-bmw-4-series-m440i-xdrive-coupe/WBA83DA03VCZ02211",
+      "dealer_url": "https://bmwlangley.com/new/2027-bmw-4-series-m440i-xdrive-coupe/WBA83DA03VCZ02211?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T18:53:36",
+      "snapshot": "2026-12-09T19:00:28",
+      "go_url": "https://carwhisper.ca/go/bmw-langley-wba83da03vcz02211",
+      "region": "Lower Mainland",
+      "city": "Langley",
+      "province": "BC",
+      "dealer_name": "BMW Langley"
     },
     {
       "pub_id": "bmw-nanaimo-mini-nanaimo-1791388-ontario-limited-67398-471070",

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T00:09:53+00:00",
-  "snapshot": "2026-12-10T00:09:53+00:00",
+  "generated_at": "2026-12-10T06:09:55+00:00",
+  "snapshot": "2026-12-10T06:09:55+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 1,
+  "count": 2,
   "vehicles": [
     {
       "pub_id": "northland-chrysler-jeep-dodge-2c3cdzfj7ph614480",
@@ -27,6 +27,36 @@
       "city": "Prince George",
       "province": "BC",
       "dealer_name": "Northland Chrysler Jeep Dodge"
+    },
+    {
+      "pub_id": "bannister-ford-ltd-2c3cdzc91gh244704",
+      "year": 2016,
+      "make": "Dodge",
+      "model": "Challenger",
+      "trim": "2dr Cpe SRT Hellcat",
+      "body_type": "coupe",
+      "drivetrain": "RWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 31261,
+      "price_cad": 69666.0,
+      "price_note": null,
+      "color": "Black",
+      "photo_url": "https://media.edealer.ca/w_994,h_708,q_90,c_l,v1/inventory/73OMGK6Q4ZFIFN2B7BC4OHR2VM.webp",
+      "dealer_id": "bannister-ford-ltd",
+      "vin": "2C3CDZC91GH244704",
+      "stock": "38260457A",
+      "listing_url": "https://www.bannisterford.com/inventory/2016-dodge-challenger-srt-hellcat-iheuALRxT86079AdZhrZ6wvdp/",
+      "dealer_url": "https://www.bannisterford.com/inventory/2016-dodge-challenger-srt-hellcat-iheuALRxT86079AdZhrZ6wvdp/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-09T17:42:37",
+      "snapshot": "2026-12-09T17:47:08",
+      "go_url": "https://carwhisper.ca/go/bannister-ford-ltd-2c3cdzc91gh244704",
+      "region": "Norte/Cariboo",
+      "city": "Dawson Creek",
+      "province": "BC",
+      "dealer_name": "Bannister Ford Ltd"
     }
   ]
 }
