@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
   "condition": "used",
   "make": "porsche",
   "files": [
@@ -21,12 +21,12 @@
       "make": "porsche",
       "model": "Macan",
       "shard": "part1",
-      "count": 29,
+      "count": 25,
       "file": "inventory/used-porsche-macan-part1.json",
       "models": [
         {
           "model": "Macan",
-          "count": 29
+          "count": 25
         }
       ]
     },
@@ -35,12 +35,12 @@
       "make": "porsche",
       "model": "Macan",
       "shard": "part2",
-      "count": 29,
+      "count": 25,
       "file": "inventory/used-porsche-macan-part2.json",
       "models": [
         {
           "model": "Macan",
-          "count": 29
+          "count": 25
         }
       ]
     },
@@ -49,7 +49,7 @@
       "make": "porsche",
       "model": "Macan",
       "shard": "part3",
-      "count": 28,
+      "count": 24,
       "file": "inventory/used-porsche-macan-part3.json",
       "models": [
         {
@@ -58,7 +58,7 @@
         },
         {
           "model": "Macan",
-          "count": 27
+          "count": 23
         }
       ]
     },
@@ -67,12 +67,12 @@
       "make": "porsche",
       "model": "Cayenne",
       "shard": "part1",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-porsche-cayenne-part1.json",
       "models": [
         {
           "model": "Cayenne",
-          "count": 25
+          "count": 26
         }
       ]
     },
@@ -81,12 +81,12 @@
       "make": "porsche",
       "model": "Cayenne",
       "shard": "part2",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-porsche-cayenne-part2.json",
       "models": [
         {
           "model": "Cayenne",
-          "count": 25
+          "count": 26
         }
       ]
     },
@@ -95,12 +95,12 @@
       "make": "porsche",
       "model": "Cayenne",
       "shard": "part3",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-porsche-cayenne-part3.json",
       "models": [
         {
           "model": "Cayenne",
-          "count": 25
+          "count": 26
         }
       ]
     },
@@ -123,12 +123,12 @@
       "make": "porsche",
       "model": "Panamera",
       "shard": "part1",
-      "count": 25,
+      "count": 28,
       "file": "inventory/used-porsche-panamera-part1.json",
       "models": [
         {
           "model": "Panamera",
-          "count": 25
+          "count": 28
         }
       ]
     },
@@ -137,12 +137,12 @@
       "make": "porsche",
       "model": "Panamera",
       "shard": "part2",
-      "count": 24,
+      "count": 27,
       "file": "inventory/used-porsche-panamera-part2.json",
       "models": [
         {
           "model": "Panamera",
-          "count": 24
+          "count": 27
         }
       ]
     },
@@ -155,19 +155,6 @@
       "models": [
         {
           "model": "Macan GTS",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "porsche",
-      "model": "Panamera for salein Surrey",
-      "count": 1,
-      "file": "inventory/used-porsche-panamera-for-salein-surrey.json",
-      "models": [
-        {
-          "model": "Panamera for salein Surrey",
           "count": 1
         }
       ]
@@ -256,41 +243,41 @@
     {
       "condition": "used",
       "make": "porsche",
-      "model": "911",
-      "shard": "part1",
-      "count": 19,
-      "file": "inventory/used-porsche-911-part1.json",
-      "models": [
-        {
-          "model": "911",
-          "count": 19
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "porsche",
-      "model": "911",
-      "shard": "part2",
-      "count": 18,
-      "file": "inventory/used-porsche-911-part2.json",
-      "models": [
-        {
-          "model": "911",
-          "count": 18
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "porsche",
-      "model": "911 for salein Chilliwack",
+      "model": "911 Carrera 4S Cabriolet for salein Chilliwack",
       "count": 1,
-      "file": "inventory/used-porsche-911-for-salein-chilliwack.json",
+      "file": "inventory/used-porsche-911-carrera-4s-cabriolet-for-salein-chilliwack.json",
       "models": [
         {
-          "model": "911 for salein Chilliwack",
+          "model": "911 Carrera 4S Cabriolet for salein Chilliwack",
           "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "porsche",
+      "model": "911",
+      "shard": "Lower Mainland",
+      "count": 28,
+      "file": "inventory/used-porsche-911-lower-mainland.json",
+      "models": [
+        {
+          "model": "911",
+          "count": 28
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "porsche",
+      "model": "911",
+      "shard": "sin-region",
+      "count": 4,
+      "file": "inventory/used-porsche-911-sin-region.json",
+      "models": [
+        {
+          "model": "911",
+          "count": 4
         }
       ]
     },
@@ -311,12 +298,12 @@
       "condition": "used",
       "make": "porsche",
       "model": "Panamera 4 e-Hybrid",
-      "count": 18,
+      "count": 14,
       "file": "inventory/used-porsche-panamera-4-e-hybrid.json",
       "models": [
         {
           "model": "Panamera 4 e-Hybrid",
-          "count": 18
+          "count": 14
         }
       ]
     },
@@ -337,12 +324,12 @@
       "condition": "used",
       "make": "porsche",
       "model": "718 Boxster PDK",
-      "count": 9,
+      "count": 12,
       "file": "inventory/used-porsche-718-boxster-pdk.json",
       "models": [
         {
           "model": "718 Boxster PDK",
-          "count": 9
+          "count": 12
         }
       ]
     },
@@ -350,12 +337,12 @@
       "condition": "used",
       "make": "porsche",
       "model": "Macan S",
-      "count": 9,
+      "count": 12,
       "file": "inventory/used-porsche-macan-s.json",
       "models": [
         {
           "model": "Macan S",
-          "count": 9
+          "count": 12
         }
       ]
     },

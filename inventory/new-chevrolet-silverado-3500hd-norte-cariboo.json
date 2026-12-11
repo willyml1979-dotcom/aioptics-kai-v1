@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 10,
+  "count": 11,
   "vehicles": [
     {
       "pub_id": "murray-gmc-fort-st-john-2gc4ktey0t1246602",
@@ -32,6 +32,34 @@
       "city": "Fort St. John",
       "province": "BC",
       "dealer_name": "Murray GMC Fort St. John"
+    },
+    {
+      "pub_id": "coast-mountain-chevrolet-buick-gmc-ltd-1gc4ktey3tf445054",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 3500HD",
+      "trim": "LT",
+      "drivetrain": "FWD",
+      "propulsion": "diesel",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 7,
+      "price_cad": 94360.0,
+      "price_note": null,
+      "color": "Blue",
+      "dealer_id": "coast-mountain-chevrolet-buick-gmc-ltd",
+      "vin": "1GC4KTEY3TF445054",
+      "stock": "14656701",
+      "listing_url": "https://www.coastmountaingm.com/new/inventory/2026-Chevrolet-Silverado_3500HD-id14656701.html",
+      "dealer_url": "https://www.coastmountaingm.com/new/inventory/2026-Chevrolet-Silverado_3500HD-id14656701.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T12:30:31",
+      "snapshot": "2026-12-10T12:37:48",
+      "go_url": "https://carwhisper.ca/go/coast-mountain-chevrolet-buick-gmc-ltd-1gc4ktey3tf445054",
+      "region": "Norte/Cariboo",
+      "city": "Smithers",
+      "province": "BC",
+      "dealer_name": "Coast Mountain Chevrolet Buick GMC Ltd."
     },
     {
       "pub_id": "murray-gmc-fort-st-john-1gc4ktey9tf413564",

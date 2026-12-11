@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 7,
+  "count": 8,
   "vehicles": [
     {
       "pub_id": "gustafson-s-central-chevrolet-gmc-buick-ltd-70998-475364",
@@ -162,6 +162,44 @@
       "city": "Port Hardy",
       "province": "BC",
       "dealer_name": "Applewood Chevrolet Buick GMC"
+    },
+    {
+      "pub_id": "maple-ridge-chevrolet-buick-gmc-1gkentks5tj254216",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Acadia",
+      "trim": "Denali Ultimate",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "equipment": [
+        "Safety",
+        "Accessories",
+        "Chassis",
+        "Powertrain",
+        "Exterior",
+        "Interior",
+        "Technology"
+      ],
+      "propulsion": "gas",
+      "propulsion_source": "description",
+      "propulsion_confidence": "medium",
+      "condition": "new",
+      "odometer_km": 17850,
+      "price_cad": 73088.0,
+      "price_note": null,
+      "color": "Ebony Twilight Metallic",
+      "photo_url": "https://vehicleimages.leadboxhq.com/v2/98/39642/646931-1080.jpg",
+      "dealer_id": "maple-ridge-chevrolet-buick-gmc",
+      "vin": "1GKENTKS5TJ254216",
+      "stock": "AC254216",
+      "listing_url": "https://www.mapleridgegm.com/view/new-2026-gmc-acadia-39642/",
+      "dealer_url": "https://www.mapleridgegm.com/view/new-2026-gmc-acadia-39642/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T12:03:13",
+      "snapshot": "2026-12-10T12:09:58",
+      "go_url": "https://carwhisper.ca/go/maple-ridge-chevrolet-buick-gmc-1gkentks5tj254216",
+      "city": "Pitt Meadows",
+      "province": "BC",
+      "dealer_name": "Maple Ridge Chevrolet Buick GMC"
     },
     {
       "pub_id": "applewood-chevrolet-buick-gmc-1gkemrks2vj113175",

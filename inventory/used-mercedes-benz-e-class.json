@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "destination-kingsway-honda-vancouver-wddhf8jbxda683024",
@@ -119,6 +119,35 @@
       "city": "Kelowna",
       "province": "BC",
       "dealer_name": "Kelowna Mercedes-Benz"
+    },
+    {
+      "pub_id": "volvo-cars-victoria-wddhf9hb3gb178209",
+      "year": 2016,
+      "make": "Mercedes-Benz",
+      "model": "E-Class",
+      "body_type": "sedan",
+      "drivetrain": "AWD",
+      "propulsion": "diesel",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 133584,
+      "price_cad": 18494.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/860c76a2-7632-4614-a588-636010148e12_8a1cd044-0b16-41f5-b780-30a83cd0a80f.jpg",
+      "dealer_id": "volvo-cars-victoria",
+      "vin": "WDDHF9HB3GB178209",
+      "stock": "240051",
+      "listing_url": "https://www.volvocarsvictoria.com/vehicles/2016/mercedes-benz/e-class-sedan/victoria/bc/ad14170482/?sale_class=used",
+      "dealer_url": "https://www.volvocarsvictoria.com/vehicles/2016/mercedes-benz/e-class-sedan/victoria/bc/ad14170482/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T16:11:09",
+      "snapshot": "2026-12-10T16:13:36",
+      "go_url": "https://carwhisper.ca/go/volvo-cars-victoria-wddhf9hb3gb178209",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "Volvo Cars Victoria"
     }
   ]
 }

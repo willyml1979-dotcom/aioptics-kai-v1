@@ -1,9 +1,32 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
   "count": 26,
   "vehicles": [
+    {
+      "pub_id": "chilliwack-volkswagen-jthucjdh7s2000727",
+      "year": 2025,
+      "make": "Lexus",
+      "model": "UX",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "new",
+      "price_cad": 41995.0,
+      "price_note": null,
+      "dealer_id": "chilliwack-volkswagen",
+      "vin": "JTHUCJDH7S2000727",
+      "stock": 14300308,
+      "listing_url": "https://www.chilliwackvw.ca/used/2025-Lexus-UX_300h.html",
+      "dealer_url": "https://www.chilliwackvw.ca/used/2025-Lexus-UX_300h.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-10-26T07:24:06",
+      "snapshot": "2026-12-10T12:12:03",
+      "go_url": "https://carwhisper.ca/go/chilliwack-volkswagen-jthucjdh7s2000727",
+      "region": "Lower Mainland",
+      "city": "Chilliwack",
+      "province": "BC",
+      "dealer_name": "Chilliwack Volkswagen"
+    },
     {
       "pub_id": "jim-pattison-lexus-northshore-jthucjdh1t2022126",
       "year": 2026,
@@ -692,33 +715,6 @@
       "city": "Port Moody",
       "province": "BC",
       "dealer_name": "OpenRoad Lexus - Port Moody"
-    },
-    {
-      "pub_id": "jim-pattison-lexus-northshore-jthucjdh9t2022889",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "UX",
-      "propulsion": "hybrid",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "new",
-      "odometer_km": 4,
-      "price_cad": 53552.0,
-      "price_note": null,
-      "color": "Black",
-      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/00f4a842-03cc-45a0-90f8-a84404dbf405_da14e679-96e9-4177-bde9-06823ba8c791.jpg?promo=f4cadb97-337b-497b-bead-d9f3afb01111_1&overlay-type=tadv",
-      "dealer_id": "jim-pattison-lexus-northshore",
-      "vin": "JTHUCJDH9T2022889",
-      "stock": "NL26747",
-      "listing_url": "https://www.jimpattisonlexus.com/vehicles/2026/lexus/ux/north-vancouver/bc/ad14040042/?sale_class=new",
-      "dealer_url": "https://www.jimpattisonlexus.com/vehicles/2026/lexus/ux/north-vancouver/bc/ad14040042/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-18T14:20:52",
-      "snapshot": "2026-12-10T01:04:29",
-      "go_url": "https://carwhisper.ca/go/jim-pattison-lexus-northshore-jthucjdh9t2022889",
-      "region": "Lower Mainland",
-      "city": "North Vancouver",
-      "province": "BC",
-      "dealer_name": "Jim Pattison Lexus - Northshore"
     }
   ]
 }

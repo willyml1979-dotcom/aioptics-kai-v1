@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 31,
+  "count": 32,
   "vehicles": [
     {
       "pub_id": "glacier-honda-72199-477774",
@@ -406,6 +406,33 @@
       "city": "Burnaby",
       "province": "BC",
       "dealer_name": "Destination Burnaby Honda (Happy Honda)"
+    },
+    {
+      "pub_id": "destination-kingsway-honda-vancouver-3czrz1h36vm101978",
+      "year": 2027,
+      "make": "Honda",
+      "model": "HR-V",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 60,
+      "price_cad": 34030.0,
+      "price_note": null,
+      "color": "Silver",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/1d22e2be-0ecd-45ac-9dbf-fb38c647bbc5_ab542209-0142-4644-86d2-f0fd7d8de692.jpg?promo=f89690c5-8d1a-45b0-8b8d-c40cbb5d7e7e_6&overlay-type=tadv",
+      "dealer_id": "destination-kingsway-honda-vancouver",
+      "vin": "3CZRZ1H36VM101978",
+      "stock": "RZ27197",
+      "listing_url": "https://www.kingswayhonda.ca/vehicles/2027/honda/hr-v/vancouver/bc/ad14124580/?sale_class=new",
+      "dealer_url": "https://www.kingswayhonda.ca/vehicles/2027/honda/hr-v/vancouver/bc/ad14124580/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T15:15:14",
+      "snapshot": "2026-12-10T15:19:20",
+      "go_url": "https://carwhisper.ca/go/destination-kingsway-honda-vancouver-3czrz1h36vm101978",
+      "region": "Lower Mainland",
+      "city": "Vancouver",
+      "province": "BC",
+      "dealer_name": "Destination Kingsway Honda Vancouver"
     },
     {
       "pub_id": "the-honda-way-abbotsford-3czrz1h34vm101400",

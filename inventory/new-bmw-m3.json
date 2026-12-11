@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 7,
+  "count": 8,
   "vehicles": [
     {
       "pub_id": "park-shore-bmw-75911-483905",
@@ -128,7 +128,7 @@
       "listing_url": "https://www.bmwvictoria.ca/new/2026-BMW-M3.html",
       "dealer_url": "https://www.bmwvictoria.ca/new/2026-BMW-M3.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-17T23:21:57",
-      "snapshot": "2026-11-18T18:50:24",
+      "snapshot": "2026-12-10T11:33:42",
       "go_url": "https://carwhisper.ca/go/bmw-victoria-mini-victoria-1791388-ontario-limited-72304-478139",
       "region": "Vancouver Island",
       "city": "Victoria",
@@ -180,12 +180,40 @@
       "listing_url": "https://www.bmwvictoria.ca/new/2027-BMW-M3.html",
       "dealer_url": "https://www.bmwvictoria.ca/new/2027-BMW-M3.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-18T08:46:02",
-      "snapshot": "2026-11-18T18:50:24",
+      "snapshot": "2026-12-10T11:33:42",
       "go_url": "https://carwhisper.ca/go/bmw-victoria-mini-victoria-1791388-ontario-limited-75911-483905",
       "region": "Vancouver Island",
       "city": "Victoria",
       "province": "BC",
       "dealer_name": "BMW Victoria/MINI Victoria (1791388 Ontario Limited)"
+    },
+    {
+      "pub_id": "bmw-nanaimo-mini-nanaimo-1791388-ontario-limited-wbs33hj02vfx35139",
+      "year": 2027,
+      "make": "BMW",
+      "model": "M3",
+      "trim": "Competition",
+      "drivetrain": "FWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "odometer_km": 90,
+      "price_cad": 124799.0,
+      "price_note": null,
+      "color": "Grey",
+      "dealer_id": "bmw-nanaimo-mini-nanaimo-1791388-ontario-limited",
+      "vin": "WBS33HJ02VFX35139",
+      "stock": "14487659",
+      "listing_url": "https://www.bmwnanaimo.ca/new/inventory/2027-BMW-M3-id14487659.html",
+      "dealer_url": "https://www.bmwnanaimo.ca/new/inventory/2027-BMW-M3-id14487659.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-10-20T15:49:22",
+      "snapshot": "2026-12-10T11:42:18",
+      "go_url": "https://carwhisper.ca/go/bmw-nanaimo-mini-nanaimo-1791388-ontario-limited-wbs33hj02vfx35139",
+      "region": "Vancouver Island",
+      "city": "Nanaimo",
+      "province": "BC",
+      "dealer_name": "BMW Nanaimo / MINI Nanaimo (1791388 Ontario Limited)"
     }
   ]
 }

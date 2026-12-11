@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 5,
+  "count": 6,
   "vehicles": [
     {
       "pub_id": "mainland-ford-ltd-jm1ndad76p0552863",
@@ -131,6 +131,34 @@
       "city": "Duncan",
       "province": "BC",
       "dealer_name": "Duncan Hyundai"
+    },
+    {
+      "pub_id": "bmw-victoria-mini-victoria-1791388-ontario-limited-jm1ndac76t0707083",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "MX-5",
+      "trim": "Gs-P",
+      "drivetrain": "FWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 1417,
+      "price_cad": 41105.0,
+      "price_note": null,
+      "color": "Red",
+      "dealer_id": "bmw-victoria-mini-victoria-1791388-ontario-limited",
+      "vin": "JM1NDAC76T0707083",
+      "stock": "14747147",
+      "listing_url": "https://www.bmwvictoria.ca/used/2026-Mazda-MX_5-id14747147.html",
+      "dealer_url": "https://www.bmwvictoria.ca/used/2026-Mazda-MX_5-id14747147.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T11:28:54",
+      "snapshot": "2026-12-10T11:33:42",
+      "go_url": "https://carwhisper.ca/go/bmw-victoria-mini-victoria-1791388-ontario-limited-jm1ndac76t0707083",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "BMW Victoria/MINI Victoria (1791388 Ontario Limited)"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
   "condition": "used",
   "make": "jeep",
   "files": [
@@ -7,12 +7,12 @@
       "condition": "used",
       "make": "jeep",
       "model": "Wrangler JK Unlimited",
-      "count": 5,
+      "count": 4,
       "file": "inventory/used-jeep-wrangler-jk-unlimited.json",
       "models": [
         {
           "model": "Wrangler JK Unlimited",
-          "count": 5
+          "count": 4
         }
       ]
     },
@@ -21,16 +21,16 @@
       "make": "jeep",
       "model": "Grand Cherokee",
       "shard": "part1",
-      "count": 30,
+      "count": 28,
       "file": "inventory/used-jeep-grand-cherokee-part1.json",
       "models": [
         {
           "model": "GRAND CHEROKEE",
-          "count": 1
+          "count": 2
         },
         {
           "model": "Grand Cherokee",
-          "count": 29
+          "count": 26
         }
       ]
     },
@@ -39,7 +39,7 @@
       "make": "jeep",
       "model": "Grand Cherokee",
       "shard": "part2",
-      "count": 30,
+      "count": 28,
       "file": "inventory/used-jeep-grand-cherokee-part2.json",
       "models": [
         {
@@ -48,7 +48,7 @@
         },
         {
           "model": "Grand Cherokee",
-          "count": 25
+          "count": 23
         }
       ]
     },
@@ -57,12 +57,12 @@
       "make": "jeep",
       "model": "Grand Cherokee",
       "shard": "part3",
-      "count": 30,
+      "count": 28,
       "file": "inventory/used-jeep-grand-cherokee-part3.json",
       "models": [
         {
           "model": "Grand Cherokee",
-          "count": 30
+          "count": 28
         }
       ]
     },
@@ -71,12 +71,12 @@
       "make": "jeep",
       "model": "Grand Cherokee",
       "shard": "part4",
-      "count": 27,
+      "count": 28,
       "file": "inventory/used-jeep-grand-cherokee-part4.json",
       "models": [
         {
           "model": "Grand Cherokee",
-          "count": 27
+          "count": 28
         }
       ]
     },
@@ -85,7 +85,7 @@
       "make": "jeep",
       "model": "Wrangler",
       "shard": "part1",
-      "count": 27,
+      "count": 31,
       "file": "inventory/used-jeep-wrangler-part1.json",
       "models": [
         {
@@ -94,7 +94,7 @@
         },
         {
           "model": "Wrangler",
-          "count": 20
+          "count": 24
         }
       ]
     },
@@ -103,12 +103,12 @@
       "make": "jeep",
       "model": "Wrangler",
       "shard": "part2",
-      "count": 27,
+      "count": 31,
       "file": "inventory/used-jeep-wrangler-part2.json",
       "models": [
         {
           "model": "Wrangler",
-          "count": 27
+          "count": 31
         }
       ]
     },
@@ -117,12 +117,12 @@
       "make": "jeep",
       "model": "Wrangler",
       "shard": "part3",
-      "count": 27,
+      "count": 31,
       "file": "inventory/used-jeep-wrangler-part3.json",
       "models": [
         {
           "model": "Wrangler",
-          "count": 27
+          "count": 31
         }
       ]
     },
@@ -131,9 +131,13 @@
       "make": "jeep",
       "model": "Wrangler",
       "shard": "part4",
-      "count": 27,
+      "count": 31,
       "file": "inventory/used-jeep-wrangler-part4.json",
       "models": [
+        {
+          "model": "WRANGLER",
+          "count": 4
+        },
         {
           "model": "Wrangler",
           "count": 27
@@ -145,16 +149,12 @@
       "make": "jeep",
       "model": "Wrangler",
       "shard": "part5",
-      "count": 27,
+      "count": 31,
       "file": "inventory/used-jeep-wrangler-part5.json",
       "models": [
         {
-          "model": "WRANGLER",
-          "count": 4
-        },
-        {
           "model": "Wrangler",
-          "count": 23
+          "count": 31
         }
       ]
     },
@@ -165,20 +165,6 @@
       "shard": "part6",
       "count": 27,
       "file": "inventory/used-jeep-wrangler-part6.json",
-      "models": [
-        {
-          "model": "Wrangler",
-          "count": 27
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "jeep",
-      "model": "Wrangler",
-      "shard": "part7",
-      "count": 27,
-      "file": "inventory/used-jeep-wrangler-part7.json",
       "models": [
         {
           "model": "WRANGLER",
@@ -195,12 +181,12 @@
       "make": "jeep",
       "model": "Compass",
       "shard": "Kootenays",
-      "count": 5,
+      "count": 4,
       "file": "inventory/used-jeep-compass-kootenays.json",
       "models": [
         {
           "model": "COMPASS",
-          "count": 4
+          "count": 3
         },
         {
           "model": "Compass",
@@ -227,12 +213,12 @@
       "make": "jeep",
       "model": "Compass",
       "shard": "Norte/Cariboo",
-      "count": 15,
+      "count": 14,
       "file": "inventory/used-jeep-compass-norte-cariboo.json",
       "models": [
         {
           "model": "COMPASS",
-          "count": 4
+          "count": 3
         },
         {
           "model": "Compass",
@@ -245,12 +231,12 @@
       "make": "jeep",
       "model": "Compass",
       "shard": "Okanagan",
-      "count": 12,
+      "count": 13,
       "file": "inventory/used-jeep-compass-okanagan.json",
       "models": [
         {
           "model": "COMPASS",
-          "count": 2
+          "count": 3
         },
         {
           "model": "Compass",
@@ -350,12 +336,12 @@
       "make": "jeep",
       "model": "Grand Cherokee L",
       "shard": "Norte/Cariboo",
-      "count": 3,
+      "count": 2,
       "file": "inventory/used-jeep-grand-cherokee-l-norte-cariboo.json",
       "models": [
         {
           "model": "GRAND CHEROKEE L",
-          "count": 2
+          "count": 1
         },
         {
           "model": "Grand Cherokee L",
@@ -441,12 +427,12 @@
       "make": "jeep",
       "model": "CHEROKEE",
       "shard": "Kootenays",
-      "count": 8,
+      "count": 2,
       "file": "inventory/used-jeep-cherokee-kootenays.json",
       "models": [
         {
           "model": "CHEROKEE",
-          "count": 8
+          "count": 2
         }
       ]
     },
@@ -455,12 +441,12 @@
       "make": "jeep",
       "model": "CHEROKEE",
       "shard": "Lower Mainland",
-      "count": 24,
+      "count": 20,
       "file": "inventory/used-jeep-cherokee-lower-mainland.json",
       "models": [
         {
           "model": "Cherokee",
-          "count": 24
+          "count": 20
         }
       ]
     },
@@ -519,12 +505,12 @@
       "make": "jeep",
       "model": "CHEROKEE",
       "shard": "Vancouver Island",
-      "count": 13,
+      "count": 14,
       "file": "inventory/used-jeep-cherokee-vancouver-island.json",
       "models": [
         {
           "model": "Cherokee",
-          "count": 13
+          "count": 14
         }
       ]
     },
@@ -550,7 +536,7 @@
       "condition": "used",
       "make": "jeep",
       "model": "GRAND CHEROKEE 4XE",
-      "count": 19,
+      "count": 18,
       "file": "inventory/used-jeep-grand-cherokee-4xe.json",
       "models": [
         {
@@ -559,7 +545,24 @@
         },
         {
           "model": "Grand Cherokee 4xe",
-          "count": 18
+          "count": 17
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "jeep",
+      "model": "GRAND WAGONEER",
+      "count": 10,
+      "file": "inventory/used-jeep-grand-wagoneer.json",
+      "models": [
+        {
+          "model": "GRAND WAGONEER",
+          "count": 2
+        },
+        {
+          "model": "Grand Wagoneer",
+          "count": 8
         }
       ]
     },
@@ -567,12 +570,12 @@
       "condition": "used",
       "make": "jeep",
       "model": "Patriot",
-      "count": 5,
+      "count": 4,
       "file": "inventory/used-jeep-patriot.json",
       "models": [
         {
           "model": "Patriot",
-          "count": 5
+          "count": 4
         }
       ]
     },
@@ -622,14 +625,40 @@
     {
       "condition": "used",
       "make": "jeep",
+      "model": "Compass for salein Chilliwack",
+      "count": 1,
+      "file": "inventory/used-jeep-compass-for-salein-chilliwack.json",
+      "models": [
+        {
+          "model": "Compass for salein Chilliwack",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "jeep",
+      "model": "Wrangler for salein Chilliwack",
+      "count": 2,
+      "file": "inventory/used-jeep-wrangler-for-salein-chilliwack.json",
+      "models": [
+        {
+          "model": "Wrangler for salein Chilliwack",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "jeep",
       "model": "Wrangler Unlimited",
       "shard": "Lower Mainland",
-      "count": 26,
+      "count": 30,
       "file": "inventory/used-jeep-wrangler-unlimited-lower-mainland.json",
       "models": [
         {
           "model": "Wrangler Unlimited",
-          "count": 26
+          "count": 30
         }
       ]
     },
@@ -666,12 +695,12 @@
       "make": "jeep",
       "model": "Wrangler Unlimited",
       "shard": "sin-region",
-      "count": 6,
+      "count": 8,
       "file": "inventory/used-jeep-wrangler-unlimited-sin-region.json",
       "models": [
         {
           "model": "Wrangler Unlimited",
-          "count": 6
+          "count": 8
         }
       ]
     },
@@ -761,12 +790,12 @@
       "condition": "used",
       "make": "jeep",
       "model": "Grand Cherokee 4X4",
-      "count": 5,
+      "count": 1,
       "file": "inventory/used-jeep-grand-cherokee-4x4.json",
       "models": [
         {
           "model": "Grand Cherokee 4X4",
-          "count": 5
+          "count": 1
         }
       ]
     },
@@ -829,12 +858,12 @@
       "make": "jeep",
       "model": "Wrangler 4xe",
       "shard": "Okanagan",
-      "count": 8,
+      "count": 9,
       "file": "inventory/used-jeep-wrangler-4xe-okanagan.json",
       "models": [
         {
           "model": "Wrangler 4xe",
-          "count": 8
+          "count": 9
         }
       ]
     },
@@ -877,6 +906,19 @@
         {
           "model": "Wrangler 4xe",
           "count": 7
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "jeep",
+      "model": "Wrangler 4xe for salein Chilliwack",
+      "count": 1,
+      "file": "inventory/used-jeep-wrangler-4xe-for-salein-chilliwack.json",
+      "models": [
+        {
+          "model": "Wrangler 4xe for salein Chilliwack",
+          "count": 1
         }
       ]
     },
@@ -929,32 +971,6 @@
         {
           "model": "Grand Cherokee L for salein British Columbia",
           "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "jeep",
-      "model": "Grand Cherokee for salein Chilliwack",
-      "count": 1,
-      "file": "inventory/used-jeep-grand-cherokee-for-salein-chilliwack.json",
-      "models": [
-        {
-          "model": "Grand Cherokee for salein Chilliwack",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "jeep",
-      "model": "Wrangler 4xe for salein Chilliwack",
-      "count": 1,
-      "file": "inventory/used-jeep-wrangler-4xe-for-salein-chilliwack.json",
-      "models": [
-        {
-          "model": "Wrangler 4xe for salein Chilliwack",
-          "count": 1
         }
       ]
     },
@@ -1065,19 +1081,6 @@
     {
       "condition": "used",
       "make": "jeep",
-      "model": "Wrangler for salein Chilliwack",
-      "count": 1,
-      "file": "inventory/used-jeep-wrangler-for-salein-chilliwack.json",
-      "models": [
-        {
-          "model": "Wrangler for salein Chilliwack",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "jeep",
       "model": "Wagoneer S",
       "count": 18,
       "file": "inventory/used-jeep-wagoneer-s.json",
@@ -1104,30 +1107,13 @@
     {
       "condition": "used",
       "make": "jeep",
-      "model": "Grand Wagoneer",
-      "count": 9,
-      "file": "inventory/used-jeep-grand-wagoneer.json",
-      "models": [
-        {
-          "model": "GRAND WAGONEER",
-          "count": 1
-        },
-        {
-          "model": "Grand Wagoneer",
-          "count": 8
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "jeep",
       "model": "Gladiator 4x4 Rubicon",
-      "count": 10,
+      "count": 14,
       "file": "inventory/used-jeep-gladiator-4x4-rubicon.json",
       "models": [
         {
           "model": "Gladiator 4x4 Rubicon",
-          "count": 10
+          "count": 14
         }
       ]
     },
@@ -1629,12 +1615,12 @@
       "condition": "used",
       "make": "jeep",
       "model": "Cherokee for salein Courtenay",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-jeep-cherokee-for-salein-courtenay.json",
       "models": [
         {
           "model": "Cherokee for salein Courtenay",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -1674,6 +1660,19 @@
         {
           "model": "Grand Cherokee for salein Duncan",
           "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "jeep",
+      "model": "Wrangler for salein Courtenay",
+      "count": 1,
+      "file": "inventory/used-jeep-wrangler-for-salein-courtenay.json",
+      "models": [
+        {
+          "model": "Wrangler for salein Courtenay",
+          "count": 1
         }
       ]
     },
@@ -1777,19 +1776,6 @@
       "models": [
         {
           "model": "Compass Trailhawk Elite 4x4",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "jeep",
-      "model": "Wrangler Sport S 4x4",
-      "count": 1,
-      "file": "inventory/used-jeep-wrangler-sport-s-4x4.json",
-      "models": [
-        {
-          "model": "Wrangler Sport S 4x4",
           "count": 1
         }
       ]
@@ -1953,6 +1939,32 @@
     {
       "condition": "used",
       "make": "jeep",
+      "model": "PatriotSport/North 4dr 4x4",
+      "count": 1,
+      "file": "inventory/used-jeep-patriotsport-north-4dr-4x4.json",
+      "models": [
+        {
+          "model": "PatriotSport/North 4dr 4x4",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "jeep",
+      "model": "Wrangler 4xe (PHEV)Rubicon 4dr 4x4",
+      "count": 1,
+      "file": "inventory/used-jeep-wrangler-4xe-phev-rubicon-4dr-4x4.json",
+      "models": [
+        {
+          "model": "Wrangler 4xe (PHEV)Rubicon 4dr 4x4",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "jeep",
       "model": "Cherokee Laredo *DEMO*",
       "count": 1,
       "file": "inventory/used-jeep-cherokee-laredo-demo.json",
@@ -1972,6 +1984,19 @@
       "models": [
         {
           "model": "Compass North",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "jeep",
+      "model": "RenegadeLimited 4dr 4x4",
+      "count": 1,
+      "file": "inventory/used-jeep-renegadelimited-4dr-4x4.json",
+      "models": [
+        {
+          "model": "RenegadeLimited 4dr 4x4",
           "count": 1
         }
       ]

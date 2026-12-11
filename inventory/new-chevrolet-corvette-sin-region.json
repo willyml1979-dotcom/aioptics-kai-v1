@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 28,
+  "count": 29,
   "vehicles": [
     {
       "pub_id": "gustafson-s-central-chevrolet-gmc-buick-ltd-70602-475584",
@@ -209,6 +209,43 @@
       "city": null,
       "province": "AB",
       "dealer_name": "Sherwood Park Chevrolet"
+    },
+    {
+      "pub_id": "maple-ridge-chevrolet-buick-gmc-1g1ya2d54v5101854",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "trim": "1LT",
+      "drivetrain": "RWD",
+      "equipment": [
+        "Safety",
+        "Accessories",
+        "Chassis",
+        "Powertrain",
+        "Exterior",
+        "Interior",
+        "Technology"
+      ],
+      "propulsion": "gas",
+      "propulsion_source": "description",
+      "propulsion_confidence": "medium",
+      "condition": "new",
+      "odometer_km": 8,
+      "price_cad": 102517.0,
+      "price_note": null,
+      "color": "Black",
+      "photo_url": "https://vehicleimages.leadboxhq.com/v2/98/39754/520057-1080.jpg",
+      "dealer_id": "maple-ridge-chevrolet-buick-gmc",
+      "vin": "1G1YA2D54V5101854",
+      "stock": "CV101854",
+      "listing_url": "https://www.mapleridgegm.com/view/new-2027-chevrolet-corvette-39754/",
+      "dealer_url": "https://www.mapleridgegm.com/view/new-2027-chevrolet-corvette-39754/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T12:05:39",
+      "snapshot": "2026-12-10T12:09:58",
+      "go_url": "https://carwhisper.ca/go/maple-ridge-chevrolet-buick-gmc-1g1ya2d54v5101854",
+      "city": "Pitt Meadows",
+      "province": "BC",
+      "dealer_name": "Maple Ridge Chevrolet Buick GMC"
     },
     {
       "pub_id": "sherwood-park-chevrolet-1g1ya2d5xv5103916",

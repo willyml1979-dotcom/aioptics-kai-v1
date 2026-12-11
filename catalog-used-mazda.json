@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
   "condition": "used",
   "make": "mazda",
   "files": [
@@ -8,12 +8,12 @@
       "make": "mazda",
       "model": "Mazda3",
       "shard": "part1",
-      "count": 32,
+      "count": 28,
       "file": "inventory/used-mazda-mazda3-part1.json",
       "models": [
         {
           "model": "Mazda3",
-          "count": 32
+          "count": 28
         }
       ]
     },
@@ -22,12 +22,12 @@
       "make": "mazda",
       "model": "Mazda3",
       "shard": "part2",
-      "count": 32,
+      "count": 28,
       "file": "inventory/used-mazda-mazda3-part2.json",
       "models": [
         {
           "model": "Mazda3",
-          "count": 32
+          "count": 28
         }
       ]
     },
@@ -36,7 +36,7 @@
       "make": "mazda",
       "model": "Mazda3",
       "shard": "part3",
-      "count": 31,
+      "count": 27,
       "file": "inventory/used-mazda-mazda3-part3.json",
       "models": [
         {
@@ -45,20 +45,7 @@
         },
         {
           "model": "Mazda3",
-          "count": 29
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-5 for salein Cranbrook",
-      "count": 1,
-      "file": "inventory/used-mazda-cx-5-for-salein-cranbrook.json",
-      "models": [
-        {
-          "model": "CX-5 for salein Cranbrook",
-          "count": 1
+          "count": 25
         }
       ]
     },
@@ -80,12 +67,12 @@
       "make": "mazda",
       "model": "Mazda3 Sport",
       "shard": "part1",
-      "count": 30,
+      "count": 24,
       "file": "inventory/used-mazda-mazda3-sport-part1.json",
       "models": [
         {
           "model": "Mazda3 Sport",
-          "count": 30
+          "count": 24
         }
       ]
     },
@@ -94,12 +81,12 @@
       "make": "mazda",
       "model": "Mazda3 Sport",
       "shard": "part2",
-      "count": 30,
+      "count": 24,
       "file": "inventory/used-mazda-mazda3-sport-part2.json",
       "models": [
         {
           "model": "Mazda3 Sport",
-          "count": 30
+          "count": 24
         }
       ]
     },
@@ -108,8 +95,22 @@
       "make": "mazda",
       "model": "Mazda3 Sport",
       "shard": "part3",
-      "count": 29,
+      "count": 24,
       "file": "inventory/used-mazda-mazda3-sport-part3.json",
+      "models": [
+        {
+          "model": "Mazda3 Sport",
+          "count": 24
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mazda",
+      "model": "Mazda3 Sport",
+      "shard": "part4",
+      "count": 22,
+      "file": "inventory/used-mazda-mazda3-sport-part4.json",
       "models": [
         {
           "model": "MAZDA3 SPORT",
@@ -117,7 +118,7 @@
         },
         {
           "model": "Mazda3 Sport",
-          "count": 28
+          "count": 21
         }
       ]
     },
@@ -137,27 +138,14 @@
     {
       "condition": "used",
       "make": "mazda",
-      "model": "CX-7",
-      "count": 1,
-      "file": "inventory/used-mazda-cx-7.json",
-      "models": [
-        {
-          "model": "CX-7",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
       "model": "CX-5",
       "shard": "part1",
-      "count": 32,
+      "count": 29,
       "file": "inventory/used-mazda-cx-5-part1.json",
       "models": [
         {
           "model": "CX-5",
-          "count": 32
+          "count": 29
         }
       ]
     },
@@ -166,12 +154,12 @@
       "make": "mazda",
       "model": "CX-5",
       "shard": "part2",
-      "count": 32,
+      "count": 29,
       "file": "inventory/used-mazda-cx-5-part2.json",
       "models": [
         {
           "model": "CX-5",
-          "count": 32
+          "count": 29
         }
       ]
     },
@@ -180,12 +168,12 @@
       "make": "mazda",
       "model": "CX-5",
       "shard": "part3",
-      "count": 32,
+      "count": 29,
       "file": "inventory/used-mazda-cx-5-part3.json",
       "models": [
         {
           "model": "CX-5",
-          "count": 32
+          "count": 29
         }
       ]
     },
@@ -194,16 +182,12 @@
       "make": "mazda",
       "model": "CX-5",
       "shard": "part4",
-      "count": 32,
+      "count": 29,
       "file": "inventory/used-mazda-cx-5-part4.json",
       "models": [
         {
           "model": "CX-5",
-          "count": 31
-        },
-        {
-          "model": "Cx-5",
-          "count": 1
+          "count": 29
         }
       ]
     },
@@ -212,12 +196,16 @@
       "make": "mazda",
       "model": "CX-5",
       "shard": "part5",
-      "count": 32,
+      "count": 29,
       "file": "inventory/used-mazda-cx-5-part5.json",
       "models": [
         {
           "model": "CX-5",
-          "count": 32
+          "count": 28
+        },
+        {
+          "model": "Cx-5",
+          "count": 1
         }
       ]
     },
@@ -238,6 +226,48 @@
     {
       "condition": "used",
       "make": "mazda",
+      "model": "CX-5",
+      "shard": "part7",
+      "count": 25,
+      "file": "inventory/used-mazda-cx-5-part7.json",
+      "models": [
+        {
+          "model": "CX-5",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mazda",
+      "model": "CX-3",
+      "shard": "part1",
+      "count": 26,
+      "file": "inventory/used-mazda-cx-3-part1.json",
+      "models": [
+        {
+          "model": "CX-3",
+          "count": 26
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mazda",
+      "model": "CX-3",
+      "shard": "part2",
+      "count": 25,
+      "file": "inventory/used-mazda-cx-3-part2.json",
+      "models": [
+        {
+          "model": "CX-3",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mazda",
       "model": "Mazda3 4-Door",
       "count": 1,
       "file": "inventory/used-mazda-mazda3-4-door.json",
@@ -251,97 +281,13 @@
     {
       "condition": "used",
       "make": "mazda",
-      "model": "CX-3",
-      "shard": "Lower Mainland",
-      "count": 32,
-      "file": "inventory/used-mazda-cx-3-lower-mainland.json",
-      "models": [
-        {
-          "model": "CX-3",
-          "count": 32
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-3",
-      "shard": "Norte/Cariboo",
-      "count": 1,
-      "file": "inventory/used-mazda-cx-3-norte-cariboo.json",
-      "models": [
-        {
-          "model": "CX-3",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-3",
-      "shard": "Okanagan",
-      "count": 3,
-      "file": "inventory/used-mazda-cx-3-okanagan.json",
-      "models": [
-        {
-          "model": "CX-3",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-3",
-      "shard": "Thompson-Okanagan",
-      "count": 2,
-      "file": "inventory/used-mazda-cx-3-thompson-okanagan.json",
-      "models": [
-        {
-          "model": "CX-3",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-3",
-      "shard": "Vancouver Island",
-      "count": 4,
-      "file": "inventory/used-mazda-cx-3-vancouver-island.json",
-      "models": [
-        {
-          "model": "CX-3",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-3",
-      "shard": "sin-region",
-      "count": 3,
-      "file": "inventory/used-mazda-cx-3-sin-region.json",
-      "models": [
-        {
-          "model": "CX-3",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
       "model": "MX-30 EV",
-      "count": 14,
+      "count": 19,
       "file": "inventory/used-mazda-mx-30-ev.json",
       "models": [
         {
           "model": "MX-30 EV",
-          "count": 14
+          "count": 19
         }
       ]
     },
@@ -349,13 +295,13 @@
       "condition": "used",
       "make": "mazda",
       "model": "CX-9",
-      "shard": "Lower Mainland",
-      "count": 26,
-      "file": "inventory/used-mazda-cx-9-lower-mainland.json",
+      "shard": "part1",
+      "count": 22,
+      "file": "inventory/used-mazda-cx-9-part1.json",
       "models": [
         {
           "model": "CX-9",
-          "count": 26
+          "count": 22
         }
       ]
     },
@@ -363,55 +309,26 @@
       "condition": "used",
       "make": "mazda",
       "model": "CX-9",
-      "shard": "Okanagan",
-      "count": 2,
-      "file": "inventory/used-mazda-cx-9-okanagan.json",
+      "shard": "part2",
+      "count": 21,
+      "file": "inventory/used-mazda-cx-9-part2.json",
       "models": [
         {
           "model": "CX-9",
-          "count": 2
+          "count": 21
         }
       ]
     },
     {
       "condition": "used",
       "make": "mazda",
-      "model": "CX-9",
-      "shard": "Thompson-Okanagan",
+      "model": "CX-5 for salein Chilliwack",
       "count": 1,
-      "file": "inventory/used-mazda-cx-9-thompson-okanagan.json",
+      "file": "inventory/used-mazda-cx-5-for-salein-chilliwack.json",
       "models": [
         {
-          "model": "CX-9",
+          "model": "CX-5 for salein Chilliwack",
           "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-9",
-      "shard": "Vancouver Island",
-      "count": 2,
-      "file": "inventory/used-mazda-cx-9-vancouver-island.json",
-      "models": [
-        {
-          "model": "CX-9",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-9",
-      "shard": "sin-region",
-      "count": 4,
-      "file": "inventory/used-mazda-cx-9-sin-region.json",
-      "models": [
-        {
-          "model": "CX-9",
-          "count": 4
         }
       ]
     },
@@ -457,6 +374,48 @@
     {
       "condition": "used",
       "make": "mazda",
+      "model": "CX-30",
+      "shard": "part1",
+      "count": 28,
+      "file": "inventory/used-mazda-cx-30-part1.json",
+      "models": [
+        {
+          "model": "CX-30",
+          "count": 28
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mazda",
+      "model": "CX-30",
+      "shard": "part2",
+      "count": 28,
+      "file": "inventory/used-mazda-cx-30-part2.json",
+      "models": [
+        {
+          "model": "CX-30",
+          "count": 28
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mazda",
+      "model": "CX-30",
+      "shard": "part3",
+      "count": 27,
+      "file": "inventory/used-mazda-cx-30-part3.json",
+      "models": [
+        {
+          "model": "CX-30",
+          "count": 27
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mazda",
       "model": "CX-30 2.5 S",
       "count": 1,
       "file": "inventory/used-mazda-cx-30-2-5-s.json",
@@ -490,48 +449,6 @@
         {
           "model": "CX-9 for salein British Columbia",
           "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-30",
-      "shard": "part1",
-      "count": 26,
-      "file": "inventory/used-mazda-cx-30-part1.json",
-      "models": [
-        {
-          "model": "CX-30",
-          "count": 26
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-30",
-      "shard": "part2",
-      "count": 26,
-      "file": "inventory/used-mazda-cx-30-part2.json",
-      "models": [
-        {
-          "model": "CX-30",
-          "count": 26
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-30",
-      "shard": "part3",
-      "count": 26,
-      "file": "inventory/used-mazda-cx-30-part3.json",
-      "models": [
-        {
-          "model": "CX-30",
-          "count": 26
         }
       ]
     },
@@ -643,12 +560,12 @@
       "condition": "used",
       "make": "mazda",
       "model": "MX-5",
-      "count": 5,
+      "count": 6,
       "file": "inventory/used-mazda-mx-5.json",
       "models": [
         {
           "model": "MX-5",
-          "count": 5
+          "count": 6
         }
       ]
     },
@@ -723,12 +640,12 @@
       "make": "mazda",
       "model": "CX-50",
       "shard": "part2",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-mazda-cx-50-part2.json",
       "models": [
         {
           "model": "CX-50",
-          "count": 25
+          "count": 26
         }
       ]
     },
@@ -763,12 +680,12 @@
       "make": "mazda",
       "model": "CX-90 MHEV",
       "shard": "Lower Mainland",
-      "count": 27,
+      "count": 26,
       "file": "inventory/used-mazda-cx-90-mhev-lower-mainland.json",
       "models": [
         {
           "model": "CX-90 MHEV",
-          "count": 27
+          "count": 26
         }
       ]
     },
@@ -883,19 +800,6 @@
     {
       "condition": "used",
       "make": "mazda",
-      "model": "CX-70 PHEV",
-      "count": 13,
-      "file": "inventory/used-mazda-cx-70-phev.json",
-      "models": [
-        {
-          "model": "CX-70 PHEV",
-          "count": 13
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
       "model": "CX-70 for salein Surrey",
       "count": 1,
       "file": "inventory/used-mazda-cx-70-for-salein-surrey.json",
@@ -916,6 +820,19 @@
         {
           "model": "CX-70 MHEV for salein Chilliwack",
           "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mazda",
+      "model": "CX-70 PHEV",
+      "count": 9,
+      "file": "inventory/used-mazda-cx-70-phev.json",
+      "models": [
+        {
+          "model": "CX-70 PHEV",
+          "count": 9
         }
       ]
     },
@@ -1352,11 +1269,24 @@
       "condition": "used",
       "make": "mazda",
       "model": "CX-5 for salein Courtenay",
-      "count": 1,
+      "count": 3,
       "file": "inventory/used-mazda-cx-5-for-salein-courtenay.json",
       "models": [
         {
           "model": "CX-5 for salein Courtenay",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mazda",
+      "model": "CX-30 for salein Courtenay",
+      "count": 1,
+      "file": "inventory/used-mazda-cx-30-for-salein-courtenay.json",
+      "models": [
+        {
+          "model": "CX-30 for salein Courtenay",
           "count": 1
         }
       ]
@@ -1370,6 +1300,19 @@
       "models": [
         {
           "model": "CX-50 for salein Nanaimo",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mazda",
+      "model": "MX-5 for salein Victoria",
+      "count": 1,
+      "file": "inventory/used-mazda-mx-5-for-salein-victoria.json",
+      "models": [
+        {
+          "model": "MX-5 for salein Victoria",
           "count": 1
         }
       ]
@@ -1435,19 +1378,6 @@
       "models": [
         {
           "model": "3GT-SKY (A6) 4dr",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mazda",
-      "model": "CX-5GX 4dr i-ACTIV All-Wheel Drive Sport Utility",
-      "count": 1,
-      "file": "inventory/used-mazda-cx-5gx-4dr-i-activ-all-wheel-drive-sport-utility.json",
-      "models": [
-        {
-          "model": "CX-5GX 4dr i-ACTIV All-Wheel Drive Sport Utility",
           "count": 1
         }
       ]

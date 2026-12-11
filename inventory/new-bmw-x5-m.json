@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 5,
+  "count": 7,
   "vehicles": [
     {
       "pub_id": "brian-jessel-bmw-5ym13et07t9485314",
@@ -140,6 +140,55 @@
       "city": "Langley",
       "province": "BC",
       "dealer_name": "BMW Langley"
+    },
+    {
+      "pub_id": "bmw-victoria-mini-victoria-1791388-ontario-limited-68499-472462",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X5 M",
+      "trim": "X5 M Competition Sports Activity Vehicle",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "price_cad": 160745.0,
+      "price_note": null,
+      "dealer_id": "bmw-victoria-mini-victoria-1791388-ontario-limited",
+      "stock": "68499-472462",
+      "listing_url": "https://www.bmwvictoria.ca/new/2026-BMW-X5_M.html",
+      "dealer_url": "https://www.bmwvictoria.ca/new/2026-BMW-X5_M.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T11:32:53",
+      "snapshot": "2026-12-10T11:33:42",
+      "go_url": "https://carwhisper.ca/go/bmw-victoria-mini-victoria-1791388-ontario-limited-68499-472462",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "BMW Victoria/MINI Victoria (1791388 Ontario Limited)"
+    },
+    {
+      "pub_id": "bmw-victoria-mini-victoria-1791388-ontario-limited-5ym13et05t9402169",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X5 M",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "new",
+      "price_cad": 184079.0,
+      "price_note": null,
+      "color": "{$COLOREX}",
+      "dealer_id": "bmw-victoria-mini-victoria-1791388-ontario-limited",
+      "vin": "5YM13ET05T9402169",
+      "stock": 13691025,
+      "listing_url": "https://www.bmwvictoria.ca/new/inventory/2026-BMW-X5_M.html",
+      "dealer_url": "https://www.bmwvictoria.ca/new/inventory/2026-BMW-X5_M.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-10-25T12:31:42",
+      "snapshot": "2026-12-10T11:58:29",
+      "go_url": "https://carwhisper.ca/go/bmw-victoria-mini-victoria-1791388-ontario-limited-5ym13et05t9402169",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "BMW Victoria/MINI Victoria (1791388 Ontario Limited)"
     }
   ]
 }

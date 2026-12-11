@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 12,
+  "count": 13,
   "vehicles": [
     {
       "pub_id": "kia-south-vancouver-2c4rdgbg2gr326834",
@@ -144,6 +144,34 @@
       "city": "Quesnel",
       "province": "BC",
       "dealer_name": "Regency Chrysler"
+    },
+    {
+      "pub_id": "volkswagen-of-kamloops-2c4rdgbg8jr203658",
+      "year": 2018,
+      "make": "Dodge",
+      "model": "Grand Caravan Passenger",
+      "body_type": "van",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 152489,
+      "price_cad": 15998.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/050572a6-00ef-43ad-931f-41e701e98bac_a209bf53-0c7b-4486-a61f-6ff16afd1947.jpg",
+      "dealer_id": "volkswagen-of-kamloops",
+      "vin": "2C4RDGBG8JR203658",
+      "stock": "52095A",
+      "listing_url": "https://www.volkswagenofkamloops.com/vehicles/2018/dodge/grand-caravan-passenger-van/kamloops/bc/ad14096231/?sale_class=used",
+      "dealer_url": "https://www.volkswagenofkamloops.com/vehicles/2018/dodge/grand-caravan-passenger-van/kamloops/bc/ad14096231/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T17:09:31",
+      "snapshot": "2026-12-10T17:13:17",
+      "go_url": "https://carwhisper.ca/go/volkswagen-of-kamloops-2c4rdgbg8jr203658",
+      "region": "Thompson-Okanagan",
+      "city": "Kamloops",
+      "province": "BC",
+      "dealer_name": "Volkswagen of Kamloops"
     },
     {
       "pub_id": "harris-kia-2c4rdgbg9er148496",

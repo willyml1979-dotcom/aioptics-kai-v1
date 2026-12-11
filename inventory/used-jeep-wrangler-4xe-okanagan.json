@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 8,
+  "count": 9,
   "vehicles": [
     {
       "pub_id": "kelowna-toyota-ltd-1c4jjxr64nw178399",
@@ -84,6 +84,36 @@
       "city": "Kelowna",
       "province": "BC",
       "dealer_name": "Kelowna Hyundai"
+    },
+    {
+      "pub_id": "bannister-chevrolet-inc-vernon-1c4rjxn65rw178264",
+      "year": 2024,
+      "make": "Jeep",
+      "model": "Wrangler 4xe",
+      "trim": "Willys 4 Door 4x4",
+      "body_type": "suv",
+      "drivetrain": "4WD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 60437,
+      "price_cad": 40800.0,
+      "price_note": null,
+      "color": "Green",
+      "photo_url": "https://media.edealer.ca/w_994,h_708,q_90,c_l,op_br,ow_20,op_mc,ow_100,v1/adjustment/RTKXIXNHRBAXTCWHYPB6TG5APU%3Badjustment/23JDKVTHVZCWVH66E42MKCBTQI%3Btrim/W7YXXKOGO5CXLFOMJU4HTOE5OE.webp",
+      "dealer_id": "bannister-chevrolet-inc-vernon",
+      "vin": "1C4RJXN65RW178264",
+      "stock": "61P26916A",
+      "listing_url": "https://www.bannistergmvernon.com/inventory/2024-jeep-wrangler-4xe-willys-BPOlcRAqRbSVeXrRoxmKAQvdp/",
+      "dealer_url": "https://www.bannistergmvernon.com/inventory/2024-jeep-wrangler-4xe-willys-BPOlcRAqRbSVeXrRoxmKAQvdp/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T11:44:45",
+      "snapshot": "2026-12-10T11:47:34",
+      "go_url": "https://carwhisper.ca/go/bannister-chevrolet-inc-vernon-1c4rjxn65rw178264",
+      "region": "Okanagan",
+      "city": "Vernon",
+      "province": "BC",
+      "dealer_name": "Bannister Chevrolet Inc. Vernon"
     },
     {
       "pub_id": "bannister-kia-penticton-1c4rjxn67rw169002",

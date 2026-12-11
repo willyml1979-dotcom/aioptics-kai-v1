@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
   "condition": "new",
   "make": "chrysler",
   "files": [
+    {
+      "condition": "new",
+      "make": "chrysler",
+      "model": "Pacifica for salein Cranbrook",
+      "count": 1,
+      "file": "inventory/new-chrysler-pacifica-for-salein-cranbrook.json",
+      "models": [
+        {
+          "model": "Pacifica for salein Cranbrook",
+          "count": 1
+        }
+      ]
+    },
     {
       "condition": "new",
       "make": "chrysler",
@@ -21,16 +34,16 @@
       "make": "chrysler",
       "model": "Pacifica",
       "shard": "part1",
-      "count": 25,
+      "count": 26,
       "file": "inventory/new-chrysler-pacifica-part1.json",
       "models": [
         {
           "model": "PACIFICA",
-          "count": 1
+          "count": 3
         },
         {
           "model": "Pacifica",
-          "count": 24
+          "count": 23
         }
       ]
     },
@@ -39,12 +52,12 @@
       "make": "chrysler",
       "model": "Pacifica",
       "shard": "part2",
-      "count": 25,
+      "count": 26,
       "file": "inventory/new-chrysler-pacifica-part2.json",
       "models": [
         {
           "model": "Pacifica",
-          "count": 25
+          "count": 26
         }
       ]
     },
@@ -53,7 +66,7 @@
       "make": "chrysler",
       "model": "Pacifica",
       "shard": "part3",
-      "count": 24,
+      "count": 25,
       "file": "inventory/new-chrysler-pacifica-part3.json",
       "models": [
         {
@@ -62,7 +75,7 @@
         },
         {
           "model": "Pacifica",
-          "count": 23
+          "count": 24
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
   "condition": "used",
   "make": "mitsubishi",
   "files": [
@@ -7,13 +7,13 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Mirage",
-      "shard": "Kootenays",
-      "count": 1,
-      "file": "inventory/used-mitsubishi-mirage-kootenays.json",
+      "shard": "part1",
+      "count": 22,
+      "file": "inventory/used-mitsubishi-mirage-part1.json",
       "models": [
         {
           "model": "Mirage",
-          "count": 1
+          "count": 22
         }
       ]
     },
@@ -21,55 +21,13 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Mirage",
-      "shard": "Lower Mainland",
-      "count": 31,
-      "file": "inventory/used-mitsubishi-mirage-lower-mainland.json",
+      "shard": "part2",
+      "count": 21,
+      "file": "inventory/used-mitsubishi-mirage-part2.json",
       "models": [
         {
           "model": "Mirage",
-          "count": 31
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mitsubishi",
-      "model": "Mirage",
-      "shard": "Okanagan",
-      "count": 2,
-      "file": "inventory/used-mitsubishi-mirage-okanagan.json",
-      "models": [
-        {
-          "model": "Mirage",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mitsubishi",
-      "model": "Mirage",
-      "shard": "Vancouver Island",
-      "count": 5,
-      "file": "inventory/used-mitsubishi-mirage-vancouver-island.json",
-      "models": [
-        {
-          "model": "Mirage",
-          "count": 5
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mitsubishi",
-      "model": "Mirage",
-      "shard": "sin-region",
-      "count": 2,
-      "file": "inventory/used-mitsubishi-mirage-sin-region.json",
-      "models": [
-        {
-          "model": "Mirage",
-          "count": 2
+          "count": 21
         }
       ]
     },
@@ -96,8 +54,12 @@
       "file": "inventory/used-mitsubishi-outlander-part2.json",
       "models": [
         {
+          "model": "OUTLANDER",
+          "count": 1
+        },
+        {
           "model": "Outlander",
-          "count": 27
+          "count": 26
         }
       ]
     },
@@ -124,7 +86,7 @@
       "make": "mitsubishi",
       "model": "OUTLANDER PLUG-IN HYBRID",
       "shard": "part1",
-      "count": 26,
+      "count": 22,
       "file": "inventory/used-mitsubishi-outlander-plug-in-hybrid-part1.json",
       "models": [
         {
@@ -133,7 +95,7 @@
         },
         {
           "model": "Outlander Plug-In Hybrid",
-          "count": 25
+          "count": 21
         }
       ]
     },
@@ -142,16 +104,16 @@
       "make": "mitsubishi",
       "model": "OUTLANDER PLUG-IN HYBRID",
       "shard": "part2",
-      "count": 25,
+      "count": 22,
       "file": "inventory/used-mitsubishi-outlander-plug-in-hybrid-part2.json",
       "models": [
         {
           "model": "OUTLANDER PLUG-IN HYBRID",
-          "count": 2
+          "count": 3
         },
         {
           "model": "Outlander Plug-In Hybrid",
-          "count": 23
+          "count": 19
         }
       ]
     },
@@ -159,12 +121,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Lancer",
-      "count": 8,
+      "count": 4,
       "file": "inventory/used-mitsubishi-lancer.json",
       "models": [
         {
           "model": "Lancer",
-          "count": 8
+          "count": 4
         }
       ]
     },
@@ -201,12 +163,12 @@
       "make": "mitsubishi",
       "model": "RVR",
       "shard": "part3",
-      "count": 26,
+      "count": 27,
       "file": "inventory/used-mitsubishi-rvr-part3.json",
       "models": [
         {
           "model": "RVR",
-          "count": 26
+          "count": 27
         }
       ]
     },
@@ -294,12 +256,12 @@
       "make": "mitsubishi",
       "model": "Outlander PHEV",
       "shard": "Okanagan",
-      "count": 4,
+      "count": 3,
       "file": "inventory/used-mitsubishi-outlander-phev-okanagan.json",
       "models": [
         {
           "model": "Outlander PHEV",
-          "count": 4
+          "count": 3
         }
       ]
     },
@@ -346,6 +308,32 @@
         {
           "model": "Outlander PHEV",
           "count": 5
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mitsubishi",
+      "model": "RVR for salein Surrey",
+      "count": 1,
+      "file": "inventory/used-mitsubishi-rvr-for-salein-surrey.json",
+      "models": [
+        {
+          "model": "RVR for salein Surrey",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mitsubishi",
+      "model": "RVR for salein Chilliwack",
+      "count": 1,
+      "file": "inventory/used-mitsubishi-rvr-for-salein-chilliwack.json",
+      "models": [
+        {
+          "model": "RVR for salein Chilliwack",
+          "count": 1
         }
       ]
     },
@@ -405,12 +393,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Outlander for salein Chilliwack",
-      "count": 2,
+      "count": 1,
       "file": "inventory/used-mitsubishi-outlander-for-salein-chilliwack.json",
       "models": [
         {
           "model": "Outlander for salein Chilliwack",
-          "count": 2
+          "count": 1
         }
       ]
     },
@@ -671,19 +659,6 @@
         {
           "model": "Outlander for salein Duncan",
           "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "mitsubishi",
-      "model": "Outlander PHEV for salein Courtenay",
-      "count": 1,
-      "file": "inventory/used-mitsubishi-outlander-phev-for-salein-courtenay.json",
-      "models": [
-        {
-          "model": "Outlander PHEV for salein Courtenay",
-          "count": 1
         }
       ]
     },

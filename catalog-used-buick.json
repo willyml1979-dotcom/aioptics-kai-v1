@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
   "condition": "used",
   "make": "buick",
   "files": [
@@ -20,12 +20,12 @@
       "condition": "used",
       "make": "buick",
       "model": "Verano",
-      "count": 10,
+      "count": 14,
       "file": "inventory/used-buick-verano.json",
       "models": [
         {
           "model": "Verano",
-          "count": 10
+          "count": 14
         }
       ]
     },
@@ -71,13 +71,39 @@
     {
       "condition": "used",
       "make": "buick",
+      "model": "Enclave for salein Chilliwack",
+      "count": 1,
+      "file": "inventory/used-buick-enclave-for-salein-chilliwack.json",
+      "models": [
+        {
+          "model": "Enclave for salein Chilliwack",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "buick",
+      "model": "Encore GX for salein Surrey",
+      "count": 1,
+      "file": "inventory/used-buick-encore-gx-for-salein-surrey.json",
+      "models": [
+        {
+          "model": "Encore GX for salein Surrey",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "buick",
       "model": "Encore GX",
-      "count": 24,
+      "count": 26,
       "file": "inventory/used-buick-encore-gx.json",
       "models": [
         {
           "model": "Encore GX",
-          "count": 24
+          "count": 26
         }
       ]
     },
@@ -111,12 +137,12 @@
       "condition": "used",
       "make": "buick",
       "model": "Envista",
-      "count": 12,
+      "count": 13,
       "file": "inventory/used-buick-envista.json",
       "models": [
         {
           "model": "Envista",
-          "count": 12
+          "count": 13
         }
       ]
     },
@@ -137,12 +163,83 @@
       "condition": "used",
       "make": "buick",
       "model": "Envision",
-      "count": 31,
-      "file": "inventory/used-buick-envision.json",
+      "shard": "Lower Mainland",
+      "count": 4,
+      "file": "inventory/used-buick-envision-lower-mainland.json",
       "models": [
         {
           "model": "Envision",
-          "count": 31
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "buick",
+      "model": "Envision",
+      "shard": "Norte/Cariboo",
+      "count": 4,
+      "file": "inventory/used-buick-envision-norte-cariboo.json",
+      "models": [
+        {
+          "model": "Envision",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "buick",
+      "model": "Envision",
+      "shard": "Okanagan",
+      "count": 6,
+      "file": "inventory/used-buick-envision-okanagan.json",
+      "models": [
+        {
+          "model": "Envision",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "buick",
+      "model": "Envision",
+      "shard": "Thompson-Okanagan",
+      "count": 2,
+      "file": "inventory/used-buick-envision-thompson-okanagan.json",
+      "models": [
+        {
+          "model": "Envision",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "buick",
+      "model": "Envision",
+      "shard": "Vancouver Island",
+      "count": 2,
+      "file": "inventory/used-buick-envision-vancouver-island.json",
+      "models": [
+        {
+          "model": "Envision",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "buick",
+      "model": "Envision",
+      "shard": "sin-region",
+      "count": 15,
+      "file": "inventory/used-buick-envision-sin-region.json",
+      "models": [
+        {
+          "model": "Envision",
+          "count": 15
         }
       ]
     },
@@ -150,12 +247,12 @@
       "condition": "used",
       "make": "buick",
       "model": "Enclave",
-      "count": 14,
+      "count": 16,
       "file": "inventory/used-buick-enclave.json",
       "models": [
         {
           "model": "Enclave",
-          "count": 14
+          "count": 16
         }
       ]
     },
@@ -344,19 +441,6 @@
     {
       "condition": "used",
       "make": "buick",
-      "model": "EnclaveCXL All-Wheel Drive Sport Utility",
-      "count": 1,
-      "file": "inventory/used-buick-enclavecxl-all-wheel-drive-sport-utility.json",
-      "models": [
-        {
-          "model": "EnclaveCXL All-Wheel Drive Sport Utility",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "buick",
       "model": "EnvisionPreferred All-Wheel Drive",
       "count": 1,
       "file": "inventory/used-buick-envisionpreferred-all-wheel-drive.json",
@@ -376,6 +460,19 @@
       "models": [
         {
           "model": "Encore GXSelect All-Wheel Drive",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "buick",
+      "model": "Encore GXPreferred 4dr All-Wheel Drive",
+      "count": 1,
+      "file": "inventory/used-buick-encore-gxpreferred-4dr-all-wheel-drive.json",
+      "models": [
+        {
+          "model": "Encore GXPreferred 4dr All-Wheel Drive",
           "count": 1
         }
       ]

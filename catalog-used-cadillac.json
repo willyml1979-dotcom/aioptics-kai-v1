@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
   "condition": "used",
   "make": "cadillac",
   "files": [
@@ -7,12 +7,12 @@
       "condition": "used",
       "make": "cadillac",
       "model": "SRX",
-      "count": 1,
+      "count": 3,
       "file": "inventory/used-cadillac-srx.json",
       "models": [
         {
           "model": "SRX",
-          "count": 1
+          "count": 3
         }
       ]
     },
@@ -20,12 +20,12 @@
       "condition": "used",
       "make": "cadillac",
       "model": "XT5",
-      "count": 31,
+      "count": 30,
       "file": "inventory/used-cadillac-xt5.json",
       "models": [
         {
           "model": "XT5",
-          "count": 31
+          "count": 30
         }
       ]
     },
@@ -33,12 +33,12 @@
       "condition": "used",
       "make": "cadillac",
       "model": "XT5 AWD",
-      "count": 10,
+      "count": 14,
       "file": "inventory/used-cadillac-xt5-awd.json",
       "models": [
         {
           "model": "XT5 AWD",
-          "count": 10
+          "count": 14
         }
       ]
     },
@@ -72,12 +72,12 @@
       "condition": "used",
       "make": "cadillac",
       "model": "CTS",
-      "count": 7,
+      "count": 3,
       "file": "inventory/used-cadillac-cts.json",
       "models": [
         {
           "model": "CTS",
-          "count": 7
+          "count": 3
         }
       ]
     },
@@ -86,12 +86,12 @@
       "make": "cadillac",
       "model": "Escalade",
       "shard": "part1",
-      "count": 22,
+      "count": 31,
       "file": "inventory/used-cadillac-escalade-part1.json",
       "models": [
         {
           "model": "Escalade",
-          "count": 22
+          "count": 31
         }
       ]
     },
@@ -100,26 +100,12 @@
       "make": "cadillac",
       "model": "Escalade",
       "shard": "part2",
-      "count": 22,
+      "count": 30,
       "file": "inventory/used-cadillac-escalade-part2.json",
       "models": [
         {
           "model": "Escalade",
-          "count": 22
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "cadillac",
-      "model": "Escalade",
-      "shard": "part3",
-      "count": 21,
-      "file": "inventory/used-cadillac-escalade-part3.json",
-      "models": [
-        {
-          "model": "Escalade",
-          "count": 21
+          "count": 30
         }
       ]
     },
@@ -368,6 +354,19 @@
     {
       "condition": "used",
       "make": "cadillac",
+      "model": "SRX for salein Courtenay",
+      "count": 1,
+      "file": "inventory/used-cadillac-srx-for-salein-courtenay.json",
+      "models": [
+        {
+          "model": "SRX for salein Courtenay",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "cadillac",
       "model": "Ats",
       "count": 3,
       "file": "inventory/used-cadillac-ats.json",
@@ -378,6 +377,19 @@
         },
         {
           "model": "Ats",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "cadillac",
+      "model": "XT5 for salein Victoria",
+      "count": 1,
+      "file": "inventory/used-cadillac-xt5-for-salein-victoria.json",
+      "models": [
+        {
+          "model": "XT5 for salein Victoria",
           "count": 1
         }
       ]
@@ -417,19 +429,6 @@
       "models": [
         {
           "model": "XT4 for salein Edmonton",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "cadillac",
-      "model": "CTS3.6L w/1SB 4dr All-Wheel Drive",
-      "count": 1,
-      "file": "inventory/used-cadillac-cts3-6l-w-1sb-4dr-all-wheel-drive.json",
-      "models": [
-        {
-          "model": "CTS3.6L w/1SB 4dr All-Wheel Drive",
           "count": 1
         }
       ]

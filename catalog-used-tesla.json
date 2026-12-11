@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
   "condition": "used",
   "make": "tesla",
   "files": [
@@ -8,9 +8,13 @@
       "make": "tesla",
       "model": "Model 3",
       "shard": "part1",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-tesla-model-3-part1.json",
       "models": [
+        {
+          "model": "MODEL 3",
+          "count": 1
+        },
         {
           "model": "Model 3",
           "count": 25
@@ -22,12 +26,12 @@
       "make": "tesla",
       "model": "Model 3",
       "shard": "part2",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-tesla-model-3-part2.json",
       "models": [
         {
           "model": "Model 3",
-          "count": 25
+          "count": 26
         }
       ]
     },
@@ -36,12 +40,12 @@
       "make": "tesla",
       "model": "Model 3",
       "shard": "part3",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-tesla-model-3-part3.json",
       "models": [
         {
           "model": "Model 3",
-          "count": 25
+          "count": 26
         }
       ]
     },
@@ -77,12 +81,12 @@
       "make": "tesla",
       "model": "Model Y",
       "shard": "part1",
-      "count": 24,
+      "count": 25,
       "file": "inventory/used-tesla-model-y-part1.json",
       "models": [
         {
           "model": "Model Y",
-          "count": 24
+          "count": 25
         }
       ]
     },
@@ -91,12 +95,12 @@
       "make": "tesla",
       "model": "Model Y",
       "shard": "part2",
-      "count": 24,
+      "count": 25,
       "file": "inventory/used-tesla-model-y-part2.json",
       "models": [
         {
           "model": "Model Y",
-          "count": 24
+          "count": 25
         }
       ]
     },
@@ -105,12 +109,12 @@
       "make": "tesla",
       "model": "Model Y",
       "shard": "part3",
-      "count": 24,
+      "count": 25,
       "file": "inventory/used-tesla-model-y-part3.json",
       "models": [
         {
           "model": "Model Y",
-          "count": 24
+          "count": 25
         }
       ]
     },
@@ -119,12 +123,12 @@
       "make": "tesla",
       "model": "Model Y",
       "shard": "part4",
-      "count": 24,
+      "count": 22,
       "file": "inventory/used-tesla-model-y-part4.json",
       "models": [
         {
           "model": "Model Y",
-          "count": 24
+          "count": 22
         }
       ]
     },
@@ -133,12 +137,12 @@
       "make": "tesla",
       "model": "Model X",
       "shard": "part1",
-      "count": 25,
+      "count": 27,
       "file": "inventory/used-tesla-model-x-part1.json",
       "models": [
         {
           "model": "Model X",
-          "count": 25
+          "count": 27
         }
       ]
     },
@@ -147,12 +151,12 @@
       "make": "tesla",
       "model": "Model X",
       "shard": "part2",
-      "count": 25,
+      "count": 27,
       "file": "inventory/used-tesla-model-x-part2.json",
       "models": [
         {
           "model": "Model X",
-          "count": 25
+          "count": 27
         }
       ]
     },
@@ -161,12 +165,12 @@
       "make": "tesla",
       "model": "Model X",
       "shard": "part3",
-      "count": 25,
+      "count": 26,
       "file": "inventory/used-tesla-model-x-part3.json",
       "models": [
         {
           "model": "Model X",
-          "count": 25
+          "count": 26
         }
       ]
     },
@@ -300,6 +304,19 @@
       "models": [
         {
           "model": "sin-modelo",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "tesla",
+      "model": "Model 3 for salein Courtenay",
+      "count": 1,
+      "file": "inventory/used-tesla-model-3-for-salein-courtenay.json",
+      "models": [
+        {
+          "model": "Model 3 for salein Courtenay",
           "count": 1
         }
       ]

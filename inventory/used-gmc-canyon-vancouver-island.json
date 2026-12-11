@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "victoria-hyundai-1gtg6cen4h1295743",
@@ -57,6 +57,43 @@
       "city": "Duncan",
       "province": "BC",
       "dealer_name": "Discovery Honda"
+    },
+    {
+      "pub_id": "jenner-chevrolet-buick-gmc-ltd-1gtg6fen2n1291705",
+      "year": 2022,
+      "make": "GMC",
+      "model": "Canyon",
+      "trim": "4WD AT4 w/Cloth",
+      "body_type": "truck",
+      "drivetrain": "4WD",
+      "equipment": [
+        "Safety",
+        "Accessories",
+        "Chassis",
+        "Powertrain",
+        "Seating",
+        "Exterior"
+      ],
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "odometer_km": 67241,
+      "price_cad": 37704.0,
+      "price_note": null,
+      "color": "Desert Sand Metallic",
+      "photo_url": "https://vehicleimages.leadboxhq.com/v1/jennerchevroletbuickgmc/1969615/ef18f456-99d0-4084-b7b4-46e1d02b5d7f-600.jpg",
+      "dealer_id": "jenner-chevrolet-buick-gmc-ltd",
+      "vin": "1GTG6FEN2N1291705",
+      "stock": "XZ7438",
+      "listing_url": "https://jennerchev.com/view/used-2022-gmc-canyon-1969615/",
+      "dealer_url": "https://jennerchev.com/view/used-2022-gmc-canyon-1969615/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T12:14:10",
+      "snapshot": "2026-12-10T12:17:03",
+      "go_url": "https://carwhisper.ca/go/jenner-chevrolet-buick-gmc-ltd-1gtg6fen2n1291705",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "Jenner Chevrolet Buick GMC Ltd."
     },
     {
       "pub_id": "island-chevrolet-buick-gmc-1gtp6fek9r1277814",

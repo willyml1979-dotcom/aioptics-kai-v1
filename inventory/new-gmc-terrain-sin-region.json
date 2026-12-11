@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 14,
+  "count": 15,
   "vehicles": [
     {
       "pub_id": "gustafson-s-central-chevrolet-gmc-buick-ltd-66098-469462",
@@ -381,6 +381,44 @@
       "city": "Port Hardy",
       "province": "BC",
       "dealer_name": "Applewood Chevrolet Buick GMC"
+    },
+    {
+      "pub_id": "maple-ridge-chevrolet-buick-gmc-3gkalzeg6tl400405",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Terrain",
+      "trim": "AWD Denali",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "equipment": [
+        "Safety",
+        "Accessories",
+        "Chassis",
+        "Powertrain",
+        "Exterior",
+        "Interior",
+        "Technology"
+      ],
+      "propulsion": "gas",
+      "propulsion_source": "description",
+      "propulsion_confidence": "medium",
+      "condition": "new",
+      "odometer_km": 6,
+      "price_cad": 53997.0,
+      "price_note": null,
+      "color": "Ebony Twilight Metallic",
+      "photo_url": "https://vehicleimages.leadboxhq.com/v2/98/39644/646418-1080.jpg",
+      "dealer_id": "maple-ridge-chevrolet-buick-gmc",
+      "vin": "3GKALZEG6TL400405",
+      "stock": "TR400405",
+      "listing_url": "https://www.mapleridgegm.com/view/new-2026-gmc-terrain-39644/",
+      "dealer_url": "https://www.mapleridgegm.com/view/new-2026-gmc-terrain-39644/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T12:05:18",
+      "snapshot": "2026-12-10T12:09:58",
+      "go_url": "https://carwhisper.ca/go/maple-ridge-chevrolet-buick-gmc-3gkalzeg6tl400405",
+      "city": "Pitt Meadows",
+      "province": "BC",
+      "dealer_name": "Maple Ridge Chevrolet Buick GMC"
     }
   ]
 }

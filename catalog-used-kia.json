@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
   "condition": "used",
   "make": "kia",
   "files": [
@@ -22,12 +22,12 @@
       "make": "kia",
       "model": "Rio",
       "shard": "Lower Mainland",
-      "count": 22,
+      "count": 17,
       "file": "inventory/used-kia-rio-lower-mainland.json",
       "models": [
         {
           "model": "Rio",
-          "count": 22
+          "count": 17
         }
       ]
     },
@@ -84,6 +84,19 @@
         {
           "model": "Rio",
           "count": 8
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "kia",
+      "model": "Sedona",
+      "count": 34,
+      "file": "inventory/used-kia-sedona.json",
+      "models": [
+        {
+          "model": "Sedona",
+          "count": 34
         }
       ]
     },
@@ -204,12 +217,12 @@
       "make": "kia",
       "model": "Seltos",
       "shard": "part1",
-      "count": 29,
+      "count": 33,
       "file": "inventory/used-kia-seltos-part1.json",
       "models": [
         {
           "model": "Seltos",
-          "count": 29
+          "count": 33
         }
       ]
     },
@@ -218,12 +231,12 @@
       "make": "kia",
       "model": "Seltos",
       "shard": "part2",
-      "count": 29,
+      "count": 33,
       "file": "inventory/used-kia-seltos-part2.json",
       "models": [
         {
           "model": "Seltos",
-          "count": 29
+          "count": 33
         }
       ]
     },
@@ -232,12 +245,12 @@
       "make": "kia",
       "model": "Seltos",
       "shard": "part3",
-      "count": 29,
+      "count": 33,
       "file": "inventory/used-kia-seltos-part3.json",
       "models": [
         {
           "model": "Seltos",
-          "count": 29
+          "count": 33
         }
       ]
     },
@@ -246,12 +259,12 @@
       "make": "kia",
       "model": "Seltos",
       "shard": "part4",
-      "count": 29,
+      "count": 33,
       "file": "inventory/used-kia-seltos-part4.json",
       "models": [
         {
           "model": "Seltos",
-          "count": 29
+          "count": 33
         }
       ]
     },
@@ -260,12 +273,12 @@
       "make": "kia",
       "model": "Seltos",
       "shard": "part5",
-      "count": 29,
+      "count": 33,
       "file": "inventory/used-kia-seltos-part5.json",
       "models": [
         {
           "model": "Seltos",
-          "count": 29
+          "count": 33
         }
       ]
     },
@@ -280,20 +293,6 @@
         {
           "model": "Seltos",
           "count": 29
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
-      "model": "Seltos",
-      "shard": "part7",
-      "count": 26,
-      "file": "inventory/used-kia-seltos-part7.json",
-      "models": [
-        {
-          "model": "Seltos",
-          "count": 26
         }
       ]
     },
@@ -357,12 +356,12 @@
       "make": "kia",
       "model": "Forte",
       "shard": "part4",
-      "count": 28,
+      "count": 26,
       "file": "inventory/used-kia-forte-part4.json",
       "models": [
         {
           "model": "Forte",
-          "count": 28
+          "count": 26
         }
       ]
     },
@@ -370,55 +369,111 @@
       "condition": "used",
       "make": "kia",
       "model": "Soul",
-      "shard": "Lower Mainland",
-      "count": 33,
-      "file": "inventory/used-kia-soul-lower-mainland.json",
-      "models": [
-        {
-          "model": "Soul",
-          "count": 33
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
-      "model": "Soul",
-      "shard": "Okanagan",
-      "count": 8,
-      "file": "inventory/used-kia-soul-okanagan.json",
-      "models": [
-        {
-          "model": "Soul",
-          "count": 8
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
-      "model": "Soul",
-      "shard": "Vancouver Island",
-      "count": 13,
-      "file": "inventory/used-kia-soul-vancouver-island.json",
-      "models": [
-        {
-          "model": "Soul",
-          "count": 13
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
-      "model": "Soul",
-      "shard": "sin-region",
+      "shard": "part1",
       "count": 29,
-      "file": "inventory/used-kia-soul-sin-region.json",
+      "file": "inventory/used-kia-soul-part1.json",
       "models": [
         {
           "model": "Soul",
           "count": 29
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "kia",
+      "model": "Soul",
+      "shard": "part2",
+      "count": 29,
+      "file": "inventory/used-kia-soul-part2.json",
+      "models": [
+        {
+          "model": "Soul",
+          "count": 29
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "kia",
+      "model": "Soul",
+      "shard": "part3",
+      "count": 29,
+      "file": "inventory/used-kia-soul-part3.json",
+      "models": [
+        {
+          "model": "Soul",
+          "count": 29
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "kia",
+      "model": "Sorento",
+      "shard": "part1",
+      "count": 29,
+      "file": "inventory/used-kia-sorento-part1.json",
+      "models": [
+        {
+          "model": "Sorento",
+          "count": 29
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "kia",
+      "model": "Sorento",
+      "shard": "part2",
+      "count": 29,
+      "file": "inventory/used-kia-sorento-part2.json",
+      "models": [
+        {
+          "model": "Sorento",
+          "count": 29
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "kia",
+      "model": "Sorento",
+      "shard": "part3",
+      "count": 29,
+      "file": "inventory/used-kia-sorento-part3.json",
+      "models": [
+        {
+          "model": "Sorento",
+          "count": 29
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "kia",
+      "model": "Sorento",
+      "shard": "part4",
+      "count": 29,
+      "file": "inventory/used-kia-sorento-part4.json",
+      "models": [
+        {
+          "model": "Sorento",
+          "count": 29
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "kia",
+      "model": "Sorento",
+      "shard": "part5",
+      "count": 26,
+      "file": "inventory/used-kia-sorento-part5.json",
+      "models": [
+        {
+          "model": "Sorento",
+          "count": 26
         }
       ]
     },
@@ -438,96 +493,13 @@
     {
       "condition": "used",
       "make": "kia",
-      "model": "Sorento",
-      "shard": "part1",
-      "count": 28,
-      "file": "inventory/used-kia-sorento-part1.json",
-      "models": [
-        {
-          "model": "Sorento",
-          "count": 28
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
-      "model": "Sorento",
-      "shard": "part2",
-      "count": 28,
-      "file": "inventory/used-kia-sorento-part2.json",
-      "models": [
-        {
-          "model": "Sorento",
-          "count": 28
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
-      "model": "Sorento",
-      "shard": "part3",
-      "count": 28,
-      "file": "inventory/used-kia-sorento-part3.json",
-      "models": [
-        {
-          "model": "Sorento",
-          "count": 28
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
-      "model": "Sorento",
-      "shard": "part4",
-      "count": 28,
-      "file": "inventory/used-kia-sorento-part4.json",
-      "models": [
-        {
-          "model": "Sorento",
-          "count": 28
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
-      "model": "Sorento",
-      "shard": "part5",
-      "count": 28,
-      "file": "inventory/used-kia-sorento-part5.json",
-      "models": [
-        {
-          "model": "Sorento",
-          "count": 28
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
-      "model": "Sedona",
-      "count": 33,
-      "file": "inventory/used-kia-sedona.json",
-      "models": [
-        {
-          "model": "Sedona",
-          "count": 33
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
       "model": "Niro",
-      "count": 21,
+      "count": 20,
       "file": "inventory/used-kia-niro.json",
       "models": [
         {
           "model": "Niro",
-          "count": 21
+          "count": 20
         }
       ]
     },
@@ -574,13 +546,13 @@
       "condition": "used",
       "make": "kia",
       "model": "Niro EV",
-      "shard": "Lower Mainland",
-      "count": 32,
-      "file": "inventory/used-kia-niro-ev-lower-mainland.json",
+      "shard": "part1",
+      "count": 26,
+      "file": "inventory/used-kia-niro-ev-part1.json",
       "models": [
         {
           "model": "Niro EV",
-          "count": 32
+          "count": 26
         }
       ]
     },
@@ -588,41 +560,13 @@
       "condition": "used",
       "make": "kia",
       "model": "Niro EV",
-      "shard": "Okanagan",
-      "count": 2,
-      "file": "inventory/used-kia-niro-ev-okanagan.json",
+      "shard": "part2",
+      "count": 26,
+      "file": "inventory/used-kia-niro-ev-part2.json",
       "models": [
         {
           "model": "Niro EV",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
-      "model": "Niro EV",
-      "shard": "Vancouver Island",
-      "count": 6,
-      "file": "inventory/used-kia-niro-ev-vancouver-island.json",
-      "models": [
-        {
-          "model": "Niro EV",
-          "count": 6
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "kia",
-      "model": "Niro EV",
-      "shard": "sin-region",
-      "count": 8,
-      "file": "inventory/used-kia-niro-ev-sin-region.json",
-      "models": [
-        {
-          "model": "Niro EV",
-          "count": 8
+          "count": 26
         }
       ]
     },

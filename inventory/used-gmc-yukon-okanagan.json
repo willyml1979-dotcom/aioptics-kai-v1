@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 3,
+  "count": 4,
   "vehicles": [
     {
       "pub_id": "kelowna-hyundai-1gks2de00dr353234",
@@ -75,6 +75,36 @@
       "city": "Penticton",
       "province": "BC",
       "dealer_name": "Penticton Nissan"
+    },
+    {
+      "pub_id": "bannister-chevrolet-inc-vernon-1gks2erl1sr312652",
+      "year": 2025,
+      "make": "GMC",
+      "model": "Yukon",
+      "trim": "4WD 4dr Denali Ultimate",
+      "body_type": "suv",
+      "drivetrain": "4WD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 34751,
+      "price_cad": null,
+      "price_note": "precio no publicado en la fuente",
+      "color": "White",
+      "photo_url": "https://media.edealer.ca/w_994,h_708,q_90,c_l,op_mc,ow_100,v1/adjustment/23JDKVTHVZCWVH66E42MKCBTQI%3Btrim/WNMPVVOLKJDHLH2BYSOPXNECUU.webp",
+      "dealer_id": "bannister-chevrolet-inc-vernon",
+      "vin": "1GKS2ERL1SR312652",
+      "stock": "61P261051",
+      "listing_url": "https://www.bannistergmvernon.com/inventory/2025-gmc-yukon-denali-ultimate-AKHVfQxDRBa33znclTPMQgvdp/",
+      "dealer_url": "https://www.bannistergmvernon.com/inventory/2025-gmc-yukon-denali-ultimate-AKHVfQxDRBa33znclTPMQgvdp/?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T11:45:22",
+      "snapshot": "2026-12-10T11:47:34",
+      "go_url": "https://carwhisper.ca/go/bannister-chevrolet-inc-vernon-1gks2erl1sr312652",
+      "region": "Okanagan",
+      "city": "Vernon",
+      "province": "BC",
+      "dealer_name": "Bannister Chevrolet Inc. Vernon"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
   "condition": "used",
   "make": "chrysler",
   "files": [
@@ -8,12 +8,12 @@
       "make": "chrysler",
       "model": "GRAND CARAVAN",
       "shard": "Kootenays",
-      "count": 2,
+      "count": 1,
       "file": "inventory/used-chrysler-grand-caravan-kootenays.json",
       "models": [
         {
           "model": "GRAND CARAVAN",
-          "count": 2
+          "count": 1
         }
       ]
     },
@@ -50,9 +50,13 @@
       "make": "chrysler",
       "model": "GRAND CARAVAN",
       "shard": "Okanagan",
-      "count": 5,
+      "count": 6,
       "file": "inventory/used-chrysler-grand-caravan-okanagan.json",
       "models": [
+        {
+          "model": "GRAND CARAVAN",
+          "count": 1
+        },
         {
           "model": "Grand Caravan",
           "count": 5
@@ -64,12 +68,12 @@
       "make": "chrysler",
       "model": "GRAND CARAVAN",
       "shard": "Vancouver Island",
-      "count": 10,
+      "count": 9,
       "file": "inventory/used-chrysler-grand-caravan-vancouver-island.json",
       "models": [
         {
           "model": "Grand Caravan",
-          "count": 10
+          "count": 9
         }
       ]
     },
@@ -91,9 +95,9 @@
       "condition": "used",
       "make": "chrysler",
       "model": "Pacifica",
-      "shard": "part1",
-      "count": 26,
-      "file": "inventory/used-chrysler-pacifica-part1.json",
+      "shard": "Kootenays",
+      "count": 2,
+      "file": "inventory/used-chrysler-pacifica-kootenays.json",
       "models": [
         {
           "model": "PACIFICA",
@@ -101,7 +105,7 @@
         },
         {
           "model": "Pacifica",
-          "count": 25
+          "count": 1
         }
       ]
     },
@@ -109,17 +113,31 @@
       "condition": "used",
       "make": "chrysler",
       "model": "Pacifica",
-      "shard": "part2",
-      "count": 26,
-      "file": "inventory/used-chrysler-pacifica-part2.json",
+      "shard": "Lower Mainland",
+      "count": 30,
+      "file": "inventory/used-chrysler-pacifica-lower-mainland.json",
+      "models": [
+        {
+          "model": "Pacifica",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chrysler",
+      "model": "Pacifica",
+      "shard": "Norte/Cariboo",
+      "count": 4,
+      "file": "inventory/used-chrysler-pacifica-norte-cariboo.json",
       "models": [
         {
           "model": "PACIFICA",
-          "count": 3
+          "count": 1
         },
         {
           "model": "Pacifica",
-          "count": 23
+          "count": 3
         }
       ]
     },
@@ -127,13 +145,59 @@
       "condition": "used",
       "make": "chrysler",
       "model": "Pacifica",
-      "shard": "part3",
-      "count": 24,
-      "file": "inventory/used-chrysler-pacifica-part3.json",
+      "shard": "Okanagan",
+      "count": 8,
+      "file": "inventory/used-chrysler-pacifica-okanagan.json",
+      "models": [
+        {
+          "model": "PACIFICA",
+          "count": 1
+        },
+        {
+          "model": "Pacifica",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chrysler",
+      "model": "Pacifica",
+      "shard": "Thompson-Okanagan",
+      "count": 4,
+      "file": "inventory/used-chrysler-pacifica-thompson-okanagan.json",
       "models": [
         {
           "model": "Pacifica",
-          "count": 24
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chrysler",
+      "model": "Pacifica",
+      "shard": "Vancouver Island",
+      "count": 3,
+      "file": "inventory/used-chrysler-pacifica-vancouver-island.json",
+      "models": [
+        {
+          "model": "Pacifica",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chrysler",
+      "model": "Pacifica",
+      "shard": "sin-region",
+      "count": 19,
+      "file": "inventory/used-chrysler-pacifica-sin-region.json",
+      "models": [
+        {
+          "model": "Pacifica",
+          "count": 19
         }
       ]
     },
@@ -146,19 +210,6 @@
       "models": [
         {
           "model": "Pacifica Touring-L",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "chrysler",
-      "model": "200 for salein Surrey",
-      "count": 1,
-      "file": "inventory/used-chrysler-200-for-salein-surrey.json",
-      "models": [
-        {
-          "model": "200 for salein Surrey",
           "count": 1
         }
       ]
@@ -354,6 +405,19 @@
       "models": [
         {
           "model": "Pacifica for salein Spruce Grove",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "chrysler",
+      "model": "300",
+      "count": 1,
+      "file": "inventory/used-chrysler-300.json",
+      "models": [
+        {
+          "model": "300",
           "count": 1
         }
       ]

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 28,
+  "count": 29,
   "vehicles": [
     {
       "pub_id": "kia-south-vancouver-5xyrgdlc2pg199458",
@@ -773,6 +773,29 @@
       "city": "Prince George",
       "province": "BC",
       "dealer_name": "Northland Chrysler Jeep Dodge"
+    },
+    {
+      "pub_id": "okanagan-chrysler-dodge-jeep-ram-5xypg4a10gg012775",
+      "year": 2016,
+      "make": "Kia",
+      "model": "Sorento",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "price_cad": 12408.0,
+      "price_note": null,
+      "dealer_id": "okanagan-chrysler-dodge-jeep-ram",
+      "vin": "5XYPG4A10GG012775",
+      "stock": 14100510,
+      "listing_url": "https://www.okanagandodge.com/used/2016-Kia-Sorento.html",
+      "dealer_url": "https://www.okanagandodge.com/used/2016-Kia-Sorento.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-10-22T05:37:00",
+      "snapshot": "2026-12-09T21:58:30",
+      "go_url": "https://carwhisper.ca/go/okanagan-chrysler-dodge-jeep-ram-5xypg4a10gg012775",
+      "region": "Okanagan",
+      "city": "Kelowna",
+      "province": "BC",
+      "dealer_name": "Okanagan Chrysler Dodge Jeep Ram"
     }
   ]
 }

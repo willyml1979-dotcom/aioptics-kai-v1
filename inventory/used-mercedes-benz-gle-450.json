@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 6,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "kelowna-mercedes-benz-4jgfd5kb9na730805",
@@ -147,35 +147,6 @@
       "city": "Nanaimo",
       "province": "BC",
       "dealer_name": "Mercedes-Benz Nanaimo"
-    },
-    {
-      "pub_id": "three-point-motors-4jgfb5kb7tb601314",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "GLE 450",
-      "trim": "4matic",
-      "body_type": "suv",
-      "drivetrain": "FWD",
-      "propulsion": "hybrid",
-      "propulsion_source": "description",
-      "propulsion_confidence": "medium",
-      "condition": "used",
-      "odometer_km": 9309,
-      "price_cad": 99800.0,
-      "price_note": null,
-      "color": "White",
-      "dealer_id": "three-point-motors",
-      "vin": "4JGFB5KB7TB601314",
-      "stock": "14499271",
-      "listing_url": "https://www.mercedes-benz-threepointmotors.ca/used/2026-Mercedes_Benz-GLE_450-id14499271.html",
-      "dealer_url": "https://www.mercedes-benz-threepointmotors.ca/used/2026-Mercedes_Benz-GLE_450-id14499271.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-18T10:28:26",
-      "snapshot": "2026-11-18T20:53:24",
-      "go_url": "https://carwhisper.ca/go/three-point-motors-4jgfb5kb7tb601314",
-      "region": "Vancouver Island",
-      "city": "Victoria",
-      "province": "BC",
-      "dealer_name": "Three Point Motors"
     }
   ]
 }

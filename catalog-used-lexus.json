@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
   "condition": "used",
   "make": "lexus",
   "files": [
+    {
+      "condition": "used",
+      "make": "lexus",
+      "model": "ES",
+      "count": 20,
+      "file": "inventory/used-lexus-es.json",
+      "models": [
+        {
+          "model": "ES",
+          "count": 20
+        }
+      ]
+    },
     {
       "condition": "used",
       "make": "lexus",
@@ -20,12 +33,12 @@
       "condition": "used",
       "make": "lexus",
       "model": "RX 350",
-      "count": 10,
+      "count": 9,
       "file": "inventory/used-lexus-rx-350.json",
       "models": [
         {
           "model": "RX 350",
-          "count": 10
+          "count": 9
         }
       ]
     },
@@ -46,12 +59,12 @@
       "condition": "used",
       "make": "lexus",
       "model": "CT",
-      "count": 10,
+      "count": 14,
       "file": "inventory/used-lexus-ct.json",
       "models": [
         {
           "model": "CT",
-          "count": 10
+          "count": 14
         }
       ]
     },
@@ -85,12 +98,12 @@
       "condition": "used",
       "make": "lexus",
       "model": "IS",
-      "count": 18,
+      "count": 19,
       "file": "inventory/used-lexus-is.json",
       "models": [
         {
           "model": "IS",
-          "count": 18
+          "count": 19
         }
       ]
     },
@@ -155,12 +168,12 @@
       "make": "lexus",
       "model": "RX",
       "shard": "part5",
-      "count": 26,
+      "count": 27,
       "file": "inventory/used-lexus-rx-part5.json",
       "models": [
         {
           "model": "RX",
-          "count": 26
+          "count": 27
         }
       ]
     },
@@ -169,12 +182,12 @@
       "make": "lexus",
       "model": "NX",
       "shard": "part1",
-      "count": 27,
+      "count": 26,
       "file": "inventory/used-lexus-nx-part1.json",
       "models": [
         {
           "model": "NX",
-          "count": 27
+          "count": 26
         }
       ]
     },
@@ -183,12 +196,12 @@
       "make": "lexus",
       "model": "NX",
       "shard": "part2",
-      "count": 27,
+      "count": 26,
       "file": "inventory/used-lexus-nx-part2.json",
       "models": [
         {
           "model": "NX",
-          "count": 27
+          "count": 26
         }
       ]
     },
@@ -197,12 +210,12 @@
       "make": "lexus",
       "model": "NX",
       "shard": "part3",
-      "count": 27,
+      "count": 26,
       "file": "inventory/used-lexus-nx-part3.json",
       "models": [
         {
           "model": "NX",
-          "count": 27
+          "count": 26
         }
       ]
     },
@@ -211,12 +224,12 @@
       "make": "lexus",
       "model": "NX",
       "shard": "part4",
-      "count": 24,
+      "count": 23,
       "file": "inventory/used-lexus-nx-part4.json",
       "models": [
         {
           "model": "NX",
-          "count": 24
+          "count": 23
         }
       ]
     },
@@ -230,19 +243,6 @@
         {
           "model": "IS 250",
           "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "lexus",
-      "model": "ES",
-      "count": 15,
-      "file": "inventory/used-lexus-es.json",
-      "models": [
-        {
-          "model": "ES",
-          "count": 15
         }
       ]
     },
@@ -367,12 +367,25 @@
       "condition": "used",
       "make": "lexus",
       "model": "ESh",
-      "count": 18,
+      "count": 26,
       "file": "inventory/used-lexus-esh.json",
       "models": [
         {
           "model": "ESh",
-          "count": 18
+          "count": 26
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "lexus",
+      "model": "ES Hybrid",
+      "count": 2,
+      "file": "inventory/used-lexus-es-hybrid.json",
+      "models": [
+        {
+          "model": "ES Hybrid",
+          "count": 2
         }
       ]
     },
@@ -393,12 +406,12 @@
       "condition": "used",
       "make": "lexus",
       "model": "GX",
-      "count": 22,
+      "count": 18,
       "file": "inventory/used-lexus-gx.json",
       "models": [
         {
           "model": "GX",
-          "count": 22
+          "count": 18
         }
       ]
     },
@@ -412,6 +425,32 @@
         {
           "model": "NX 350",
           "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "lexus",
+      "model": "RZ for salein Abbotsford",
+      "count": 1,
+      "file": "inventory/used-lexus-rz-for-salein-abbotsford.json",
+      "models": [
+        {
+          "model": "RZ for salein Abbotsford",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "lexus",
+      "model": "RX for salein Chilliwack",
+      "count": 1,
+      "file": "inventory/used-lexus-rx-for-salein-chilliwack.json",
+      "models": [
+        {
+          "model": "RX for salein Chilliwack",
+          "count": 1
         }
       ]
     },
@@ -562,12 +601,12 @@
       "condition": "used",
       "make": "lexus",
       "model": "RXh",
-      "count": 10,
+      "count": 2,
       "file": "inventory/used-lexus-rxh.json",
       "models": [
         {
           "model": "RXh",
-          "count": 10
+          "count": 2
         }
       ]
     },
@@ -575,12 +614,12 @@
       "condition": "used",
       "make": "lexus",
       "model": "LX",
-      "count": 27,
+      "count": 31,
       "file": "inventory/used-lexus-lx.json",
       "models": [
         {
           "model": "LX",
-          "count": 27
+          "count": 31
         }
       ]
     },

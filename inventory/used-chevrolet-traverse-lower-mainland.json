@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:10:00+00:00",
-  "snapshot": "2026-12-10T18:10:00+00:00",
+  "generated_at": "2026-12-11T00:10:03+00:00",
+  "snapshot": "2026-12-11T00:10:03+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 5,
+  "count": 6,
   "vehicles": [
     {
       "pub_id": "richmond-hyundai-1gnevjkw3kj117171",
@@ -59,6 +59,35 @@
       "city": "Burnaby",
       "province": "BC",
       "dealer_name": "Carter GM Burnaby"
+    },
+    {
+      "pub_id": "destination-burnaby-honda-happy-honda-1gnevjkw3lj162774",
+      "year": 2020,
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "body_type": "suv",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 80369,
+      "price_cad": 30995.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/b61f54b9-a0b1-4ccf-ada0-f5eeed683a2e_2d491a43-9b76-4e7a-8678-f3080c1e873b.jpg?promo=af4cc8b7-c40e-40f9-98fc-c72ed88ae6bf_1&overlay-type=tadv",
+      "dealer_id": "destination-burnaby-honda-happy-honda",
+      "vin": "1GNEVJKW3LJ162774",
+      "stock": "B14823E",
+      "listing_url": "https://www.destinationhonda.ca/vehicles/2020/chevrolet/traverse/burnaby/bc/ad14113850/?sale_class=used",
+      "dealer_url": "https://www.destinationhonda.ca/vehicles/2020/chevrolet/traverse/burnaby/bc/ad14113850/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T14:45:45",
+      "snapshot": "2026-12-10T14:53:42",
+      "go_url": "https://carwhisper.ca/go/destination-burnaby-honda-happy-honda-1gnevjkw3lj162774",
+      "region": "Lower Mainland",
+      "city": "Burnaby",
+      "province": "BC",
+      "dealer_name": "Destination Burnaby Honda (Happy Honda)"
     },
     {
       "pub_id": "carter-gm-burnaby-1gnevjkw5pj292318",
