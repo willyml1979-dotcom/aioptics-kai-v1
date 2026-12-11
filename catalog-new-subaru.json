@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "new",
   "make": "subaru",
   "files": [
@@ -720,27 +720,14 @@
     {
       "condition": "new",
       "make": "subaru",
-      "model": "WRX",
-      "count": 33,
-      "file": "inventory/new-subaru-wrx.json",
-      "models": [
-        {
-          "model": "WRX",
-          "count": 33
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "subaru",
       "model": "Uncharted",
       "shard": "Kootenays",
-      "count": 1,
+      "count": 2,
       "file": "inventory/new-subaru-uncharted-kootenays.json",
       "models": [
         {
           "model": "Uncharted",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -811,6 +798,19 @@
         {
           "model": "Uncharted",
           "count": 20
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "subaru",
+      "model": "WRX",
+      "count": 33,
+      "file": "inventory/new-subaru-wrx.json",
+      "models": [
+        {
+          "model": "WRX",
+          "count": 33
         }
       ]
     },

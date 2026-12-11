@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "sin-condicion",
   "make": "honda",
   "files": [
     {
       "condition": "sin-condicion",
       "make": "honda",
-      "count": 7,
+      "count": 8,
       "file": "inventory/sin-condicion-honda.json",
       "models": [
         {
@@ -20,6 +20,10 @@
         {
           "model": "Civic",
           "count": 2
+        },
+        {
+          "model": "HR-V",
+          "count": 1
         },
         {
           "model": "Odyssey",

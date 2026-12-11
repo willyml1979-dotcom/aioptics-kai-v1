@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "used",
   "make": "audi",
   "files": [
@@ -36,12 +36,12 @@
       "make": "audi",
       "model": "Q3",
       "shard": "part3",
-      "count": 25,
+      "count": 24,
       "file": "inventory/used-audi-q3-part3.json",
       "models": [
         {
           "model": "Q3",
-          "count": 25
+          "count": 24
         }
       ]
     },
@@ -50,12 +50,12 @@
       "make": "audi",
       "model": "Q5",
       "shard": "part1",
-      "count": 30,
+      "count": 29,
       "file": "inventory/used-audi-q5-part1.json",
       "models": [
         {
           "model": "Q5",
-          "count": 30
+          "count": 29
         }
       ]
     },
@@ -64,12 +64,12 @@
       "make": "audi",
       "model": "Q5",
       "shard": "part2",
-      "count": 30,
+      "count": 29,
       "file": "inventory/used-audi-q5-part2.json",
       "models": [
         {
           "model": "Q5",
-          "count": 30
+          "count": 29
         }
       ]
     },
@@ -78,12 +78,12 @@
       "make": "audi",
       "model": "Q5",
       "shard": "part3",
-      "count": 30,
+      "count": 29,
       "file": "inventory/used-audi-q5-part3.json",
       "models": [
         {
           "model": "Q5",
-          "count": 30
+          "count": 29
         }
       ]
     },
@@ -105,12 +105,12 @@
       "condition": "used",
       "make": "audi",
       "model": "A3",
-      "count": 21,
+      "count": 19,
       "file": "inventory/used-audi-a3.json",
       "models": [
         {
           "model": "A3",
-          "count": 21
+          "count": 19
         }
       ]
     },
@@ -170,13 +170,13 @@
       "condition": "used",
       "make": "audi",
       "model": "Q7",
-      "shard": "Lower Mainland",
-      "count": 31,
-      "file": "inventory/used-audi-q7-lower-mainland.json",
+      "shard": "part1",
+      "count": 18,
+      "file": "inventory/used-audi-q7-part1.json",
       "models": [
         {
           "model": "Q7",
-          "count": 31
+          "count": 18
         }
       ]
     },
@@ -184,27 +184,13 @@
       "condition": "used",
       "make": "audi",
       "model": "Q7",
-      "shard": "Thompson-Okanagan",
-      "count": 1,
-      "file": "inventory/used-audi-q7-thompson-okanagan.json",
+      "shard": "part2",
+      "count": 17,
+      "file": "inventory/used-audi-q7-part2.json",
       "models": [
         {
           "model": "Q7",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
-      "model": "Q7",
-      "shard": "sin-region",
-      "count": 2,
-      "file": "inventory/used-audi-q7-sin-region.json",
-      "models": [
-        {
-          "model": "Q7",
-          "count": 2
+          "count": 17
         }
       ]
     },
@@ -217,19 +203,6 @@
       "models": [
         {
           "model": "Q5 for salein Coquitlam",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
-      "model": "A5 QuattroPrestige",
-      "count": 1,
-      "file": "inventory/used-audi-a5-quattroprestige.json",
-      "models": [
-        {
-          "model": "A5 QuattroPrestige",
           "count": 1
         }
       ]
@@ -263,6 +236,19 @@
     {
       "condition": "used",
       "make": "audi",
+      "model": "A4",
+      "count": 2,
+      "file": "inventory/used-audi-a4.json",
+      "models": [
+        {
+          "model": "A4",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
       "model": "TT",
       "count": 15,
       "file": "inventory/used-audi-tt.json",
@@ -290,12 +276,12 @@
       "condition": "used",
       "make": "audi",
       "model": "SQ5",
-      "count": 21,
+      "count": 20,
       "file": "inventory/used-audi-sq5.json",
       "models": [
         {
           "model": "SQ5",
-          "count": 21
+          "count": 20
         }
       ]
     },
@@ -328,19 +314,6 @@
     {
       "condition": "used",
       "make": "audi",
-      "model": "A4",
-      "count": 1,
-      "file": "inventory/used-audi-a4.json",
-      "models": [
-        {
-          "model": "A4",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
       "model": "Q3 for salein Richmond",
       "count": 1,
       "file": "inventory/used-audi-q3-for-salein-richmond.json",
@@ -355,12 +328,12 @@
       "condition": "used",
       "make": "audi",
       "model": "Q5 for salein Abbotsford",
-      "count": 2,
+      "count": 1,
       "file": "inventory/used-audi-q5-for-salein-abbotsford.json",
       "models": [
         {
           "model": "Q5 for salein Abbotsford",
-          "count": 2
+          "count": 1
         }
       ]
     },
@@ -368,12 +341,25 @@
       "condition": "used",
       "make": "audi",
       "model": "S5",
-      "count": 3,
+      "count": 2,
       "file": "inventory/used-audi-s5.json",
       "models": [
         {
           "model": "S5",
-          "count": 3
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "A5 Sportback Progressiv",
+      "count": 1,
+      "file": "inventory/used-audi-a5-sportback-progressiv.json",
+      "models": [
+        {
+          "model": "A5 Sportback Progressiv",
+          "count": 1
         }
       ]
     },
@@ -497,13 +483,26 @@
     {
       "condition": "used",
       "make": "audi",
-      "model": "Q3 for salein British Columbia",
+      "model": "Q3 for salein Surrey",
       "count": 1,
+      "file": "inventory/used-audi-q3-for-salein-surrey.json",
+      "models": [
+        {
+          "model": "Q3 for salein Surrey",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "Q3 for salein British Columbia",
+      "count": 2,
       "file": "inventory/used-audi-q3-for-salein-british-columbia.json",
       "models": [
         {
           "model": "Q3 for salein British Columbia",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -562,6 +561,19 @@
     {
       "condition": "used",
       "make": "audi",
+      "model": "Q5Premium Plus",
+      "count": 1,
+      "file": "inventory/used-audi-q5premium-plus.json",
+      "models": [
+        {
+          "model": "Q5Premium Plus",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
       "model": "RS 5 for salein Abbotsford",
       "count": 1,
       "file": "inventory/used-audi-rs-5-for-salein-abbotsford.json",
@@ -610,6 +622,19 @@
         {
           "model": "RS 3",
           "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "A5 QuattroPremium Plus",
+      "count": 1,
+      "file": "inventory/used-audi-a5-quattropremium-plus.json",
+      "models": [
+        {
+          "model": "A5 QuattroPremium Plus",
+          "count": 1
         }
       ]
     },
@@ -683,6 +708,19 @@
     {
       "condition": "used",
       "make": "audi",
+      "model": "Q5 for salein Mission",
+      "count": 1,
+      "file": "inventory/used-audi-q5-for-salein-mission.json",
+      "models": [
+        {
+          "model": "Q5 for salein Mission",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
       "model": "TTS",
       "count": 1,
       "file": "inventory/used-audi-tts.json",
@@ -714,12 +752,12 @@
       "condition": "used",
       "make": "audi",
       "model": "SQ7",
-      "count": 15,
+      "count": 17,
       "file": "inventory/used-audi-sq7.json",
       "models": [
         {
           "model": "SQ7",
-          "count": 15
+          "count": 17
         }
       ]
     },
@@ -778,13 +816,26 @@
     {
       "condition": "used",
       "make": "audi",
-      "model": "SQ8 for salein British Columbia",
+      "model": "R8 for salein Richmond",
       "count": 1,
+      "file": "inventory/used-audi-r8-for-salein-richmond.json",
+      "models": [
+        {
+          "model": "R8 for salein Richmond",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "SQ8 for salein British Columbia",
+      "count": 2,
       "file": "inventory/used-audi-sq8-for-salein-british-columbia.json",
       "models": [
         {
           "model": "SQ8 for salein British Columbia",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -797,6 +848,19 @@
       "models": [
         {
           "model": "SQ5 Sportback for salein Abbotsford",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "RS5Base",
+      "count": 1,
+      "file": "inventory/used-audi-rs5base.json",
+      "models": [
+        {
+          "model": "RS5Base",
           "count": 1
         }
       ]
@@ -817,38 +881,25 @@
     {
       "condition": "used",
       "make": "audi",
-      "model": "R8 for salein Richmond",
-      "count": 1,
-      "file": "inventory/used-audi-r8-for-salein-richmond.json",
-      "models": [
-        {
-          "model": "R8 for salein Richmond",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
       "model": "e-tron GT",
-      "count": 15,
+      "count": 16,
       "file": "inventory/used-audi-e-tron-gt.json",
       "models": [
         {
           "model": "e-tron GT",
-          "count": 15
+          "count": 16
         }
       ]
     },
     {
       "condition": "used",
       "make": "audi",
-      "model": "RS5Base",
+      "model": "RS 7 Sportback Performance",
       "count": 1,
-      "file": "inventory/used-audi-rs5base.json",
+      "file": "inventory/used-audi-rs-7-sportback-performance.json",
       "models": [
         {
-          "model": "RS5Base",
+          "model": "RS 7 Sportback Performance",
           "count": 1
         }
       ]
@@ -1144,19 +1195,6 @@
     {
       "condition": "used",
       "make": "audi",
-      "model": "Q5 for salein Maple Ridge",
-      "count": 1,
-      "file": "inventory/used-audi-q5-for-salein-maple-ridge.json",
-      "models": [
-        {
-          "model": "Q5 for salein Maple Ridge",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
       "model": "A4 for salein Maple Ridge",
       "count": 1,
       "file": "inventory/used-audi-a4-for-salein-maple-ridge.json",
@@ -1236,25 +1274,12 @@
       "condition": "used",
       "make": "audi",
       "model": "Q5 for salein Kelowna",
-      "count": 3,
+      "count": 5,
       "file": "inventory/used-audi-q5-for-salein-kelowna.json",
       "models": [
         {
           "model": "Q5 for salein Kelowna",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
-      "model": "A4 for salein Kelowna",
-      "count": 2,
-      "file": "inventory/used-audi-a4-for-salein-kelowna.json",
-      "models": [
-        {
-          "model": "A4 for salein Kelowna",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -1262,12 +1287,12 @@
       "condition": "used",
       "make": "audi",
       "model": "Q7 for salein Kelowna",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-audi-q7-for-salein-kelowna.json",
       "models": [
         {
           "model": "Q7 for salein Kelowna",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -1326,12 +1351,51 @@
     {
       "condition": "used",
       "make": "audi",
+      "model": "Q7 for salein Duncan",
+      "count": 1,
+      "file": "inventory/used-audi-q7-for-salein-duncan.json",
+      "models": [
+        {
+          "model": "Q7 for salein Duncan",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "Q7 for salein British Columbia",
+      "count": 1,
+      "file": "inventory/used-audi-q7-for-salein-british-columbia.json",
+      "models": [
+        {
+          "model": "Q7 for salein British Columbia",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
       "model": "Q5 for salein British Columbia",
       "count": 1,
       "file": "inventory/used-audi-q5-for-salein-british-columbia.json",
       "models": [
         {
           "model": "Q5 for salein British Columbia",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "audi",
+      "model": "Q5 for salein Nanaimo",
+      "count": 1,
+      "file": "inventory/used-audi-q5-for-salein-nanaimo.json",
+      "models": [
+        {
+          "model": "Q5 for salein Nanaimo",
           "count": 1
         }
       ]
@@ -1358,19 +1422,6 @@
       "models": [
         {
           "model": "Q3 for salein Duncan",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
-      "model": "Q5 for salein Nanaimo",
-      "count": 1,
-      "file": "inventory/used-audi-q5-for-salein-nanaimo.json",
-      "models": [
-        {
-          "model": "Q5 for salein Nanaimo",
           "count": 1
         }
       ]
@@ -1423,19 +1474,6 @@
       "models": [
         {
           "model": "Q4 E-tron for salein Nanaimo",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "audi",
-      "model": "TT RS",
-      "count": 1,
-      "file": "inventory/used-audi-tt-rs.json",
-      "models": [
-        {
-          "model": "TT RS",
           "count": 1
         }
       ]

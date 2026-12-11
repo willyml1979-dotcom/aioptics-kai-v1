@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "sin-condicion",
   "make": "volkswagen",
   "files": [
     {
       "condition": "sin-condicion",
       "make": "volkswagen",
-      "count": 6,
+      "count": 7,
       "file": "inventory/sin-condicion-volkswagen.json",
       "models": [
         {
@@ -16,6 +16,10 @@
         {
           "model": "Jetta",
           "count": 3
+        },
+        {
+          "model": "Jetta GLI",
+          "count": 1
         },
         {
           "model": "Taos",

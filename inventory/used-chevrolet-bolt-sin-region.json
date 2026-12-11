@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 2,
+  "count": 3,
   "vehicles": [
     {
       "pub_id": "tacoma-dodge-chrysler-jeep-ram-1g1fw6s00p4112298",
@@ -59,6 +59,31 @@
       "city": null,
       "province": "BC",
       "dealer_name": "Pacific Honda"
+    },
+    {
+      "pub_id": "haley-dodge-sc-1g1fz6s09l4103293",
+      "year": 2020,
+      "make": "CHEVROLET",
+      "model": "Bolt",
+      "trim": "PREMIER",
+      "propulsion": "electric",
+      "propulsion_source": "model_variant",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 90763,
+      "price_cad": null,
+      "price_note": "precio no publicado en la fuente",
+      "dealer_id": "haley-dodge-sc",
+      "vin": "1G1FZ6S09L4103293",
+      "stock": "UV10329",
+      "listing_url": "https://haleydodgesc.com/Inventory/2020-CHEVROLET-BOLTEV-PREMIER-1G1FZ6S09L4103293",
+      "dealer_url": "https://haleydodgesc.com/Inventory/2020-CHEVROLET-BOLTEV-PREMIER-1G1FZ6S09L4103293?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T21:21:42",
+      "snapshot": "2026-12-10T21:24:21",
+      "go_url": "https://carwhisper.ca/go/haley-dodge-sc-1g1fz6s09l4103293",
+      "city": "Gibsons",
+      "province": "BC",
+      "dealer_name": "Haley Dodge SC"
     }
   ]
 }

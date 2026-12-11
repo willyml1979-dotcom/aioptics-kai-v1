@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 2,
+  "count": 3,
   "vehicles": [
     {
       "pub_id": "jonker-honda-jtkjf5c77d3063652",
@@ -31,6 +31,33 @@
       "city": "Surrey",
       "province": "BC",
       "dealer_name": "Jonker Honda"
+    },
+    {
+      "pub_id": "richmond-hyundai-jtlze4fe0dj036486",
+      "year": 2013,
+      "make": "Scion",
+      "model": "xB",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 103735,
+      "price_cad": 11777.0,
+      "price_note": null,
+      "color": "Blue",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/90066be2-f936-4161-b03e-349216969f71_27ae60e3-1270-446f-b492-2bb8043973c8.jpg",
+      "dealer_id": "richmond-hyundai",
+      "vin": "JTLZE4FE0DJ036486",
+      "stock": "RUTNA03",
+      "listing_url": "https://www.richmondhyundai.ca/vehicles/2013/scion/xb/richmond/bc/ad14100371/?sale_class=used",
+      "dealer_url": "https://www.richmondhyundai.ca/vehicles/2013/scion/xb/richmond/bc/ad14100371/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T17:31:15",
+      "snapshot": "2026-12-10T17:53:49",
+      "go_url": "https://carwhisper.ca/go/richmond-hyundai-jtlze4fe0dj036486",
+      "region": "Lower Mainland",
+      "city": "Richmond",
+      "province": "BC",
+      "dealer_name": "Richmond Hyundai"
     },
     {
       "pub_id": "applewood-ford-jtlze4fe5dj035673",

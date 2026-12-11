@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 11,
+  "count": 12,
   "vehicles": [
     {
       "pub_id": "sherwood-park-chevrolet-1gtdt13e088175304",
@@ -111,6 +111,42 @@
       "city": null,
       "province": "AB",
       "dealer_name": "Country Hills Nissan"
+    },
+    {
+      "pub_id": "southtown-hyundai-1gtp2bek5s1185304",
+      "year": 2025,
+      "make": "GMC",
+      "model": "Canyon",
+      "trim": "4WD Crew Cab Elevation",
+      "drivetrain": "4WD",
+      "equipment": [
+        "Back-Up Camera",
+        "Tow Hitch",
+        "Keyless Start",
+        "Navigation System",
+        "Lane Keeping Assist",
+        "Bluetooth Connection",
+        "Blind Spot Monitor",
+        "Climate Control"
+      ],
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 18150,
+      "price_cad": 48487.0,
+      "price_note": null,
+      "color": "Black",
+      "dealer_id": "southtown-hyundai",
+      "vin": "1GTP2BEK5S1185304",
+      "listing_url": "https://www.southtownhyundai.com/vehicles/3F5RrnFFVQ",
+      "dealer_url": "https://www.southtownhyundai.com/vehicles/3F5RrnFFVQ?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T22:20:05",
+      "snapshot": "2026-12-10T22:22:31",
+      "go_url": "https://carwhisper.ca/go/southtown-hyundai-1gtp2bek5s1185304",
+      "city": null,
+      "province": "AB",
+      "dealer_name": "Southtown Hyundai"
     },
     {
       "pub_id": "applewood-chevrolet-buick-gmc-1gtp6bek5r1318576",

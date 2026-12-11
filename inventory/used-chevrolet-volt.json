@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 1,
+  "count": 2,
   "vehicles": [
     {
       "pub_id": "hilltop-subaru-1g1rb6s5xhu110788",
@@ -26,12 +26,39 @@
       "listing_url": "https://www.hilltopsubaru.com/vehicles/2017/chevrolet/volt/vernon/bc/ad13307874/?sale_class=used",
       "dealer_url": "https://www.hilltopsubaru.com/vehicles/2017/chevrolet/volt/vernon/bc/ad13307874/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-12-09T22:41:46",
-      "snapshot": "2026-12-09T22:43:35",
+      "snapshot": "2026-12-10T23:02:15",
       "go_url": "https://carwhisper.ca/go/hilltop-subaru-1g1rb6s5xhu110788",
       "region": "Okanagan",
       "city": "Vernon",
       "province": "BC",
       "dealer_name": "Hilltop Subaru"
+    },
+    {
+      "pub_id": "victoria-mitsubishi-1g1ra6s50hu216993",
+      "year": 2017,
+      "make": "Chevrolet",
+      "model": "VOLT",
+      "trim": "LT",
+      "drivetrain": "FWD",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "odometer_km": 92845,
+      "price_cad": 12498.0,
+      "price_note": null,
+      "color": "Grey",
+      "photo_url": "https://img.sm360.ca/images/inventory/victoria-mitsubishi/chevrolet/volt/2017/39689308/39689308_08416_2017-chevrolet-volt_001.png",
+      "dealer_id": "victoria-mitsubishi",
+      "vin": "1G1RA6S50HU216993",
+      "listing_url": "https://www.victoriamitsubishi.ca/en/used-inventory/v/v/v-id39689308",
+      "dealer_url": "https://www.victoriamitsubishi.ca/en/used-inventory/v/v/v-id39689308?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T19:14:52",
+      "snapshot": "2026-12-10T19:18:59",
+      "go_url": "https://carwhisper.ca/go/victoria-mitsubishi-1g1ra6s50hu216993",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "Victoria Mitsubishi"
     }
   ]
 }

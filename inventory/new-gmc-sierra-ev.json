@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 3,
+  "count": 4,
   "vehicles": [
     {
       "pub_id": "dueck-richmond-1gt4evel3tu419878",
@@ -55,7 +55,7 @@
       "listing_url": "https://www.lairdwheaton.com/vehicles/2026/gmc/sierra-ev/nanaimo/bc/ad13310283/?sale_class=new",
       "dealer_url": "https://www.lairdwheaton.com/vehicles/2026/gmc/sierra-ev/nanaimo/bc/ad13310283/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-17T00:57:00",
-      "snapshot": "2026-11-18T21:34:04",
+      "snapshot": "2026-12-10T18:33:05",
       "go_url": "https://carwhisper.ca/go/laird-wheaton-gm-1gt4evel2tu420097",
       "region": "Vancouver Island",
       "city": "Nanaimo",
@@ -78,12 +78,36 @@
       "listing_url": "https://www.harrisoceansidegm.com/vehicles/2027/gmc/sierra-ev/parksville/bc/ad13475671/?sale_class=new",
       "dealer_url": "https://www.harrisoceansidegm.com/vehicles/2027/gmc/sierra-ev/parksville/bc/ad13475671/?sale_class=new&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-17T18:15:25",
-      "snapshot": "2026-12-09T22:27:05",
+      "snapshot": "2026-12-10T22:54:14",
       "go_url": "https://carwhisper.ca/go/harris-oceanside-chevrolet-buick-gmc-ltd-1gt4evel3vu400055",
       "region": "Vancouver Island",
       "city": "Parksville",
       "province": "BC",
       "dealer_name": "Harris Oceanside Chevrolet Buick GMC Ltd."
+    },
+    {
+      "pub_id": "gustafson-s-central-chevrolet-gmc-buick-ltd-67900-471583",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra EV",
+      "trim": "e4WD Crew Cab Standard Range Elevation",
+      "drivetrain": "4WD",
+      "propulsion": "electric",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "new",
+      "price_cad": 83899.0,
+      "price_note": null,
+      "dealer_id": "gustafson-s-central-chevrolet-gmc-buick-ltd",
+      "stock": "67900-471583",
+      "listing_url": "https://www.gustafsonscentralgm.ca/new/2026-GMC-Sierra_EV.html",
+      "dealer_url": "https://www.gustafsonscentralgm.ca/new/2026-GMC-Sierra_EV.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T22:02:42",
+      "snapshot": "2026-12-10T22:04:25",
+      "go_url": "https://carwhisper.ca/go/gustafson-s-central-chevrolet-gmc-buick-ltd-67900-471583",
+      "city": "100 Mile House",
+      "province": "BC",
+      "dealer_name": "Gustafson's Central Chevrolet GMC Buick Ltd."
     }
   ]
 }

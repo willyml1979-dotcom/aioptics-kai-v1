@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 2,
+  "count": 3,
   "vehicles": [
     {
       "pub_id": "go-richmond-chrysler-dodge-jeep-ram-wmefj9ba1jk320257",
@@ -34,7 +34,7 @@
       "listing_url": "https://www.gorichmondchrysler.ca/vehicles/4M8aKra5j9",
       "dealer_url": "https://www.gorichmondchrysler.ca/vehicles/4M8aKra5j9?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-12-09T18:22:14",
-      "snapshot": "2026-12-09T18:22:17",
+      "snapshot": "2026-12-10T21:30:18",
       "go_url": "https://carwhisper.ca/go/go-richmond-chrysler-dodge-jeep-ram-wmefj9ba1jk320257",
       "region": "Lower Mainland",
       "city": "Richmond",
@@ -58,12 +58,40 @@
       "listing_url": "https://www.duncanhyundai.net/used/2009-Smart-Fortwo.html",
       "dealer_url": "https://www.duncanhyundai.net/used/2009-Smart-Fortwo.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-10-22T11:43:13",
-      "snapshot": "2026-12-09T22:02:46",
+      "snapshot": "2026-12-10T22:40:48",
       "go_url": "https://carwhisper.ca/go/duncan-hyundai-wmeej31x49k292965",
       "region": "Vancouver Island",
       "city": "Duncan",
       "province": "BC",
       "dealer_name": "Duncan Hyundai"
+    },
+    {
+      "pub_id": "harris-kia-wmeej3ba0fk800015",
+      "year": 2015,
+      "make": "smart",
+      "model": "fortwo",
+      "body_type": "coupe",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 171212,
+      "price_cad": 6999.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/a16c19bb-0bdd-4aa4-a29f-e9d5c7918a87_7ffc67a2-f5ff-4ba4-8b3f-fdd1fcb30aa0.jpg",
+      "dealer_id": "harris-kia",
+      "vin": "WMEEJ3BA0FK800015",
+      "stock": "KT27-91",
+      "listing_url": "https://www.harriskia.ca/vehicles/2015/smart/fortwo/nanaimo/bc/ad14146475/?sale_class=used",
+      "dealer_url": "https://www.harriskia.ca/vehicles/2015/smart/fortwo/nanaimo/bc/ad14146475/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T21:45:51",
+      "snapshot": "2026-12-10T21:53:50",
+      "go_url": "https://carwhisper.ca/go/harris-kia-wmeej3ba0fk800015",
+      "region": "Vancouver Island",
+      "city": "Nanaimo",
+      "province": "BC",
+      "dealer_name": "Harris Kia"
     }
   ]
 }

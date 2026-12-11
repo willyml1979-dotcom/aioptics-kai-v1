@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 2,
+  "count": 3,
   "vehicles": [
     {
       "pub_id": "openroad-mazda-port-moody-jm1ndam77p0558560",
@@ -60,6 +60,33 @@
       "city": "Kamloops",
       "province": "BC",
       "dealer_name": "Kamloops Kia"
+    },
+    {
+      "pub_id": "pacific-mazda-jm1ndam71l0413430",
+      "year": 2020,
+      "make": "Mazda",
+      "model": "MX-5 RF",
+      "trim": "GT",
+      "drivetrain": "RWD",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "odometer_km": 65241,
+      "price_cad": 26995.0,
+      "price_note": null,
+      "color": "Black",
+      "photo_url": "https://img.sm360.ca/images/inventory/pacific-mazda/mazda/mx-5-rf/2020/39679233/39679233_01752_2020-mazda-mx-5-rf_001.png",
+      "dealer_id": "pacific-mazda",
+      "vin": "JM1NDAM71L0413430",
+      "listing_url": "https://www.mazdavictoria.com/en/used-inventory/v/v/v-id39679233",
+      "dealer_url": "https://www.mazdavictoria.com/en/used-inventory/v/v/v-id39679233?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T19:37:47",
+      "snapshot": "2026-12-10T19:39:58",
+      "go_url": "https://carwhisper.ca/go/pacific-mazda-jm1ndam71l0413430",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "Pacific Mazda"
     }
   ]
 }

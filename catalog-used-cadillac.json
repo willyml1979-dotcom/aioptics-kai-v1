@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "used",
   "make": "cadillac",
   "files": [
@@ -19,13 +19,26 @@
     {
       "condition": "used",
       "make": "cadillac",
+      "model": "ATS",
+      "count": 3,
+      "file": "inventory/used-cadillac-ats.json",
+      "models": [
+        {
+          "model": "ATS",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "cadillac",
       "model": "XT5",
-      "count": 30,
+      "count": 31,
       "file": "inventory/used-cadillac-xt5.json",
       "models": [
         {
           "model": "XT5",
-          "count": 30
+          "count": 31
         }
       ]
     },
@@ -46,12 +59,12 @@
       "condition": "used",
       "make": "cadillac",
       "model": "XT4",
-      "count": 10,
+      "count": 7,
       "file": "inventory/used-cadillac-xt4.json",
       "models": [
         {
           "model": "XT4",
-          "count": 10
+          "count": 7
         }
       ]
     },
@@ -100,12 +113,12 @@
       "make": "cadillac",
       "model": "Escalade",
       "shard": "part2",
-      "count": 30,
+      "count": 31,
       "file": "inventory/used-cadillac-escalade-part2.json",
       "models": [
         {
           "model": "Escalade",
-          "count": 30
+          "count": 31
         }
       ]
     },
@@ -149,19 +162,6 @@
         {
           "model": "Lyriq",
           "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "cadillac",
-      "model": "CT4-V",
-      "count": 15,
-      "file": "inventory/used-cadillac-ct4-v.json",
-      "models": [
-        {
-          "model": "CT4-V",
-          "count": 15
         }
       ]
     },
@@ -212,12 +212,12 @@
       "condition": "used",
       "make": "cadillac",
       "model": "Escalade ESV",
-      "count": 4,
+      "count": 6,
       "file": "inventory/used-cadillac-escalade-esv.json",
       "models": [
         {
           "model": "Escalade ESV",
-          "count": 4
+          "count": 6
         }
       ]
     },
@@ -250,13 +250,13 @@
     {
       "condition": "used",
       "make": "cadillac",
-      "model": "CT5-V",
-      "count": 1,
-      "file": "inventory/used-cadillac-ct5-v.json",
+      "model": "CT4-V",
+      "count": 14,
+      "file": "inventory/used-cadillac-ct4-v.json",
       "models": [
         {
-          "model": "CT5-V",
-          "count": 1
+          "model": "CT4-V",
+          "count": 14
         }
       ]
     },
@@ -290,12 +290,25 @@
       "condition": "used",
       "make": "cadillac",
       "model": "Escalade Platinum",
-      "count": 2,
+      "count": 1,
       "file": "inventory/used-cadillac-escalade-platinum.json",
       "models": [
         {
           "model": "Escalade Platinum",
-          "count": 2
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "cadillac",
+      "model": "XT4 AWD Sport",
+      "count": 1,
+      "file": "inventory/used-cadillac-xt4-awd-sport.json",
+      "models": [
+        {
+          "model": "XT4 AWD Sport",
+          "count": 1
         }
       ]
     },
@@ -360,23 +373,6 @@
       "models": [
         {
           "model": "SRX for salein Courtenay",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "cadillac",
-      "model": "Ats",
-      "count": 3,
-      "file": "inventory/used-cadillac-ats.json",
-      "models": [
-        {
-          "model": "ATS",
-          "count": 2
-        },
-        {
-          "model": "Ats",
           "count": 1
         }
       ]

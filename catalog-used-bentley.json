@@ -1,25 +1,57 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "used",
   "make": "bentley",
   "files": [
     {
       "condition": "used",
       "make": "bentley",
-      "count": 32,
-      "file": "inventory/used-bentley.json",
+      "model": "Continental GT",
+      "count": 16,
+      "file": "inventory/used-bentley-continental-gt.json",
+      "models": [
+        {
+          "model": "Continental GT",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bentley",
+      "model": "Bentayga",
+      "count": 15,
+      "file": "inventory/used-bentley-bentayga.json",
       "models": [
         {
           "model": "Bentayga",
           "count": 15
-        },
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bentley",
+      "model": "Bentayga Onyx Edition",
+      "count": 1,
+      "file": "inventory/used-bentley-bentayga-onyx-edition.json",
+      "models": [
+        {
+          "model": "Bentayga Onyx Edition",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "bentley",
+      "model": "Continental",
+      "count": 1,
+      "file": "inventory/used-bentley-continental.json",
+      "models": [
         {
           "model": "Continental",
           "count": 1
-        },
-        {
-          "model": "Continental GT",
-          "count": 16
         }
       ]
     }

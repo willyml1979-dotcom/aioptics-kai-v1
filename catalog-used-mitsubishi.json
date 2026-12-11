@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "used",
   "make": "mitsubishi",
   "files": [
@@ -8,12 +8,12 @@
       "make": "mitsubishi",
       "model": "Mirage",
       "shard": "part1",
-      "count": 22,
+      "count": 23,
       "file": "inventory/used-mitsubishi-mirage-part1.json",
       "models": [
         {
           "model": "Mirage",
-          "count": 22
+          "count": 23
         }
       ]
     },
@@ -22,12 +22,16 @@
       "make": "mitsubishi",
       "model": "Mirage",
       "shard": "part2",
-      "count": 21,
+      "count": 23,
       "file": "inventory/used-mitsubishi-mirage-part2.json",
       "models": [
         {
+          "model": "MIRAGE",
+          "count": 1
+        },
+        {
           "model": "Mirage",
-          "count": 21
+          "count": 22
         }
       ]
     },
@@ -68,16 +72,16 @@
       "make": "mitsubishi",
       "model": "Outlander",
       "shard": "part3",
-      "count": 27,
+      "count": 26,
       "file": "inventory/used-mitsubishi-outlander-part3.json",
       "models": [
         {
           "model": "OUTLANDER",
-          "count": 8
+          "count": 9
         },
         {
           "model": "Outlander",
-          "count": 19
+          "count": 17
         }
       ]
     },
@@ -163,12 +167,12 @@
       "make": "mitsubishi",
       "model": "RVR",
       "shard": "part3",
-      "count": 27,
+      "count": 26,
       "file": "inventory/used-mitsubishi-rvr-part3.json",
       "models": [
         {
           "model": "RVR",
-          "count": 27
+          "count": 26
         }
       ]
     },
@@ -188,13 +192,30 @@
     {
       "condition": "used",
       "make": "mitsubishi",
+      "model": "Rvr SE",
+      "count": 1,
+      "file": "inventory/used-mitsubishi-rvr-se.json",
+      "models": [
+        {
+          "model": "Rvr SE",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mitsubishi",
       "model": "Eclipse Cross",
-      "count": 24,
+      "count": 28,
       "file": "inventory/used-mitsubishi-eclipse-cross.json",
       "models": [
         {
+          "model": "ECLIPSE CROSS",
+          "count": 1
+        },
+        {
           "model": "Eclipse Cross",
-          "count": 24
+          "count": 27
         }
       ]
     },
@@ -228,12 +249,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Outlander PHEV for salein British Columbia",
-      "count": 6,
+      "count": 8,
       "file": "inventory/used-mitsubishi-outlander-phev-for-salein-british-columbia.json",
       "models": [
         {
           "model": "Outlander PHEV for salein British Columbia",
-          "count": 6
+          "count": 8
         }
       ]
     },
@@ -242,12 +263,12 @@
       "make": "mitsubishi",
       "model": "Outlander PHEV",
       "shard": "Lower Mainland",
-      "count": 23,
+      "count": 24,
       "file": "inventory/used-mitsubishi-outlander-phev-lower-mainland.json",
       "models": [
         {
           "model": "Outlander PHEV",
-          "count": 23
+          "count": 24
         }
       ]
     },
@@ -284,12 +305,12 @@
       "make": "mitsubishi",
       "model": "Outlander PHEV",
       "shard": "Vancouver Island",
-      "count": 10,
+      "count": 9,
       "file": "inventory/used-mitsubishi-outlander-phev-vancouver-island.json",
       "models": [
         {
           "model": "OUTLANDER PHEV",
-          "count": 3
+          "count": 2
         },
         {
           "model": "Outlander PHEV",
@@ -341,12 +362,25 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "RVR for salein British Columbia",
-      "count": 3,
+      "count": 4,
       "file": "inventory/used-mitsubishi-rvr-for-salein-british-columbia.json",
       "models": [
         {
           "model": "RVR for salein British Columbia",
-          "count": 3
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "mitsubishi",
+      "model": "Outlander for salein Mission",
+      "count": 1,
+      "file": "inventory/used-mitsubishi-outlander-for-salein-mission.json",
+      "models": [
+        {
+          "model": "Outlander for salein Mission",
+          "count": 1
         }
       ]
     },
@@ -380,12 +414,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Outlander for salein British Columbia",
-      "count": 3,
+      "count": 4,
       "file": "inventory/used-mitsubishi-outlander-for-salein-british-columbia.json",
       "models": [
         {
           "model": "Outlander for salein British Columbia",
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -510,12 +544,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Eclipse Cross for salein Kelowna",
-      "count": 7,
+      "count": 5,
       "file": "inventory/used-mitsubishi-eclipse-cross-for-salein-kelowna.json",
       "models": [
         {
           "model": "Eclipse Cross for salein Kelowna",
-          "count": 7
+          "count": 5
         }
       ]
     },
@@ -562,12 +596,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Outlander for salein Kelowna",
-      "count": 4,
+      "count": 5,
       "file": "inventory/used-mitsubishi-outlander-for-salein-kelowna.json",
       "models": [
         {
           "model": "Outlander for salein Kelowna",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -653,12 +687,12 @@
       "condition": "used",
       "make": "mitsubishi",
       "model": "Outlander for salein Duncan",
-      "count": 2,
+      "count": 3,
       "file": "inventory/used-mitsubishi-outlander-for-salein-duncan.json",
       "models": [
         {
           "model": "Outlander for salein Duncan",
-          "count": 2
+          "count": 3
         }
       ]
     },

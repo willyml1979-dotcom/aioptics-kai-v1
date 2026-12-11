@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "used",
   "make": "buick",
   "files": [
@@ -32,23 +32,14 @@
     {
       "condition": "used",
       "make": "buick",
-      "model": "LaCrosse",
-      "count": 1,
-      "file": "inventory/used-buick-lacrosse.json",
-      "models": [
-        {
-          "model": "LaCrosse",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "buick",
       "model": "Encore",
-      "count": 4,
+      "count": 5,
       "file": "inventory/used-buick-encore.json",
       "models": [
+        {
+          "model": "ENCORE",
+          "count": 1
+        },
         {
           "model": "Encore",
           "count": 4
@@ -59,12 +50,12 @@
       "condition": "used",
       "make": "buick",
       "model": "Encore for salein British Columbia",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-buick-encore-for-salein-british-columbia.json",
       "models": [
         {
           "model": "Encore for salein British Columbia",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -111,12 +102,12 @@
       "condition": "used",
       "make": "buick",
       "model": "Envista for salein British Columbia",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-buick-envista-for-salein-british-columbia.json",
       "models": [
         {
           "model": "Envista for salein British Columbia",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -164,12 +155,12 @@
       "make": "buick",
       "model": "Envision",
       "shard": "Lower Mainland",
-      "count": 4,
+      "count": 5,
       "file": "inventory/used-buick-envision-lower-mainland.json",
       "models": [
         {
           "model": "Envision",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -178,12 +169,12 @@
       "make": "buick",
       "model": "Envision",
       "shard": "Norte/Cariboo",
-      "count": 4,
+      "count": 5,
       "file": "inventory/used-buick-envision-norte-cariboo.json",
       "models": [
         {
           "model": "Envision",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -395,19 +386,6 @@
       "models": [
         {
           "model": "Encore for salein Duncan",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "buick",
-      "model": "Regal Sportback",
-      "count": 1,
-      "file": "inventory/used-buick-regal-sportback.json",
-      "models": [
-        {
-          "model": "Regal Sportback",
           "count": 1
         }
       ]

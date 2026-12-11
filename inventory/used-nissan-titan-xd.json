@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "bannister-nissan-chilliwack-1n6ba1f30hn511409",
@@ -110,12 +110,39 @@
       "listing_url": "https://www.pgford.ca/vehicles/2017/nissan/titan-xd/prince-george/bc/71491251/?sale_class=used",
       "dealer_url": "https://www.pgford.ca/vehicles/2017/nissan/titan-xd/prince-george/bc/71491251/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-18T21:48:43",
-      "snapshot": "2026-11-18T21:51:00",
+      "snapshot": "2026-12-10T19:05:05",
       "go_url": "https://carwhisper.ca/go/prince-george-ford-1n6aa1f42hn513313",
       "region": "Norte/Cariboo",
       "city": "Prince George",
       "province": "BC",
       "dealer_name": "Prince George Ford"
+    },
+    {
+      "pub_id": "prince-george-toyota-1n6ba1f40hn530552",
+      "year": 2017,
+      "make": "Nissan",
+      "model": "Titan XD",
+      "body_type": "truck",
+      "drivetrain": "4WD",
+      "propulsion": "diesel",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 94383,
+      "price_cad": 36701.0,
+      "price_note": null,
+      "dealer_id": "prince-george-toyota",
+      "vin": "1N6BA1F40HN530552",
+      "stock": "P4225A",
+      "listing_url": "https://www.princegeorgetoyota.ca/inventory/Used-2017-Nissan-Titan-XD/1668955",
+      "dealer_url": "https://www.princegeorgetoyota.ca/inventory/Used-2017-Nissan-Titan-XD/1668955?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T18:36:18",
+      "snapshot": "2026-12-10T18:39:11",
+      "go_url": "https://carwhisper.ca/go/prince-george-toyota-1n6ba1f40hn530552",
+      "region": "Norte/Cariboo",
+      "city": "Prince George",
+      "province": "BC",
+      "dealer_name": "Prince George Toyota"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 1,
+  "count": 3,
   "vehicles": [
     {
       "pub_id": "maple-ridge-hyundai-kndmc5c19j6358190",
@@ -27,6 +27,54 @@
       "city": "Maple Ridge",
       "province": "BC",
       "dealer_name": "Maple Ridge Hyundai"
+    },
+    {
+      "pub_id": "victoria-hyundai-kndmc5c19f6042831",
+      "year": 2015,
+      "make": "Kia",
+      "model": "Sedona for salein British Columbia",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "price_cad": 7109.0,
+      "price_note": null,
+      "color": "Grey",
+      "dealer_id": "victoria-hyundai",
+      "vin": "KNDMC5C19F6042831",
+      "stock": "W604283",
+      "listing_url": "https://www.victoriahyundai.com/used/2015-Kia-Sedona.html",
+      "dealer_url": "https://www.victoriahyundai.com/used/2015-Kia-Sedona.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T20:20:55",
+      "snapshot": "2026-12-10T20:53:59",
+      "go_url": "https://carwhisper.ca/go/victoria-hyundai-kndmc5c19f6042831",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "Victoria Hyundai"
+    },
+    {
+      "pub_id": "victoria-hyundai-kndmc5c19j6358190",
+      "year": 2018,
+      "make": "Kia",
+      "model": "Sedona for salein British Columbia",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "price_cad": 20904.0,
+      "price_note": null,
+      "color": "Black",
+      "dealer_id": "victoria-hyundai",
+      "vin": "KNDMC5C19J6358190",
+      "stock": "AA35819",
+      "listing_url": "https://www.victoriahyundai.com/used/2018-Kia-Sedona.html",
+      "dealer_url": "https://www.victoriahyundai.com/used/2018-Kia-Sedona.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T20:28:39",
+      "snapshot": "2026-12-10T20:53:59",
+      "go_url": "https://carwhisper.ca/go/victoria-hyundai-kndmc5c19j6358190",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "Victoria Hyundai"
     }
   ]
 }

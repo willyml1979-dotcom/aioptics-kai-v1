@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "kelowna-infiniti-nissan-3pcaj5m37kf108770",
@@ -53,6 +53,30 @@
       "dealer_name": "Kelowna Infiniti Nissan"
     },
     {
+      "pub_id": "harmony-honda-3pcaj5fb8pf103136",
+      "year": 2023,
+      "make": "Infiniti",
+      "model": "QX50 for salein Kelowna",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "price_cad": 32500.0,
+      "price_note": null,
+      "color": "Black",
+      "dealer_id": "harmony-honda",
+      "vin": "3PCAJ5FB8PF103136",
+      "stock": "NUMBER",
+      "listing_url": "https://www.harmonyhonda.com/used/2023-Infiniti-QX50.html",
+      "dealer_url": "https://www.harmonyhonda.com/used/2023-Infiniti-QX50.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T23:01:07",
+      "snapshot": "2026-12-10T23:03:37",
+      "go_url": "https://carwhisper.ca/go/harmony-honda-3pcaj5fb8pf103136",
+      "region": "Okanagan",
+      "city": "Kelowna",
+      "province": "BC",
+      "dealer_name": "Harmony Honda"
+    },
+    {
       "pub_id": "harmony-acura-3pcaj5fb8pf103136",
       "year": 2023,
       "make": "Infiniti",
@@ -69,7 +93,7 @@
       "listing_url": "https://www.harmonyacura.com/used/2023-Infiniti-QX50.html",
       "dealer_url": "https://www.harmonyacura.com/used/2023-Infiniti-QX50.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-16T19:33:57",
-      "snapshot": "2026-12-09T22:15:00",
+      "snapshot": "2026-12-10T22:46:16",
       "go_url": "https://carwhisper.ca/go/harmony-acura-3pcaj5fb8pf103136",
       "region": "Okanagan",
       "city": "Kelowna",

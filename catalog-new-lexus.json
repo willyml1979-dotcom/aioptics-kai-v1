@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "new",
   "make": "lexus",
   "files": [
@@ -64,12 +64,12 @@
       "make": "lexus",
       "model": "UX Hybrid",
       "shard": "part1",
-      "count": 32,
+      "count": 30,
       "file": "inventory/new-lexus-ux-hybrid-part1.json",
       "models": [
         {
           "model": "UX Hybrid",
-          "count": 32
+          "count": 30
         }
       ]
     },
@@ -78,12 +78,12 @@
       "make": "lexus",
       "model": "UX Hybrid",
       "shard": "part2",
-      "count": 31,
+      "count": 30,
       "file": "inventory/new-lexus-ux-hybrid-part2.json",
       "models": [
         {
           "model": "UX Hybrid",
-          "count": 31
+          "count": 30
         }
       ]
     },
@@ -161,12 +161,12 @@
       "condition": "new",
       "make": "lexus",
       "model": "NX Hybrid",
-      "count": 32,
+      "count": 28,
       "file": "inventory/new-lexus-nx-hybrid.json",
       "models": [
         {
           "model": "NX Hybrid",
-          "count": 32
+          "count": 28
         }
       ]
     },
@@ -201,12 +201,12 @@
       "make": "lexus",
       "model": "NX Plug-In Hybrid",
       "shard": "part1",
-      "count": 17,
+      "count": 26,
       "file": "inventory/new-lexus-nx-plug-in-hybrid-part1.json",
       "models": [
         {
           "model": "NX Plug-In Hybrid",
-          "count": 14
+          "count": 23
         },
         {
           "model": "NX Plug-in Hybrid",
@@ -219,16 +219,16 @@
       "make": "lexus",
       "model": "NX Plug-In Hybrid",
       "shard": "part2",
-      "count": 16,
+      "count": 26,
       "file": "inventory/new-lexus-nx-plug-in-hybrid-part2.json",
       "models": [
         {
           "model": "NX Plug-In Hybrid",
-          "count": 15
+          "count": 18
         },
         {
           "model": "NX Plug-in Hybrid",
-          "count": 1
+          "count": 8
         }
       ]
     },
@@ -237,12 +237,12 @@
       "make": "lexus",
       "model": "RX",
       "shard": "part1",
-      "count": 25,
+      "count": 23,
       "file": "inventory/new-lexus-rx-part1.json",
       "models": [
         {
           "model": "RX",
-          "count": 25
+          "count": 23
         }
       ]
     },
@@ -251,12 +251,12 @@
       "make": "lexus",
       "model": "RX",
       "shard": "part2",
-      "count": 25,
+      "count": 23,
       "file": "inventory/new-lexus-rx-part2.json",
       "models": [
         {
           "model": "RX",
-          "count": 25
+          "count": 23
         }
       ]
     },
@@ -265,12 +265,12 @@
       "make": "lexus",
       "model": "RX",
       "shard": "part3",
-      "count": 24,
+      "count": 23,
       "file": "inventory/new-lexus-rx-part3.json",
       "models": [
         {
           "model": "RX",
-          "count": 24
+          "count": 23
         }
       ]
     },
@@ -278,12 +278,12 @@
       "condition": "new",
       "make": "lexus",
       "model": "RZ",
-      "count": 8,
+      "count": 6,
       "file": "inventory/new-lexus-rz.json",
       "models": [
         {
           "model": "RZ",
-          "count": 8
+          "count": 6
         }
       ]
     },
@@ -291,12 +291,12 @@
       "condition": "new",
       "make": "lexus",
       "model": "ES Hybrid",
-      "count": 7,
+      "count": 8,
       "file": "inventory/new-lexus-es-hybrid.json",
       "models": [
         {
           "model": "ES Hybrid",
-          "count": 7
+          "count": 8
         }
       ]
     },
@@ -304,12 +304,12 @@
       "condition": "new",
       "make": "lexus",
       "model": "ES All-Electric",
-      "count": 2,
+      "count": 5,
       "file": "inventory/new-lexus-es-all-electric.json",
       "models": [
         {
           "model": "ES All-Electric",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -317,12 +317,27 @@
       "condition": "new",
       "make": "lexus",
       "model": "RX Hybrid",
-      "count": 21,
-      "file": "inventory/new-lexus-rx-hybrid.json",
+      "shard": "part1",
+      "count": 20,
+      "file": "inventory/new-lexus-rx-hybrid-part1.json",
       "models": [
         {
           "model": "RX Hybrid",
-          "count": 21
+          "count": 20
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "lexus",
+      "model": "RX Hybrid",
+      "shard": "part2",
+      "count": 19,
+      "file": "inventory/new-lexus-rx-hybrid-part2.json",
+      "models": [
+        {
+          "model": "RX Hybrid",
+          "count": 19
         }
       ]
     },
@@ -331,12 +346,12 @@
       "make": "lexus",
       "model": "TX",
       "shard": "part1",
-      "count": 24,
+      "count": 27,
       "file": "inventory/new-lexus-tx-part1.json",
       "models": [
         {
           "model": "TX",
-          "count": 24
+          "count": 27
         }
       ]
     },
@@ -345,25 +360,12 @@
       "make": "lexus",
       "model": "TX",
       "shard": "part2",
-      "count": 24,
+      "count": 27,
       "file": "inventory/new-lexus-tx-part2.json",
       "models": [
         {
           "model": "TX",
-          "count": 24
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "lexus",
-      "model": "ESh",
-      "count": 1,
-      "file": "inventory/new-lexus-esh.json",
-      "models": [
-        {
-          "model": "ESh",
-          "count": 1
+          "count": 27
         }
       ]
     },
@@ -397,12 +399,12 @@
       "condition": "new",
       "make": "lexus",
       "model": "RX Plug-in Hybrid",
-      "count": 15,
+      "count": 19,
       "file": "inventory/new-lexus-rx-plug-in-hybrid.json",
       "models": [
         {
           "model": "RX Plug-In Hybrid",
-          "count": 12
+          "count": 16
         },
         {
           "model": "RX Plug-in Hybrid",
@@ -414,12 +416,12 @@
       "condition": "new",
       "make": "lexus",
       "model": "TX Hybrid",
-      "count": 8,
+      "count": 7,
       "file": "inventory/new-lexus-tx-hybrid.json",
       "models": [
         {
           "model": "TX Hybrid",
-          "count": 8
+          "count": 7
         }
       ]
     },
@@ -427,12 +429,12 @@
       "condition": "new",
       "make": "lexus",
       "model": "GX",
-      "count": 8,
+      "count": 7,
       "file": "inventory/new-lexus-gx.json",
       "models": [
         {
           "model": "GX",
-          "count": 8
+          "count": 7
         }
       ]
     },
@@ -459,6 +461,19 @@
         {
           "model": "LX 600",
           "count": 7
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "lexus",
+      "model": "LX Hybrid",
+      "count": 1,
+      "file": "inventory/new-lexus-lx-hybrid.json",
+      "models": [
+        {
+          "model": "LX Hybrid",
+          "count": 1
         }
       ]
     },

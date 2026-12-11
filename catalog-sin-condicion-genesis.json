@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "sin-condicion",
   "make": "genesis",
   "files": [
     {
       "condition": "sin-condicion",
       "make": "genesis",
-      "count": 2,
+      "count": 3,
       "file": "inventory/sin-condicion-genesis.json",
       "models": [
         {
@@ -15,6 +15,10 @@
         },
         {
           "model": "G80 for salein British Columbia",
+          "count": 1
+        },
+        {
+          "model": "GV70 for salein British Columbia",
           "count": 1
         }
       ]

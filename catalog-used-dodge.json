@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "used",
   "make": "dodge",
   "files": [
@@ -20,7 +20,7 @@
       "condition": "used",
       "make": "dodge",
       "model": "GRAND CARAVAN",
-      "count": 22,
+      "count": 23,
       "file": "inventory/used-dodge-grand-caravan.json",
       "models": [
         {
@@ -29,7 +29,7 @@
         },
         {
           "model": "Grand Caravan",
-          "count": 17
+          "count": 18
         }
       ]
     },
@@ -83,7 +83,7 @@
       "make": "dodge",
       "model": "Durango",
       "shard": "Norte/Cariboo",
-      "count": 9,
+      "count": 10,
       "file": "inventory/used-dodge-durango-norte-cariboo.json",
       "models": [
         {
@@ -92,7 +92,7 @@
         },
         {
           "model": "Durango",
-          "count": 6
+          "count": 7
         }
       ]
     },
@@ -160,7 +160,7 @@
       "condition": "used",
       "make": "dodge",
       "model": "HORNET",
-      "count": 13,
+      "count": 12,
       "file": "inventory/used-dodge-hornet.json",
       "models": [
         {
@@ -169,7 +169,7 @@
         },
         {
           "model": "Hornet",
-          "count": 9
+          "count": 8
         }
       ]
     },
@@ -177,7 +177,7 @@
       "condition": "used",
       "make": "dodge",
       "model": "CHARGER DAYTONA",
-      "count": 3,
+      "count": 2,
       "file": "inventory/used-dodge-charger-daytona.json",
       "models": [
         {
@@ -186,7 +186,7 @@
         },
         {
           "model": "Charger Daytona",
-          "count": 2
+          "count": 1
         }
       ]
     },
@@ -207,12 +207,12 @@
       "condition": "used",
       "make": "dodge",
       "model": "Grand Caravan Passenger",
-      "count": 13,
+      "count": 12,
       "file": "inventory/used-dodge-grand-caravan-passenger.json",
       "models": [
         {
           "model": "Grand Caravan Passenger",
-          "count": 13
+          "count": 12
         }
       ]
     },
@@ -221,12 +221,12 @@
       "make": "dodge",
       "model": "Charger",
       "shard": "part1",
-      "count": 32,
+      "count": 22,
       "file": "inventory/used-dodge-charger-part1.json",
       "models": [
         {
           "model": "Charger",
-          "count": 32
+          "count": 22
         }
       ]
     },
@@ -235,25 +235,25 @@
       "make": "dodge",
       "model": "Charger",
       "shard": "part2",
-      "count": 32,
+      "count": 22,
       "file": "inventory/used-dodge-charger-part2.json",
       "models": [
         {
           "model": "Charger",
-          "count": 32
+          "count": 22
         }
       ]
     },
     {
       "condition": "used",
       "make": "dodge",
-      "model": "Challenger",
-      "shard": "Lower Mainland",
+      "model": "Charger",
+      "shard": "part3",
       "count": 21,
-      "file": "inventory/used-dodge-challenger-lower-mainland.json",
+      "file": "inventory/used-dodge-charger-part3.json",
       "models": [
         {
-          "model": "Challenger",
+          "model": "Charger",
           "count": 21
         }
       ]
@@ -262,65 +262,8 @@
       "condition": "used",
       "make": "dodge",
       "model": "Challenger",
-      "shard": "Norte/Cariboo",
-      "count": 2,
-      "file": "inventory/used-dodge-challenger-norte-cariboo.json",
-      "models": [
-        {
-          "model": "Challenger",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "Challenger",
-      "shard": "Okanagan",
-      "count": 3,
-      "file": "inventory/used-dodge-challenger-okanagan.json",
-      "models": [
-        {
-          "model": "Challenger",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "Challenger",
-      "shard": "Thompson-Okanagan",
-      "count": 1,
-      "file": "inventory/used-dodge-challenger-thompson-okanagan.json",
-      "models": [
-        {
-          "model": "Challenger",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "Challenger",
-      "shard": "Vancouver Island",
-      "count": 3,
-      "file": "inventory/used-dodge-challenger-vancouver-island.json",
-      "models": [
-        {
-          "model": "Challenger",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "Challenger",
-      "shard": "sin-region",
-      "count": 5,
-      "file": "inventory/used-dodge-challenger-sin-region.json",
+      "count": 34,
+      "file": "inventory/used-dodge-challenger.json",
       "models": [
         {
           "model": "CHALLENGER",
@@ -328,7 +271,7 @@
         },
         {
           "model": "Challenger",
-          "count": 4
+          "count": 33
         }
       ]
     },
@@ -336,25 +279,12 @@
       "condition": "used",
       "make": "dodge",
       "model": "Hornet PHEV",
-      "count": 4,
+      "count": 5,
       "file": "inventory/used-dodge-hornet-phev.json",
       "models": [
         {
           "model": "Hornet PHEV",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "dodge",
-      "model": "Challenger for salein Mission",
-      "count": 1,
-      "file": "inventory/used-dodge-challenger-for-salein-mission.json",
-      "models": [
-        {
-          "model": "Challenger for salein Mission",
-          "count": 1
+          "count": 5
         }
       ]
     },
@@ -414,12 +344,12 @@
       "condition": "used",
       "make": "dodge",
       "model": "Durango for salein British Columbia",
-      "count": 2,
+      "count": 3,
       "file": "inventory/used-dodge-durango-for-salein-british-columbia.json",
       "models": [
         {
           "model": "Durango for salein British Columbia",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -479,12 +409,12 @@
       "condition": "used",
       "make": "dodge",
       "model": "Durango for salein Maple Ridge",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-dodge-durango-for-salein-maple-ridge.json",
       "models": [
         {
           "model": "Durango for salein Maple Ridge",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -544,11 +474,24 @@
       "condition": "used",
       "make": "dodge",
       "model": "Durango for salein Prince George",
-      "count": 1,
+      "count": 2,
       "file": "inventory/used-dodge-durango-for-salein-prince-george.json",
       "models": [
         {
           "model": "Durango for salein Prince George",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "dodge",
+      "model": "Challenger for salein Prince George",
+      "count": 1,
+      "file": "inventory/used-dodge-challenger-for-salein-prince-george.json",
+      "models": [
+        {
+          "model": "Challenger for salein Prince George",
           "count": 1
         }
       ]
@@ -562,6 +505,19 @@
       "models": [
         {
           "model": "Grand Caravan Passenger Van R/T  - Bluetooth -  Leather Seats",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "dodge",
+      "model": "Journey for salein Kelowna",
+      "count": 1,
+      "file": "inventory/used-dodge-journey-for-salein-kelowna.json",
+      "models": [
+        {
+          "model": "Journey for salein Kelowna",
           "count": 1
         }
       ]
@@ -712,6 +668,19 @@
     {
       "condition": "used",
       "make": "dodge",
+      "model": "Grand Caravan for salein British Columbia",
+      "count": 2,
+      "file": "inventory/used-dodge-grand-caravan-for-salein-british-columbia.json",
+      "models": [
+        {
+          "model": "Grand Caravan for salein British Columbia",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "dodge",
       "model": "RAM 1500 for salein Courtenay",
       "count": 2,
       "file": "inventory/used-dodge-ram-1500-for-salein-courtenay.json",
@@ -719,6 +688,32 @@
         {
           "model": "RAM 1500 for salein Courtenay",
           "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "dodge",
+      "model": "RAM 1500 for salein British Columbia",
+      "count": 3,
+      "file": "inventory/used-dodge-ram-1500-for-salein-british-columbia.json",
+      "models": [
+        {
+          "model": "RAM 1500 for salein British Columbia",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "dodge",
+      "model": "Journey for salein British Columbia",
+      "count": 1,
+      "file": "inventory/used-dodge-journey-for-salein-british-columbia.json",
+      "models": [
+        {
+          "model": "Journey for salein British Columbia",
+          "count": 1
         }
       ]
     },
@@ -758,6 +753,19 @@
         {
           "model": "Challenger for salein Duncan",
           "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "dodge",
+      "model": "Charger for salein British Columbia",
+      "count": 1,
+      "file": "inventory/used-dodge-charger-for-salein-british-columbia.json",
+      "models": [
+        {
+          "model": "Charger for salein British Columbia",
+          "count": 1
         }
       ]
     },

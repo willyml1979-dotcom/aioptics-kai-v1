@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 1,
+  "count": 2,
   "vehicles": [
     {
       "pub_id": "richmond-hyundai-jm1cw2dl6c0124029",
@@ -24,12 +24,39 @@
       "listing_url": "https://www.richmondhyundai.ca/vehicles/2012/mazda/mazda5/richmond/bc/ad13735935/?sale_class=used",
       "dealer_url": "https://www.richmondhyundai.ca/vehicles/2012/mazda/mazda5/richmond/bc/ad13735935/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-17T10:14:39",
-      "snapshot": "2026-11-18T21:13:22",
+      "snapshot": "2026-12-10T17:53:49",
       "go_url": "https://carwhisper.ca/go/richmond-hyundai-jm1cw2dl6c0124029",
       "region": "Lower Mainland",
       "city": "Richmond",
       "province": "BC",
       "dealer_name": "Richmond Hyundai"
+    },
+    {
+      "pub_id": "pacific-mazda-jm1cw2dl5f0183447",
+      "year": 2015,
+      "make": "Mazda",
+      "model": "MAZDA5",
+      "trim": "GT",
+      "drivetrain": "FWD",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "odometer_km": 111513,
+      "price_cad": 16995.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://img.sm360.ca/images/inventory/pacific-mazda/mazda/mazda5/2015/39601489/39601489_08633_2015-mazda-mazda5_001.JPG",
+      "dealer_id": "pacific-mazda",
+      "vin": "JM1CW2DL5F0183447",
+      "listing_url": "https://www.mazdavictoria.com/en/used-inventory/v/v/v-id39601489",
+      "dealer_url": "https://www.mazdavictoria.com/en/used-inventory/v/v/v-id39601489?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T19:34:36",
+      "snapshot": "2026-12-10T19:39:58",
+      "go_url": "https://carwhisper.ca/go/pacific-mazda-jm1cw2dl5f0183447",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "Pacific Mazda"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 4,
+  "count": 5,
   "vehicles": [
     {
       "pub_id": "bannister-chevrolet-buick-gmc-dawson-creek-ltd-lrbfzsr43pd013781",
@@ -114,12 +114,40 @@
       "listing_url": "https://www.northlandnissan.com/vehicles/2025/buick/envision/prince-george/bc/69725495/?sale_class=used",
       "dealer_url": "https://www.northlandnissan.com/vehicles/2025/buick/envision/prince-george/bc/69725495/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-12-09T19:04:40",
-      "snapshot": "2026-12-09T19:07:10",
+      "snapshot": "2026-12-10T21:39:57",
       "go_url": "https://carwhisper.ca/go/northland-nissan-lrbfzle49sd023543",
       "region": "Norte/Cariboo",
       "city": "Prince George",
       "province": "BC",
       "dealer_name": "Northland Nissan"
+    },
+    {
+      "pub_id": "prince-george-ford-lrbfzpr44td055495",
+      "year": 2026,
+      "make": "Buick",
+      "model": "Envision",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 2873,
+      "price_cad": 45799.0,
+      "price_note": null,
+      "color": "White",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/dc6bb7cf-80b5-4f70-9d8f-b78c50a03767_83922e77-c58f-4f37-90bc-318107c79856.jpg",
+      "dealer_id": "prince-george-ford",
+      "vin": "LRBFZPR44TD055495",
+      "stock": "LB76501",
+      "listing_url": "https://www.pgford.ca/vehicles/2026/buick/envision/prince-george/bc/ad14158808/?sale_class=used",
+      "dealer_url": "https://www.pgford.ca/vehicles/2026/buick/envision/prince-george/bc/ad14158808/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T19:02:17",
+      "snapshot": "2026-12-10T19:05:05",
+      "go_url": "https://carwhisper.ca/go/prince-george-ford-lrbfzpr44td055495",
+      "region": "Norte/Cariboo",
+      "city": "Prince George",
+      "province": "BC",
+      "dealer_name": "Prince George Ford"
     }
   ]
 }

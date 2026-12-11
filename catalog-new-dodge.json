@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "new",
   "make": "dodge",
   "files": [
@@ -72,12 +72,12 @@
       "make": "dodge",
       "model": "DURANGO",
       "shard": "part5",
-      "count": 29,
+      "count": 28,
       "file": "inventory/new-dodge-durango-part5.json",
       "models": [
         {
           "model": "Durango",
-          "count": 29
+          "count": 28
         }
       ]
     },
@@ -101,6 +101,19 @@
     {
       "condition": "new",
       "make": "dodge",
+      "model": "for salein Mission",
+      "count": 1,
+      "file": "inventory/new-dodge-for-salein-mission.json",
+      "models": [
+        {
+          "model": "for salein Mission",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "dodge",
       "model": "Hornet",
       "count": 1,
       "file": "inventory/new-dodge-hornet.json",
@@ -115,12 +128,12 @@
       "condition": "new",
       "make": "dodge",
       "model": "Charger R/T 2-Door AWD",
-      "count": 7,
+      "count": 6,
       "file": "inventory/new-dodge-charger-r-t-2-door-awd.json",
       "models": [
         {
           "model": "Charger R/T 2-Door AWD",
-          "count": 7
+          "count": 6
         }
       ]
     },
@@ -172,6 +185,19 @@
       "models": [
         {
           "model": "Charger for salein Mission",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "dodge",
+      "model": "Charger for salein Maple Ridge",
+      "count": 1,
+      "file": "inventory/new-dodge-charger-for-salein-maple-ridge.json",
+      "models": [
+        {
+          "model": "Charger for salein Maple Ridge",
           "count": 1
         }
       ]

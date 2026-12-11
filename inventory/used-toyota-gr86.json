@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 5,
+  "count": 6,
   "vehicles": [
     {
       "pub_id": "carter-honda-jf1znbe10n9756037",
@@ -129,6 +129,33 @@
       "city": "Abbotsford",
       "province": "BC",
       "dealer_name": "OpenRoad Toyota Abbotsford"
+    },
+    {
+      "pub_id": "destination-toyota-burnaby-jf1znbe1xr8754579",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "GR86",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 19466,
+      "price_cad": 37498.0,
+      "price_note": null,
+      "color": "Blue",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/8f4b2de1-f668-455e-9f43-e5b5b6cfb91a_1346bf6c-a59c-4ca9-9ac3-34e882a06026.jpg?promo=dd7de72b-b5a2-4fa1-9037-730fab1e30d7_1&overlay-type=tadv",
+      "dealer_id": "destination-toyota-burnaby",
+      "vin": "JF1ZNBE1XR8754579",
+      "stock": "10300TE",
+      "listing_url": "https://www.destinationtoyota.ca/vehicles/2024/toyota/gr86/burnaby/bc/ad14140766/?sale_class=used",
+      "dealer_url": "https://www.destinationtoyota.ca/vehicles/2024/toyota/gr86/burnaby/bc/ad14140766/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T21:05:10",
+      "snapshot": "2026-12-10T21:13:22",
+      "go_url": "https://carwhisper.ca/go/destination-toyota-burnaby-jf1znbe1xr8754579",
+      "region": "Lower Mainland",
+      "city": "Burnaby",
+      "province": "BC",
+      "dealer_name": "Destination Toyota Burnaby"
     },
     {
       "pub_id": "langley-toyota-jf1znbe17s8750320",

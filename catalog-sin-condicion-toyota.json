@@ -1,14 +1,18 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "sin-condicion",
   "make": "toyota",
   "files": [
     {
       "condition": "sin-condicion",
       "make": "toyota",
-      "count": 19,
+      "count": 23,
       "file": "inventory/sin-condicion-toyota.json",
       "models": [
+        {
+          "model": "4Runner",
+          "count": 1
+        },
         {
           "model": "Camry",
           "count": 1
@@ -22,12 +26,20 @@
           "count": 1
         },
         {
+          "model": "Grand Highlander",
+          "count": 1
+        },
+        {
           "model": "Highlander",
           "count": 2
         },
         {
+          "model": "Matrix for salein British Columbia",
+          "count": 1
+        },
+        {
           "model": "RAV4",
-          "count": 3
+          "count": 4
         },
         {
           "model": "Sienna",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "used",
   "make": "gmc",
   "files": [
@@ -170,25 +170,12 @@
       "make": "gmc",
       "model": "Sierra 1500",
       "shard": "part12",
-      "count": 23,
+      "count": 26,
       "file": "inventory/used-gmc-sierra-1500-part12.json",
       "models": [
         {
           "model": "Sierra 1500",
-          "count": 23
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Envoy",
-      "count": 1,
-      "file": "inventory/used-gmc-envoy.json",
-      "models": [
-        {
-          "model": "Envoy",
-          "count": 1
+          "count": 26
         }
       ]
     },
@@ -210,12 +197,12 @@
       "make": "gmc",
       "model": "Terrain",
       "shard": "part1",
-      "count": 31,
+      "count": 30,
       "file": "inventory/used-gmc-terrain-part1.json",
       "models": [
         {
           "model": "Terrain",
-          "count": 31
+          "count": 30
         }
       ]
     },
@@ -224,7 +211,7 @@
       "make": "gmc",
       "model": "Terrain",
       "shard": "part2",
-      "count": 31,
+      "count": 30,
       "file": "inventory/used-gmc-terrain-part2.json",
       "models": [
         {
@@ -233,7 +220,7 @@
         },
         {
           "model": "Terrain",
-          "count": 28
+          "count": 27
         }
       ]
     },
@@ -242,12 +229,12 @@
       "make": "gmc",
       "model": "Terrain",
       "shard": "part3",
-      "count": 31,
+      "count": 30,
       "file": "inventory/used-gmc-terrain-part3.json",
       "models": [
         {
           "model": "Terrain",
-          "count": 31
+          "count": 30
         }
       ]
     },
@@ -262,6 +249,90 @@
         {
           "model": "Terrain",
           "count": 29
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Canyon",
+      "shard": "Lower Mainland",
+      "count": 7,
+      "file": "inventory/used-gmc-canyon-lower-mainland.json",
+      "models": [
+        {
+          "model": "Canyon",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Canyon",
+      "shard": "Norte/Cariboo",
+      "count": 4,
+      "file": "inventory/used-gmc-canyon-norte-cariboo.json",
+      "models": [
+        {
+          "model": "Canyon",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Canyon",
+      "shard": "Okanagan",
+      "count": 3,
+      "file": "inventory/used-gmc-canyon-okanagan.json",
+      "models": [
+        {
+          "model": "Canyon",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Canyon",
+      "shard": "Thompson-Okanagan",
+      "count": 4,
+      "file": "inventory/used-gmc-canyon-thompson-okanagan.json",
+      "models": [
+        {
+          "model": "Canyon",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Canyon",
+      "shard": "Vancouver Island",
+      "count": 4,
+      "file": "inventory/used-gmc-canyon-vancouver-island.json",
+      "models": [
+        {
+          "model": "Canyon",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Canyon",
+      "shard": "sin-region",
+      "count": 12,
+      "file": "inventory/used-gmc-canyon-sin-region.json",
+      "models": [
+        {
+          "model": "Canyon",
+          "count": 12
         }
       ]
     },
@@ -284,12 +355,12 @@
       "make": "gmc",
       "model": "Acadia",
       "shard": "Norte/Cariboo",
-      "count": 2,
+      "count": 1,
       "file": "inventory/used-gmc-acadia-norte-cariboo.json",
       "models": [
         {
           "model": "Acadia",
-          "count": 2
+          "count": 1
         }
       ]
     },
@@ -354,12 +425,12 @@
       "make": "gmc",
       "model": "Yukon",
       "shard": "Lower Mainland",
-      "count": 22,
+      "count": 20,
       "file": "inventory/used-gmc-yukon-lower-mainland.json",
       "models": [
         {
           "model": "Yukon",
-          "count": 22
+          "count": 20
         }
       ]
     },
@@ -400,12 +471,12 @@
       "make": "gmc",
       "model": "Yukon",
       "shard": "Vancouver Island",
-      "count": 7,
+      "count": 6,
       "file": "inventory/used-gmc-yukon-vancouver-island.json",
       "models": [
         {
           "model": "Yukon",
-          "count": 7
+          "count": 6
         }
       ]
     },
@@ -453,12 +524,12 @@
       "condition": "used",
       "make": "gmc",
       "model": "Sierra 2500HD",
-      "count": 15,
+      "count": 17,
       "file": "inventory/used-gmc-sierra-2500hd.json",
       "models": [
         {
           "model": "Sierra 2500HD",
-          "count": 15
+          "count": 17
         }
       ]
     },
@@ -466,12 +537,12 @@
       "condition": "used",
       "make": "gmc",
       "model": "Canyon for salein British Columbia",
-      "count": 3,
+      "count": 4,
       "file": "inventory/used-gmc-canyon-for-salein-british-columbia.json",
       "models": [
         {
           "model": "Canyon for salein British Columbia",
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -485,76 +556,6 @@
         {
           "model": "Sierra 3500 HD for salein Surrey",
           "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Yukon XL",
-      "shard": "Lower Mainland",
-      "count": 24,
-      "file": "inventory/used-gmc-yukon-xl-lower-mainland.json",
-      "models": [
-        {
-          "model": "Yukon XL",
-          "count": 24
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Yukon XL",
-      "shard": "Norte/Cariboo",
-      "count": 3,
-      "file": "inventory/used-gmc-yukon-xl-norte-cariboo.json",
-      "models": [
-        {
-          "model": "Yukon XL",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Yukon XL",
-      "shard": "Okanagan",
-      "count": 3,
-      "file": "inventory/used-gmc-yukon-xl-okanagan.json",
-      "models": [
-        {
-          "model": "Yukon XL",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Yukon XL",
-      "shard": "Vancouver Island",
-      "count": 2,
-      "file": "inventory/used-gmc-yukon-xl-vancouver-island.json",
-      "models": [
-        {
-          "model": "Yukon XL",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Yukon XL",
-      "shard": "sin-region",
-      "count": 4,
-      "file": "inventory/used-gmc-yukon-xl-sin-region.json",
-      "models": [
-        {
-          "model": "Yukon XL",
-          "count": 4
         }
       ]
     },
@@ -600,19 +601,6 @@
     {
       "condition": "used",
       "make": "gmc",
-      "model": "Savana 2500 Cargo",
-      "count": 2,
-      "file": "inventory/used-gmc-savana-2500-cargo.json",
-      "models": [
-        {
-          "model": "Savana 2500 Cargo",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
       "model": "Yukon for salein Chilliwack",
       "count": 2,
       "file": "inventory/used-gmc-yukon-for-salein-chilliwack.json",
@@ -642,12 +630,12 @@
       "make": "gmc",
       "model": "Sierra 3500HD",
       "shard": "Norte/Cariboo",
-      "count": 3,
+      "count": 2,
       "file": "inventory/used-gmc-sierra-3500hd-norte-cariboo.json",
       "models": [
         {
           "model": "Sierra 3500HD",
-          "count": 3
+          "count": 2
         }
       ]
     },
@@ -727,90 +715,6 @@
     {
       "condition": "used",
       "make": "gmc",
-      "model": "Canyon",
-      "shard": "Lower Mainland",
-      "count": 6,
-      "file": "inventory/used-gmc-canyon-lower-mainland.json",
-      "models": [
-        {
-          "model": "Canyon",
-          "count": 6
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Canyon",
-      "shard": "Norte/Cariboo",
-      "count": 4,
-      "file": "inventory/used-gmc-canyon-norte-cariboo.json",
-      "models": [
-        {
-          "model": "Canyon",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Canyon",
-      "shard": "Okanagan",
-      "count": 3,
-      "file": "inventory/used-gmc-canyon-okanagan.json",
-      "models": [
-        {
-          "model": "Canyon",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Canyon",
-      "shard": "Thompson-Okanagan",
-      "count": 4,
-      "file": "inventory/used-gmc-canyon-thompson-okanagan.json",
-      "models": [
-        {
-          "model": "Canyon",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Canyon",
-      "shard": "Vancouver Island",
-      "count": 5,
-      "file": "inventory/used-gmc-canyon-vancouver-island.json",
-      "models": [
-        {
-          "model": "Canyon",
-          "count": 5
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Canyon",
-      "shard": "sin-region",
-      "count": 11,
-      "file": "inventory/used-gmc-canyon-sin-region.json",
-      "models": [
-        {
-          "model": "Canyon",
-          "count": 11
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
       "model": "Sierra 1500 for salein Chilliwack",
       "count": 1,
       "file": "inventory/used-gmc-sierra-1500-for-salein-chilliwack.json",
@@ -824,26 +728,96 @@
     {
       "condition": "used",
       "make": "gmc",
-      "model": "Sierra 1500 for salein British Columbia",
-      "count": 2,
-      "file": "inventory/used-gmc-sierra-1500-for-salein-british-columbia.json",
+      "model": "Yukon XL",
+      "shard": "Lower Mainland",
+      "count": 22,
+      "file": "inventory/used-gmc-yukon-xl-lower-mainland.json",
       "models": [
         {
-          "model": "Sierra 1500 for salein British Columbia",
-          "count": 2
+          "model": "Yukon XL",
+          "count": 22
         }
       ]
     },
     {
       "condition": "used",
       "make": "gmc",
-      "model": "Sierra 3500",
-      "count": 7,
-      "file": "inventory/used-gmc-sierra-3500.json",
+      "model": "Yukon XL",
+      "shard": "Norte/Cariboo",
+      "count": 3,
+      "file": "inventory/used-gmc-yukon-xl-norte-cariboo.json",
       "models": [
         {
-          "model": "Sierra 3500",
-          "count": 7
+          "model": "Yukon XL",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Yukon XL",
+      "shard": "Okanagan",
+      "count": 1,
+      "file": "inventory/used-gmc-yukon-xl-okanagan.json",
+      "models": [
+        {
+          "model": "Yukon XL",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Yukon XL",
+      "shard": "Vancouver Island",
+      "count": 3,
+      "file": "inventory/used-gmc-yukon-xl-vancouver-island.json",
+      "models": [
+        {
+          "model": "Yukon XL",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Yukon XL",
+      "shard": "sin-region",
+      "count": 4,
+      "file": "inventory/used-gmc-yukon-xl-sin-region.json",
+      "models": [
+        {
+          "model": "Yukon XL",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Sierra 1500 for salein British Columbia",
+      "count": 5,
+      "file": "inventory/used-gmc-sierra-1500-for-salein-british-columbia.json",
+      "models": [
+        {
+          "model": "Sierra 1500 for salein British Columbia",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Sierra 3500 for salein Mission",
+      "count": 1,
+      "file": "inventory/used-gmc-sierra-3500-for-salein-mission.json",
+      "models": [
+        {
+          "model": "Sierra 3500 for salein Mission",
+          "count": 1
         }
       ]
     },
@@ -870,6 +844,19 @@
         {
           "model": "Yukon XL for salein British Columbia",
           "count": 2
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Yukon XL for salein Abbotsford",
+      "count": 1,
+      "file": "inventory/used-gmc-yukon-xl-for-salein-abbotsford.json",
+      "models": [
+        {
+          "model": "Yukon XL for salein Abbotsford",
+          "count": 1
         }
       ]
     },
@@ -1008,6 +995,19 @@
     {
       "condition": "used",
       "make": "gmc",
+      "model": "Sierra 3500 for salein Maple Ridge",
+      "count": 1,
+      "file": "inventory/used-gmc-sierra-3500-for-salein-maple-ridge.json",
+      "models": [
+        {
+          "model": "Sierra 3500 for salein Maple Ridge",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
       "model": "Canyon 4WD AT4 Leather",
       "count": 1,
       "file": "inventory/used-gmc-canyon-4wd-at4-leather.json",
@@ -1047,6 +1047,32 @@
     {
       "condition": "used",
       "make": "gmc",
+      "model": "Sierra 3500",
+      "count": 6,
+      "file": "inventory/used-gmc-sierra-3500.json",
+      "models": [
+        {
+          "model": "Sierra 3500",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Terrain for salein Prince George",
+      "count": 1,
+      "file": "inventory/used-gmc-terrain-for-salein-prince-george.json",
+      "models": [
+        {
+          "model": "Terrain for salein Prince George",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
       "model": "Sierra 1500 for salein Prince George",
       "count": 2,
       "file": "inventory/used-gmc-sierra-1500-for-salein-prince-george.json",
@@ -1054,19 +1080,6 @@
         {
           "model": "Sierra 1500 for salein Prince George",
           "count": 2
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
-      "model": "Sierra 2500HD Crew Cab",
-      "count": 5,
-      "file": "inventory/used-gmc-sierra-2500hd-crew-cab.json",
-      "models": [
-        {
-          "model": "Sierra 2500HD Crew Cab",
-          "count": 5
         }
       ]
     },
@@ -1139,12 +1152,12 @@
       "condition": "used",
       "make": "gmc",
       "model": "Sierra 1500 for salein Kelowna",
-      "count": 6,
+      "count": 7,
       "file": "inventory/used-gmc-sierra-1500-for-salein-kelowna.json",
       "models": [
         {
           "model": "Sierra 1500 for salein Kelowna",
-          "count": 6
+          "count": 7
         }
       ]
     },
@@ -1196,6 +1209,19 @@
       "models": [
         {
           "model": "Sierra 3500 for salein Kelowna",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Yukon XL for salein Kelowna",
+      "count": 1,
+      "file": "inventory/used-gmc-yukon-xl-for-salein-kelowna.json",
+      "models": [
+        {
+          "model": "Yukon XL for salein Kelowna",
           "count": 1
         }
       ]
@@ -1307,6 +1333,32 @@
     {
       "condition": "used",
       "make": "gmc",
+      "model": "Sonoma for salein British Columbia",
+      "count": 1,
+      "file": "inventory/used-gmc-sonoma-for-salein-british-columbia.json",
+      "models": [
+        {
+          "model": "Sonoma for salein British Columbia",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Sierra 1500 for salein Duncan",
+      "count": 3,
+      "file": "inventory/used-gmc-sierra-1500-for-salein-duncan.json",
+      "models": [
+        {
+          "model": "Sierra 1500 for salein Duncan",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
       "model": "Terrain for salein Courtenay",
       "count": 1,
       "file": "inventory/used-gmc-terrain-for-salein-courtenay.json",
@@ -1359,12 +1411,12 @@
     {
       "condition": "used",
       "make": "gmc",
-      "model": "Sierra 1500 for salein Campbell River",
+      "model": "Savana 2500 Cargo",
       "count": 1,
-      "file": "inventory/used-gmc-sierra-1500-for-salein-campbell-river.json",
+      "file": "inventory/used-gmc-savana-2500-cargo.json",
       "models": [
         {
-          "model": "Sierra 1500 for salein Campbell River",
+          "model": "Savana 2500 Cargo",
           "count": 1
         }
       ]
@@ -1372,13 +1424,13 @@
     {
       "condition": "used",
       "make": "gmc",
-      "model": "Sierra 1500 for salein Duncan",
-      "count": 2,
-      "file": "inventory/used-gmc-sierra-1500-for-salein-duncan.json",
+      "model": "Yukon for salein Campbell River",
+      "count": 1,
+      "file": "inventory/used-gmc-yukon-for-salein-campbell-river.json",
       "models": [
         {
-          "model": "Sierra 1500 for salein Duncan",
-          "count": 2
+          "model": "Yukon for salein Campbell River",
+          "count": 1
         }
       ]
     },
@@ -1398,13 +1450,13 @@
     {
       "condition": "used",
       "make": "gmc",
-      "model": "Sierra 3500 for salein Campbell River",
-      "count": 1,
-      "file": "inventory/used-gmc-sierra-3500-for-salein-campbell-river.json",
+      "model": "Sierra 3500 for salein British Columbia",
+      "count": 2,
+      "file": "inventory/used-gmc-sierra-3500-for-salein-british-columbia.json",
       "models": [
         {
-          "model": "Sierra 3500 for salein Campbell River",
-          "count": 1
+          "model": "Sierra 3500 for salein British Columbia",
+          "count": 2
         }
       ]
     },
@@ -1417,6 +1469,19 @@
       "models": [
         {
           "model": "Sierra 3500 HD for salein Duncan",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Sierra 2500 for salein Nanaimo",
+      "count": 1,
+      "file": "inventory/used-gmc-sierra-2500-for-salein-nanaimo.json",
+      "models": [
+        {
+          "model": "Sierra 2500 for salein Nanaimo",
           "count": 1
         }
       ]
@@ -1437,12 +1502,12 @@
     {
       "condition": "used",
       "make": "gmc",
-      "model": "Sierra 1500 SLE",
+      "model": "Acadia SLE1 AWD / BACKUP CAMERA / BLUETOOTH!!",
       "count": 1,
-      "file": "inventory/used-gmc-sierra-1500-sle.json",
+      "file": "inventory/used-gmc-acadia-sle1-awd-backup-camera-bluetooth.json",
       "models": [
         {
-          "model": "Sierra 1500 SLE",
+          "model": "Acadia SLE1 AWD / BACKUP CAMERA / BLUETOOTH!!",
           "count": 1
         }
       ]
@@ -1541,19 +1606,6 @@
     {
       "condition": "used",
       "make": "gmc",
-      "model": "CanyonAT4 4x4 Crew Cab 5 ft. box",
-      "count": 1,
-      "file": "inventory/used-gmc-canyonat4-4x4-crew-cab-5-ft-box.json",
-      "models": [
-        {
-          "model": "CanyonAT4 4x4 Crew Cab 5 ft. box",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "used",
-      "make": "gmc",
       "model": "Sierra 3500UNKNOWN",
       "count": 1,
       "file": "inventory/used-gmc-sierra-3500unknown.json",
@@ -1574,6 +1626,19 @@
         {
           "model": "Yukon XL for salein Spruce Grove",
           "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "Sierra 2500HD Crew Cab",
+      "count": 3,
+      "file": "inventory/used-gmc-sierra-2500hd-crew-cab.json",
+      "models": [
+        {
+          "model": "Sierra 2500HD Crew Cab",
+          "count": 3
         }
       ]
     },
@@ -2041,6 +2106,19 @@
       "models": [
         {
           "model": "TerrainSLE 4dr All-Wheel Drive",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "used",
+      "make": "gmc",
+      "model": "JimmySLS",
+      "count": 1,
+      "file": "inventory/used-gmc-jimmysls.json",
+      "models": [
+        {
+          "model": "JimmySLS",
           "count": 1
         }
       ]

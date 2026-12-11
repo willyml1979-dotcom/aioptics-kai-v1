@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 1,
+  "count": 2,
   "vehicles": [
     {
       "pub_id": "maple-ridge-hyundai-1n6aa1e56hn518783",
@@ -27,6 +27,30 @@
       "city": "Maple Ridge",
       "province": "BC",
       "dealer_name": "Maple Ridge Hyundai"
+    },
+    {
+      "pub_id": "victoria-hyundai-1n6aa1e56hn518783",
+      "year": 2017,
+      "make": "Nissan",
+      "model": "Titan for salein British Columbia",
+      "propulsion": "unknown",
+      "propulsion_source": null,
+      "condition": "used",
+      "price_cad": 30907.0,
+      "price_note": null,
+      "color": "Blue",
+      "dealer_id": "victoria-hyundai",
+      "vin": "1N6AA1E56HN518783",
+      "stock": "JN51878",
+      "listing_url": "https://www.victoriahyundai.com/used/2017-Nissan-Titan.html",
+      "dealer_url": "https://www.victoriahyundai.com/used/2017-Nissan-Titan.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T20:26:01",
+      "snapshot": "2026-12-10T20:53:59",
+      "go_url": "https://carwhisper.ca/go/victoria-hyundai-1n6aa1e56hn518783",
+      "region": "Vancouver Island",
+      "city": "Victoria",
+      "province": "BC",
+      "dealer_name": "Victoria Hyundai"
     }
   ]
 }

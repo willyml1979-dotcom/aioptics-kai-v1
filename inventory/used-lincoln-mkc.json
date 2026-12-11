@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 3,
+  "count": 4,
   "vehicles": [
     {
       "pub_id": "kelowna-ford-lincoln-sales-ltd-5lmtj3dh2kul03118",
@@ -90,6 +90,34 @@
       "city": "Courtenay",
       "province": "BC",
       "dealer_name": "Courtenay Mazda"
+    },
+    {
+      "pub_id": "harris-mazda-5lmtj2ah5fuj19411",
+      "year": 2015,
+      "make": "Lincoln",
+      "model": "MKC",
+      "drivetrain": "AWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 65335,
+      "price_cad": 19999.0,
+      "price_note": null,
+      "color": "Blue",
+      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/10b704d5-c754-4d43-8941-a702308ef3bb_4eebc966-3818-4efd-9ff9-852b9b9d7e65.jpg",
+      "dealer_id": "harris-mazda",
+      "vin": "5LMTJ2AH5FUJ19411",
+      "stock": "BM5512A",
+      "listing_url": "https://www.harrismazda.ca/vehicles/2015/lincoln/mkc/nanaimo/bc/ad14112477/?sale_class=used",
+      "dealer_url": "https://www.harrismazda.ca/vehicles/2015/lincoln/mkc/nanaimo/bc/ad14112477/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T18:23:00",
+      "snapshot": "2026-12-10T18:37:58",
+      "go_url": "https://carwhisper.ca/go/harris-mazda-5lmtj2ah5fuj19411",
+      "region": "Vancouver Island",
+      "city": "Nanaimo",
+      "province": "BC",
+      "dealer_name": "Harris Mazda"
     }
   ]
 }

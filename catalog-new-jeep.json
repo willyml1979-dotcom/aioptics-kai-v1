@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "new",
   "make": "jeep",
   "files": [
@@ -31,11 +31,11 @@
       "models": [
         {
           "model": "COMPASS",
-          "count": 5
+          "count": 6
         },
         {
           "model": "Compass",
-          "count": 23
+          "count": 22
         }
       ]
     },
@@ -49,11 +49,11 @@
       "models": [
         {
           "model": "COMPASS",
-          "count": 5
+          "count": 4
         },
         {
           "model": "Compass",
-          "count": 23
+          "count": 24
         }
       ]
     },
@@ -90,12 +90,12 @@
       "make": "jeep",
       "model": "Compass",
       "shard": "part6",
-      "count": 26,
+      "count": 25,
       "file": "inventory/new-jeep-compass-part6.json",
       "models": [
         {
           "model": "Compass",
-          "count": 26
+          "count": 25
         }
       ]
     },
@@ -254,7 +254,7 @@
       "make": "jeep",
       "model": "Cherokee",
       "shard": "part9",
-      "count": 23,
+      "count": 26,
       "file": "inventory/new-jeep-cherokee-part9.json",
       "models": [
         {
@@ -263,7 +263,7 @@
         },
         {
           "model": "Cherokee",
-          "count": 22
+          "count": 25
         }
       ]
     },
@@ -272,7 +272,7 @@
       "make": "jeep",
       "model": "Wrangler",
       "shard": "part1",
-      "count": 27,
+      "count": 28,
       "file": "inventory/new-jeep-wrangler-part1.json",
       "models": [
         {
@@ -281,7 +281,7 @@
         },
         {
           "model": "Wrangler",
-          "count": 21
+          "count": 22
         }
       ]
     },
@@ -290,9 +290,27 @@
       "make": "jeep",
       "model": "Wrangler",
       "shard": "part2",
-      "count": 27,
+      "count": 28,
       "file": "inventory/new-jeep-wrangler-part2.json",
       "models": [
+        {
+          "model": "Wrangler",
+          "count": 28
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "jeep",
+      "model": "Wrangler",
+      "shard": "part3",
+      "count": 28,
+      "file": "inventory/new-jeep-wrangler-part3.json",
+      "models": [
+        {
+          "model": "WRANGLER",
+          "count": 1
+        },
         {
           "model": "Wrangler",
           "count": 27
@@ -303,26 +321,8 @@
       "condition": "new",
       "make": "jeep",
       "model": "Wrangler",
-      "shard": "part3",
-      "count": 27,
-      "file": "inventory/new-jeep-wrangler-part3.json",
-      "models": [
-        {
-          "model": "WRANGLER",
-          "count": 1
-        },
-        {
-          "model": "Wrangler",
-          "count": 26
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "jeep",
-      "model": "Wrangler",
       "shard": "part4",
-      "count": 27,
+      "count": 28,
       "file": "inventory/new-jeep-wrangler-part4.json",
       "models": [
         {
@@ -331,7 +331,7 @@
         },
         {
           "model": "Wrangler",
-          "count": 26
+          "count": 27
         }
       ]
     },
@@ -340,7 +340,7 @@
       "make": "jeep",
       "model": "Wrangler",
       "shard": "part5",
-      "count": 27,
+      "count": 28,
       "file": "inventory/new-jeep-wrangler-part5.json",
       "models": [
         {
@@ -349,7 +349,7 @@
         },
         {
           "model": "Wrangler",
-          "count": 26
+          "count": 27
         }
       ]
     },
@@ -358,7 +358,7 @@
       "make": "jeep",
       "model": "Wrangler",
       "shard": "part6",
-      "count": 27,
+      "count": 28,
       "file": "inventory/new-jeep-wrangler-part6.json",
       "models": [
         {
@@ -367,7 +367,7 @@
         },
         {
           "model": "Wrangler",
-          "count": 26
+          "count": 27
         }
       ]
     },
@@ -376,7 +376,7 @@
       "make": "jeep",
       "model": "Wrangler",
       "shard": "part7",
-      "count": 22,
+      "count": 24,
       "file": "inventory/new-jeep-wrangler-part7.json",
       "models": [
         {
@@ -385,7 +385,7 @@
         },
         {
           "model": "Wrangler",
-          "count": 20
+          "count": 22
         }
       ]
     },
@@ -412,12 +412,12 @@
       "make": "jeep",
       "model": "Gladiator",
       "shard": "Lower Mainland",
-      "count": 6,
+      "count": 7,
       "file": "inventory/new-jeep-gladiator-lower-mainland.json",
       "models": [
         {
           "model": "Gladiator",
-          "count": 6
+          "count": 7
         }
       ]
     },
@@ -426,7 +426,7 @@
       "make": "jeep",
       "model": "Gladiator",
       "shard": "Norte/Cariboo",
-      "count": 5,
+      "count": 4,
       "file": "inventory/new-jeep-gladiator-norte-cariboo.json",
       "models": [
         {
@@ -435,7 +435,7 @@
         },
         {
           "model": "Gladiator",
-          "count": 4
+          "count": 3
         }
       ]
     },
@@ -500,12 +500,30 @@
       "make": "jeep",
       "model": "Grand Cherokee",
       "shard": "part1",
-      "count": 28,
+      "count": 27,
       "file": "inventory/new-jeep-grand-cherokee-part1.json",
       "models": [
         {
           "model": "GRAND CHEROKEE",
           "count": 2
+        },
+        {
+          "model": "Grand Cherokee",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "jeep",
+      "model": "Grand Cherokee",
+      "shard": "part2",
+      "count": 27,
+      "file": "inventory/new-jeep-grand-cherokee-part2.json",
+      "models": [
+        {
+          "model": "GRAND CHEROKEE",
+          "count": 1
         },
         {
           "model": "Grand Cherokee",
@@ -517,14 +535,10 @@
       "condition": "new",
       "make": "jeep",
       "model": "Grand Cherokee",
-      "shard": "part2",
-      "count": 28,
-      "file": "inventory/new-jeep-grand-cherokee-part2.json",
+      "shard": "part3",
+      "count": 27,
+      "file": "inventory/new-jeep-grand-cherokee-part3.json",
       "models": [
-        {
-          "model": "GRAND CHEROKEE",
-          "count": 1
-        },
         {
           "model": "Grand Cherokee",
           "count": 27
@@ -535,22 +549,8 @@
       "condition": "new",
       "make": "jeep",
       "model": "Grand Cherokee",
-      "shard": "part3",
-      "count": 28,
-      "file": "inventory/new-jeep-grand-cherokee-part3.json",
-      "models": [
-        {
-          "model": "Grand Cherokee",
-          "count": 28
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "jeep",
-      "model": "Grand Cherokee",
       "shard": "part4",
-      "count": 25,
+      "count": 26,
       "file": "inventory/new-jeep-grand-cherokee-part4.json",
       "models": [
         {
@@ -559,7 +559,7 @@
         },
         {
           "model": "Grand Cherokee",
-          "count": 24
+          "count": 25
         }
       ]
     },
@@ -736,19 +736,6 @@
     {
       "condition": "new",
       "make": "jeep",
-      "model": "Gladiator for salein Maple Ridge",
-      "count": 1,
-      "file": "inventory/new-jeep-gladiator-for-salein-maple-ridge.json",
-      "models": [
-        {
-          "model": "Gladiator for salein Maple Ridge",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "jeep",
       "model": "Grand Cherokee for salein Mission",
       "count": 1,
       "file": "inventory/new-jeep-grand-cherokee-for-salein-mission.json",
@@ -788,6 +775,19 @@
     {
       "condition": "new",
       "make": "jeep",
+      "model": "Wrangler for salein Mission",
+      "count": 1,
+      "file": "inventory/new-jeep-wrangler-for-salein-mission.json",
+      "models": [
+        {
+          "model": "Wrangler for salein Mission",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "jeep",
       "model": "Grand Cherokee L Laredo 4x4",
       "count": 5,
       "file": "inventory/new-jeep-grand-cherokee-l-laredo-4x4.json",
@@ -795,6 +795,19 @@
         {
           "model": "Grand Cherokee L Laredo 4x4",
           "count": 5
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "jeep",
+      "model": "Grand Cherokee L for salein Mission",
+      "count": 1,
+      "file": "inventory/new-jeep-grand-cherokee-l-for-salein-mission.json",
+      "models": [
+        {
+          "model": "Grand Cherokee L for salein Mission",
+          "count": 1
         }
       ]
     },
@@ -853,6 +866,45 @@
     {
       "condition": "new",
       "make": "jeep",
+      "model": "Grand Wagoneer for salein Maple Ridge",
+      "count": 1,
+      "file": "inventory/new-jeep-grand-wagoneer-for-salein-maple-ridge.json",
+      "models": [
+        {
+          "model": "Grand Wagoneer for salein Maple Ridge",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "jeep",
+      "model": "Compass for salein Prince George",
+      "count": 1,
+      "file": "inventory/new-jeep-compass-for-salein-prince-george.json",
+      "models": [
+        {
+          "model": "Compass for salein Prince George",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "jeep",
+      "model": "Gladiator for salein Prince George",
+      "count": 1,
+      "file": "inventory/new-jeep-gladiator-for-salein-prince-george.json",
+      "models": [
+        {
+          "model": "Gladiator for salein Prince George",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "new",
+      "make": "jeep",
       "model": "Grand Cherokee for salein Prince George",
       "count": 2,
       "file": "inventory/new-jeep-grand-cherokee-for-salein-prince-george.json",
@@ -898,19 +950,6 @@
       "models": [
         {
           "model": "Wrangler for salein Prince George",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "condition": "new",
-      "make": "jeep",
-      "model": "Grand Wagoneer L for salein Prince George",
-      "count": 1,
-      "file": "inventory/new-jeep-grand-wagoneer-l-for-salein-prince-george.json",
-      "models": [
-        {
-          "model": "Grand Wagoneer L for salein Prince George",
           "count": 1
         }
       ]

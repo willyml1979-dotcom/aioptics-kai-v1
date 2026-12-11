@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 2,
+  "count": 1,
   "vehicles": [
     {
       "pub_id": "openroad-honda-burnaby-5yjsa1e56nf480604",
@@ -30,33 +30,6 @@
       "city": "Burnaby",
       "province": "BC",
       "dealer_name": "OpenRoad Honda Burnaby"
-    },
-    {
-      "pub_id": "brian-jessel-bmw-5yjsa1e6xpf522784",
-      "year": 2023,
-      "make": "Tesla",
-      "model": "Model S",
-      "propulsion": "electric",
-      "propulsion_source": "structured_fuel_type",
-      "propulsion_confidence": "high",
-      "condition": "used",
-      "odometer_km": 34600,
-      "price_cad": 102900.0,
-      "price_note": null,
-      "color": "Red",
-      "photo_url": "https://prod.pictures.autoscout24.net/listing-images/9340e23b-1c23-409a-9827-4599e42a8061_c1b36f1e-ecab-42db-8f01-5e7d78f3e3f5.jpg?promo=9e584cfe-2897-4a08-b166-a6186c7c566a_1&overlay-type=tadv",
-      "dealer_id": "brian-jessel-bmw",
-      "vin": "5YJSA1E6XPF522784",
-      "stock": "B1221",
-      "listing_url": "https://www.brianjesselbmw.com/vehicles/2023/tesla/model-s/vancouver/bc/ad14080494/?sale_class=used",
-      "dealer_url": "https://www.brianjesselbmw.com/vehicles/2023/tesla/model-s/vancouver/bc/ad14080494/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
-      "last_verified": "2026-11-18T22:24:49",
-      "snapshot": "2026-11-18T22:27:32",
-      "go_url": "https://carwhisper.ca/go/brian-jessel-bmw-5yjsa1e6xpf522784",
-      "region": "Lower Mainland",
-      "city": "Vancouver",
-      "province": "BC",
-      "dealer_name": "Brian Jessel BMW"
     }
   ]
 }

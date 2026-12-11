@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
-  "snapshot": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
+  "snapshot": "2026-12-11T06:10:06+00:00",
   "notice": "Datos de un snapshot con fecha, no disponibilidad en tiempo real. Precios y disponibilidad deben confirmarse con el dealer.",
-  "count": 3,
+  "count": 4,
   "vehicles": [
     {
       "pub_id": "fort-city-chrysler-1c4pjmbx1jd547818",
@@ -79,12 +79,40 @@
       "listing_url": "https://www.northlandnissan.com/vehicles/2021/jeep/cherokee/prince-george/bc/70350191/?sale_class=used",
       "dealer_url": "https://www.northlandnissan.com/vehicles/2021/jeep/cherokee/prince-george/bc/70350191/?sale_class=used&utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
       "last_verified": "2026-11-18T12:22:26",
-      "snapshot": "2026-12-09T19:07:10",
+      "snapshot": "2026-12-10T21:39:57",
       "go_url": "https://carwhisper.ca/go/northland-nissan-1c4pjmax9md145812",
       "region": "Norte/Cariboo",
       "city": "Prince George",
       "province": "BC",
       "dealer_name": "Northland Nissan"
+    },
+    {
+      "pub_id": "northland-chrysler-jeep-dodge-1c4pjmbx6kd196602",
+      "year": 2019,
+      "make": "Jeep",
+      "model": "Cherokee",
+      "trim": "Trailhawk",
+      "drivetrain": "FWD",
+      "propulsion": "gas",
+      "propulsion_source": "structured_fuel_type",
+      "propulsion_confidence": "high",
+      "condition": "used",
+      "odometer_km": 84231,
+      "price_cad": 24453.0,
+      "price_note": null,
+      "color": "Grey",
+      "dealer_id": "northland-chrysler-jeep-dodge",
+      "vin": "1C4PJMBX6KD196602",
+      "stock": "14741332",
+      "listing_url": "https://www.northlanddodge.ca/used/2019-Jeep-Cherokee-id14741332.html",
+      "dealer_url": "https://www.northlanddodge.ca/used/2019-Jeep-Cherokee-id14741332.html?utm_source=aioptics&utm_medium=ai_mirror&utm_campaign=visibility",
+      "last_verified": "2026-12-10T20:43:02",
+      "snapshot": "2026-12-10T20:52:47",
+      "go_url": "https://carwhisper.ca/go/northland-chrysler-jeep-dodge-1c4pjmbx6kd196602",
+      "region": "Norte/Cariboo",
+      "city": "Prince George",
+      "province": "BC",
+      "dealer_name": "Northland Chrysler Jeep Dodge"
     }
   ]
 }

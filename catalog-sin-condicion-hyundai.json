@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "sin-condicion",
   "make": "hyundai",
   "files": [
@@ -7,12 +7,12 @@
       "condition": "sin-condicion",
       "make": "hyundai",
       "model": "Elantra",
-      "count": 8,
+      "count": 9,
       "file": "inventory/sin-condicion-hyundai-elantra.json",
       "models": [
         {
           "model": "Elantra",
-          "count": 8
+          "count": 9
         }
       ]
     },
@@ -142,6 +142,19 @@
       "models": [
         {
           "model": "Ioniq 6",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "condition": "sin-condicion",
+      "make": "hyundai",
+      "model": "Ioniq 5",
+      "count": 1,
+      "file": "inventory/sin-condicion-hyundai-ioniq-5.json",
+      "models": [
+        {
+          "model": "Ioniq 5",
           "count": 1
         }
       ]

@@ -1,16 +1,24 @@
 {
-  "generated_at": "2026-12-11T00:10:03+00:00",
+  "generated_at": "2026-12-11T06:10:06+00:00",
   "condition": "sin-condicion",
   "make": "audi",
   "files": [
     {
       "condition": "sin-condicion",
       "make": "audi",
-      "count": 2,
+      "count": 4,
       "file": "inventory/sin-condicion-audi.json",
       "models": [
         {
           "model": "Q3 for salein British Columbia",
+          "count": 1
+        },
+        {
+          "model": "Q5 for salein British Columbia",
+          "count": 1
+        },
+        {
+          "model": "Q7 for salein British Columbia",
           "count": 1
         },
         {
